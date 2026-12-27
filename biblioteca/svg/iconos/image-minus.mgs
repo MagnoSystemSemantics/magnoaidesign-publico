@@ -1,0 +1,6 @@
+// image-minus — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 9v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16.0 5.0 L22.0 5.0"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7.0 9.0 A2.0 2.0 0 1 0 11.0 9.0 A2.0 2.0 0 1 0 7.0 9.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"

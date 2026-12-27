@@ -1,0 +1,12 @@
+// shield-cog-corner — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M11 22c-3.806-1.45-7-3.966-7-9V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1v4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14.923 16.547 14 16.164"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m14.923 18.843-.923.383"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16.547 14.923 16.164 14"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m16.547 20.467-.383.924"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m18.843 14.923.383-.923"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m19.225 21.391-.382-.924"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m20.467 16.547.923-.383"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m20.467 18.843.923.383"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14.695 17.695 A3.0 3.0 0 1 0 20.695 17.695 A3.0 3.0 0 1 0 14.695 17.695 Z"

@@ -1,0 +1,6 @@
+// a-arrow-down — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m14 12 4 4 4-4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 16V7"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m2 16 4.039-9.69a.5.5 0 0 1 .923 0L11 16"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3.304 13h6.392"

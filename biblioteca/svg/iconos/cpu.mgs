@@ -1,0 +1,16 @@
+// cpu — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 20v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 2v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17 20v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17 2v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 12h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 17h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 7h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20 12h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20 17h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20 7h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7 20v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7 2v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6.0 4.0 H18.0 A2.0 2.0 0 0 1 20.0 6.0 V18.0 A2.0 2.0 0 0 1 18.0 20.0 H6.0 A2.0 2.0 0 0 1 4.0 18.0 V6.0 A2.0 2.0 0 0 1 6.0 4.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9.0 8.0 H15.0 A1.0 1.0 0 0 1 16.0 9.0 V15.0 A1.0 1.0 0 0 1 15.0 16.0 H9.0 A1.0 1.0 0 0 1 8.0 15.0 V9.0 A1.0 1.0 0 0 1 9.0 8.0 Z"

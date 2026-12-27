@@ -1,0 +1,4 @@
+// camera — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9.0 13.0 A3.0 3.0 0 1 0 15.0 13.0 A3.0 3.0 0 1 0 9.0 13.0 Z"

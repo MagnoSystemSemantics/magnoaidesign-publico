@@ -1,0 +1,8 @@
+// image-off — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.0 2.0 L22.0 22.0"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10.41 10.41a2 2 0 1 1-2.83-2.83"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M13.5 13.5 L6.0 21.0"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18.0 12.0 L21.0 15.0"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3.59 3.59A1.99 1.99 0 0 0 3 5v14a2 2 0 0 0 2 2h14c.55 0 1.052-.22 1.41-.59"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 15V5a2 2 0 0 0-2-2H9"

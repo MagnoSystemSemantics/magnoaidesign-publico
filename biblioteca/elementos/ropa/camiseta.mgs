@@ -1,0 +1,8 @@
+// Camiseta — 400×380
+forma tipo="ruta" color="#f2a7b8" borde="#3b2a2f" grosor=3 d="M124 20 Q 200 62 276 20 L372 72 L338 146 L298 126 L300 362 L100 362 L102 126 L62 146 L28 72 Z"
+// Cuello
+forma tipo="ruta" color="#e48ea3" borde="#3b2a2f" grosor=3 d="M124 20 Q 200 62 276 20 Q 266 52 200 64 Q 134 52 124 20 Z"
+// Pliegues de las mangas y sombra lateral
+forma tipo="trazo" puntos="102,126 84,92" borde="#3b2a2f" grosor=2.5
+forma tipo="trazo" puntos="298,126 316,92" borde="#3b2a2f" grosor=2.5
+forma tipo="ruta" color="#e893a7" d="M270 140 L298 130 L300 360 L272 360 Z"

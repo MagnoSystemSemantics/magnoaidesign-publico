@@ -1,0 +1,9 @@
+// scissors-line-dashed — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5.42 9.42 8 12"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.0 8.0 A2.0 2.0 0 1 0 6.0 8.0 A2.0 2.0 0 1 0 2.0 8.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m14 6-8.58 8.58"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.0 16.0 A2.0 2.0 0 1 0 6.0 16.0 A2.0 2.0 0 1 0 2.0 16.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10.8 14.8 14 18"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 12h-2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M22 12h-2"

@@ -1,0 +1,7 @@
+// barrel — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10.5 2a34.5 34.5 0 000 20"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M13.5 2a34.5 34.5 0 010 20"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4.67 17h14.67"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4.67 7h14.67"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6.23 3.06a19 19 0 000 17.88A2 2 0 008 22h8a2 2 0 001.77-1.06 19 19 0 000-17.88A2 2 0 0016 2H8a2 2 0 00-1.77 1.06"

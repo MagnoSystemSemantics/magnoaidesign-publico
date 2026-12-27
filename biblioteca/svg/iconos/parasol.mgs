@@ -1,0 +1,5 @@
+// parasol — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12.5 11.134 18.196 21"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20.425 5.299a10 10 0 0 0-16.941 9.78c.183.563.843.774 1.355.478L20.16 6.711c.512-.296.66-.973.264-1.413"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 21H3"

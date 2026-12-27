@@ -1,0 +1,7 @@
+// eye-closed — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m15 18-.722-3.25"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 8a10.645 10.645 0 0 0 20 0"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m20 15-1.726-2.05"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m4 15 1.726-2.05"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m9 18 .722-3.25"

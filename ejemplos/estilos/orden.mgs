@@ -1,0 +1,6 @@
+// Objetos reales puestos en orden, vistos desde arriba.
+// magnoaidesign render ejemplos/estilos/orden.mgs -o orden.png
+lienzo 1080 1350 fondo="#002325"
+imagen src="assets/herramientas.jpg" ancho=1080 alto=1080
+texto "También le afilamos el machete" x=54 y=1104 { fuente "Instrument Serif" tamaño=84; color "#e3f6f7" }
+texto "Ferretería. Mientras espera, se lo dejamos nuevo." x=58 y=1246 { fuente "Jost" tamaño=34; color "#d893e7" }

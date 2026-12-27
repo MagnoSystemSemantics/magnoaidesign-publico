@@ -1,0 +1,10 @@
+// pencil-sparkles — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10 3H8"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m15.007 5.008 3.987 3.986"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20 15v4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21.174 6.813a2.82 2.82 0 0 0-3.986-3.987L3.842 16.175a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M22 17h-4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 5v4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6 7H2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 2v2"

@@ -1,0 +1,13 @@
+// dna — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m10 16 1.5 1.5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m14 8-1.5-1.5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15 2c-1.798 1.998-2.518 3.995-2.807 5.993"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m16.5 10.5 1 1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m17 6-2.891-2.891"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 15c6.667-6 13.333 0 20-6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m20 9 .891.891"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3.109 14.109 4 15"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m6.5 12.5 1 1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m7 18 2.891 2.891"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 22c1.798-1.998 2.518-3.995 2.807-5.993"

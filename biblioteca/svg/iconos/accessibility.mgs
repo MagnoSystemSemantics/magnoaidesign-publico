@@ -1,0 +1,7 @@
+// accessibility — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15.0 4.0 A1.0 1.0 0 1 0 17.0 4.0 A1.0 1.0 0 1 0 15.0 4.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m18 19 1-7-6 1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m5 8 3-3 5.5 3-2.36 3.5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4.24 14.5a5 5 0 0 0 6.88 6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M13.76 17.5a5 5 0 0 0-6.88-6"

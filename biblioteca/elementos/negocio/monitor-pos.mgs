@@ -1,0 +1,28 @@
+// Pantalla del punto de venta — 560×520
+// Pie
+forma tipo="poligono" puntos="230,400 330,400 350,480 210,480" color="#2a3554" borde="#141b30" grosor=3
+forma tipo="rect" x=150 y=470 ancho=260 alto=26 radio=13 color="#2a3554" borde="#141b30" grosor=3
+// Marco y pantalla
+forma tipo="rect" ancho=560 alto=410 radio=22 color="#1f2a44" borde="#141b30" grosor=3
+forma tipo="rect" x=22 y=22 ancho=516 alto=350 radio=8 color="#f5f7fb"
+forma tipo="rect" x=22 y=22 ancho=516 alto=54 radio=8 color="#0b1440"
+forma x=22 y=60 ancho=516 alto=16 color="#0b1440"
+texto "VENTA · CAJA 01" x=44 y=34 {
+    fuente "Noto Sans Mono" peso=700 tamaño=22
+    color "#eeb556"
+}
+texto "Arroz 1 lb          L 18\nFrijol rojo 1 lb    L 28\nRefresco 1.5 L      L 45\nPan molde           L 52" x=44 y=96 {
+    fuente "Noto Sans Mono" tamaño=24 interlineado=1.6
+    color "#1f2a44"
+}
+forma x=44 y=268 ancho=472 alto=2 color="#c9d1e4"
+texto "TOTAL               L 143" x=44 y=284 {
+    fuente "Noto Sans Mono" peso=700 tamaño=26
+    color "#0b1440"
+}
+forma tipo="rect" x=356 y=322 ancho=160 alto=38 radio=19 color="#4cb782"
+texto "COBRAR" x=436 y=328 {
+    fuente "Noto Sans" peso=700 tamaño=20 espaciado=0.1
+    color "#ffffff"
+    alinear "centro"
+}

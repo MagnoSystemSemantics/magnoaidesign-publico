@@ -1,0 +1,10 @@
+// ruler-dimension-line — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10 15v-3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14 15v-3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 15v-3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 8V4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M22 6H2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M22 8V4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6 15v-3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4.0 12.0 H20.0 A2.0 2.0 0 0 1 22.0 14.0 V18.0 A2.0 2.0 0 0 1 20.0 20.0 H4.0 A2.0 2.0 0 0 1 2.0 18.0 V14.0 A2.0 2.0 0 0 1 4.0 12.0 Z"

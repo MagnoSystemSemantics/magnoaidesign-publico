@@ -1,0 +1,23 @@
+// Solo tipografía: la palabra ola hace el mar y la basura queda escrita en la arena.
+// magnoaidesign render ejemplos/estilos/letras.mgs -o letras.png
+lienzo 1080 1350 fondo="#271b00"
+texto "ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola" x=-40 y=640 { fuente "Instrument Serif" cursiva=#true tamaño=36; color "#b89eff"; onda altura=6 largo=260 velocidad=0.3 sombra=0 }
+texto "ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola" x=-137 y=660 { fuente "Instrument Serif" cursiva=#true tamaño=44; color "#8f73d9"; onda altura=9 largo=320 velocidad=0.3 sombra=0 }
+texto "ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola" x=-84 y=685 { fuente "Instrument Serif" cursiva=#true tamaño=54; color "#b89eff"; onda altura=12 largo=380 velocidad=0.3 sombra=0 }
+texto "ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola" x=-181 y=715 { fuente "Instrument Serif" cursiva=#true tamaño=66; color "#b89eff"; onda altura=16 largo=440 velocidad=0.3 sombra=0 }
+texto "ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola" x=-128 y=752 { fuente "Instrument Serif" cursiva=#true tamaño=81; color "#d9caff"; onda altura=19 largo=500 velocidad=0.3 sombra=0 }
+texto "ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola" x=-75 y=798 { fuente "Instrument Serif" cursiva=#true tamaño=99; color "#b89eff"; onda altura=22 largo=560 velocidad=0.3 sombra=0 }
+texto "ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola ola" x=-172 y=853 { fuente "Instrument Serif" cursiva=#true tamaño=122; color "#b89eff"; onda altura=25 largo=620 velocidad=0.3 sombra=0 }
+texto "ola ola ola ola ola ola ola ola ola ola ola ola ola" x=-119 y=921 { fuente "Instrument Serif" cursiva=#true tamaño=149; color "#8f73d9"; onda altura=28 largo=680 velocidad=0.3 sombra=0 }
+texto "ola ola ola ola ola ola ola ola ola ola ola" x=-66 y=1005 { fuente "Instrument Serif" cursiva=#true tamaño=183; color "#b89eff"; onda altura=32 largo=740 velocidad=0.3 sombra=0 }
+texto "ola ola ola ola ola ola ola ola ola" x=-163 y=1107 { fuente "Instrument Serif" cursiva=#true tamaño=224; color "#b89eff"; onda altura=35 largo=800 velocidad=0.3 sombra=0 }
+texto "ola ola ola ola ola ola ola ola" x=-110 y=1232 { fuente "Instrument Serif" cursiva=#true tamaño=274; color "#d9caff"; onda altura=38 largo=860 velocidad=0.3 sombra=0 }
+texto "botella" x=110 y=330 rotacion=-8 { fuente "Poppins" tamaño=62; color "#e3cfa5" }
+texto "tapón" x=420 y=300 rotacion=6 { fuente "Poppins" tamaño=32; color "#e3cfa5" }
+texto "vaso" x=600 y=390 rotacion=-14 { fuente "Poppins" tamaño=48; color "#e3cfa5" }
+texto "pajilla" x=800 y=290 rotacion=11 { fuente "Poppins" tamaño=38; color "#e3cfa5" }
+texto "bolsa" x=140 y=480 rotacion=9 { fuente "Poppins" tamaño=52; color "#e3cfa5" }
+texto "red" x=430 y=500 rotacion=-20 { fuente "Poppins" tamaño=42; color "#e3cfa5" }
+texto "chancla" x=700 y=500 rotacion=5 { fuente "Poppins" tamaño=56; color "#e3cfa5" }
+texto "empaque" x=330 y=408 rotacion=3 { fuente "Poppins" tamaño=36; color "#e3cfa5" }
+texto "La marea la trae.\nEl sábado la sacamos." x=70 y=56 { fuente "Instrument Serif" tamaño=84 interlineado=1.02; color "#f8f1e3" }

@@ -1,0 +1,4 @@
+// Mancha orgánica difuminada (azul) — 520×440
+forma tipo="ruta" color="#7fa9d9" opacidad=0.85 d="M120 40 Q 260 -20 380 60 Q 520 150 440 300 Q 360 440 200 400 Q 40 360 30 220 Q 20 90 120 40 Z" {
+    desenfoque radio=50
+}

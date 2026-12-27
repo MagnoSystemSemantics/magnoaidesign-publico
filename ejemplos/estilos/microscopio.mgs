@@ -1,0 +1,7 @@
+// Foto tomada con microscopio: la luna es un grano de meteorito.
+// magnoaidesign render ejemplos/estilos/microscopio.mgs -o microscopio.png
+lienzo 1080 1350 fondo="#0b0604"
+imagen src="assets/meteorito.jpg" x=-250 y=-190 ancho=1580
+forma y=740 ancho=1080 alto=610 degradado="#0b060400 #0b0604f0 #0b0604" angulo=90
+texto "Esto cayó del cielo" x=64 y=1090 { fuente "Instrument Serif" tamaño=112; color "#ffffff" }
+texto "Venga a ver de dónde. Noche de telescopios." x=68 y=1240 { fuente "Poppins" tamaño=32; color "#1ad6e7" }

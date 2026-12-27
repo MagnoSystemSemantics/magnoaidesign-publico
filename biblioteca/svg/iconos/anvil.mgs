@@ -1,0 +1,7 @@
+// anvil — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7 10H6a4 4 0 0 1-4-4 1 1 0 0 1 1-1h4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7 5a1 1 0 0 1 1-1h13a1 1 0 0 1 1 1 7 7 0 0 1-7 7H8a1 1 0 0 1-1-1z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 12v5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15 12v5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5 20a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3 1 1 0 0 1-1 1H6a1 1 0 0 1-1-1"

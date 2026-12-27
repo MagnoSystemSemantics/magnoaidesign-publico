@@ -1,0 +1,23 @@
+// Pantalón de mezclilla — 320×480
+// Cintura
+forma tipo="rect" x=18 y=0 ancho=284 alto=46 radio=6 color="#7ea5d2" borde="#2c3a4f" grosor=3
+// Piernas
+forma tipo="ruta" color="#8fb7e0" borde="#2c3a4f" grosor=3 d="M20 44 L300 44 L318 470 L190 470 L160 176 L130 470 L2 470 Z"
+// Sombra interior de la pierna derecha
+forma tipo="ruta" color="#7aa1cd" d="M162 178 L190 468 L226 468 L184 150 Z"
+// Dobladillos
+forma tipo="ruta" color="#a7c7ea" borde="#2c3a4f" grosor=3 d="M4 432 L129 432 L130 470 L2 470 Z"
+forma tipo="ruta" color="#a7c7ea" borde="#2c3a4f" grosor=3 d="M191 432 L316 432 L318 470 L190 470 Z"
+// Bragueta y bolsillos
+forma tipo="trazo" puntos="160,46 160,150" borde="#2c3a4f" grosor=2.5
+forma tipo="ruta" borde="#2c3a4f" grosor=2.5 d="M160 150 Q 142 150 138 118 L138 60"
+forma tipo="ruta" borde="#2c3a4f" grosor=2.5 d="M30 52 Q 56 112 104 50"
+forma tipo="ruta" borde="#2c3a4f" grosor=2.5 d="M290 52 Q 264 112 216 50"
+// Costuras (puntadas claras)
+forma tipo="trazo" puntos="22,58 300,58" borde="#c9dbef" grosor=1.5 opacidad=0.8
+forma tipo="trazo" puntos="60,120 30,430" borde="#c9dbef" grosor=1.5 opacidad=0.6
+forma tipo="trazo" puntos="262,120 290,430" borde="#c9dbef" grosor=1.5 opacidad=0.6
+// Presillas y botón
+forma tipo="rect" x=60 y=-4 ancho=12 alto=52 radio=3 color="#6f97c6" borde="#2c3a4f" grosor=2
+forma tipo="rect" x=248 y=-4 ancho=12 alto=52 radio=3 color="#6f97c6" borde="#2c3a4f" grosor=2
+forma tipo="circulo" x=150 y=12 ancho=20 alto=20 color="#d9a441" borde="#2c3a4f" grosor=2

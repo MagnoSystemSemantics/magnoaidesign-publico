@@ -1,0 +1,122 @@
+// Anuncio animado de 5 s — «Brasa Café» (marca de ejemplo)
+// magnoaidesign render ejemplos/cafe.mgs -o ejemplos/cafe.mp4
+lienzo 1080 1080 fondo="#140b07" duracion="5s" fps=30
+
+forma "fondo" x=0 y=0 ancho=1080 alto=1080 degradado="#2a160d #140b07 #0c0604" angulo=100
+
+// ── Sol y halo: crecen al empezar ───────────────────────
+forma "halo" tipo="circulo" x=460 y=170 ancho=620 alto=620 degradado="#f4a259 #e76f51" angulo=45 opacidad=0.5 {
+    desenfoque radio=110
+    clave 0 escala=0 opacidad=0
+    clave "0.8s" escala=1 opacidad=0.5 curva="salida"
+    clave "3s" opacidad=0.65 curva="suave"
+    clave "5s" opacidad=0.5 curva="suave"
+}
+forma "sol" tipo="circulo" x=560 y=230 ancho=420 alto=420 degradado="#f6bd60 #e76f51" angulo=60 {
+    clave 0 escala=0
+    clave "0.7s" escala=1 curva="rebote"
+}
+
+// ── Vaso: sube desde abajo, el hielo cae dentro ─────────
+grupo "vaso" x=640 y=230 escala=0.85 {
+    clave "0.3s" y=1150 opacidad=0
+    clave "1.1s" y=230 opacidad=1 curva="salida"
+
+    forma tipo="circulo" x=-30 y=610 ancho=340 alto=60 color="#000000" opacidad=0.5 {
+        desenfoque radio=24
+    }
+    forma tipo="poligono" puntos="0,0 280,0 250,640 30,640" color="#ffffff" opacidad=0.14
+    forma tipo="linea" x=180 y=-150 x2=-50 y2=520 borde="#f4a259" grosor=18 {
+        clave 0 opacidad=0
+        clave "1.5s" y=-500 opacidad=1 curva="salto"
+        clave "2s" y=-150 curva="salida"
+    }
+    forma tipo="poligono" puntos="10,70 270,70 251,630 29,630" degradado="#8a5a3c #4a2a18 #24130a" angulo=90
+
+    forma tipo="rect" x=34 y=52 ancho=92 alto=92 radio=18 color="#ffffff" opacidad=0.3 rotacion=-14 {
+        clave 0 opacidad=0
+        clave "1s" opacidad=0.3 curva="salto"
+        clave "1s" y=-420 rotacion=40
+        clave "1.5s" y=52 rotacion=-14 curva="rebote"
+    }
+    forma tipo="rect" x=150 y=40 ancho=98 alto=98 radio=18 color="#ffffff" opacidad=0.24 rotacion=18 {
+        clave 0 opacidad=0
+        clave "1.15s" opacidad=0.24 curva="salto"
+        clave "1.15s" y=-420 rotacion=-30
+        clave "1.65s" y=40 rotacion=18 curva="rebote"
+    }
+    forma tipo="rect" x=92 y=128 ancho=82 alto=82 radio=16 color="#ffffff" opacidad=0.2 rotacion=8 {
+        clave 0 opacidad=0
+        clave "1.3s" opacidad=0.2 curva="salto"
+        clave "1.3s" y=-420 rotacion=60
+        clave "1.8s" y=128 rotacion=8 curva="rebote"
+    }
+    forma tipo="rect" x=30 y=40 ancho=12 alto=420 radio=6 color="#ffffff" opacidad=0.2 rotacion=-2.5
+    forma tipo="rect" x=-6 y=-6 ancho=292 alto=14 radio=7 color="#ffffff" opacidad=0.35
+}
+
+// ── Texto: entra por partes ─────────────────────────────
+texto "etiqueta" "NUEVO EN BRASA" x=80 y=110 {
+    fuente "sans-serif" peso=700 tamaño=30
+    color "#f4a259"
+    clave "1.2s" x=40 opacidad=0
+    clave "1.7s" x=80 opacidad=1 curva="salida"
+}
+forma "linea-etiqueta" tipo="rect" x=80 y=160 ancho=64 alto=4 color="#f4a259" {
+    clave "1.4s" opacidad=0 escala=0
+    clave "1.9s" opacidad=1 escala=1 curva="salida"
+}
+
+texto "titulo" "Cold\nBrew" x=72 y=300 {
+    fuente "sans-serif" peso=800 tamaño=150 interlineado=0.95
+    color "#fff4e6"
+    sombra x=0 y=8 desenfoque=30 color="#00000088"
+    clave "1.5s" y=360 opacidad=0
+    clave "2.2s" y=300 opacidad=1 curva="salida"
+}
+texto "subtitulo" "reposado 18 horas" x=80 y=600 {
+    fuente "serif" cursiva=#true tamaño=52
+    color "#f6bd60"
+    clave "2s" opacidad=0 y=630
+    clave "2.6s" opacidad=1 y=600 curva="salida"
+}
+
+texto "cuerpo" "Café de Huila en frío, sin amargor, con notas de cacao y caramelo." x=80 y=700 ancho=440 {
+    fuente "sans-serif" tamaño=28 interlineado=1.45
+    color "#d8c3b0"
+    clave "2.3s" opacidad=0
+    clave "2.9s" opacidad=1 curva="suave"
+}
+
+// ── Precio: aparece con rebote ──────────────────────────
+grupo "precio" x=80 y=880 {
+    clave "2.6s" opacidad=0 y=940
+    clave "3.1s" opacidad=1 y=880 curva="rebote"
+    forma tipo="rect" ancho=220 alto=84 radio=42 degradado="#f6bd60 #e76f51" angulo=0
+    texto "3,90 €" x=110 y=14 {
+        fuente "sans-serif" peso=700 tamaño=44
+        color "#1b0e08"
+        alinear "centro"
+    }
+}
+grupo "cta" x=320 y=880 {
+    clave "2.8s" opacidad=0 y=940
+    clave "3.3s" opacidad=1 y=880 curva="rebote"
+    forma tipo="rect" ancho=260 alto=84 radio=42 borde="#f4a259" grosor=3
+    texto "Pídelo hoy  →" x=130 y=20 {
+        fuente "sans-serif" peso=700 tamaño=34
+        color "#fff4e6"
+        alinear "centro"
+    }
+}
+
+// Firma final
+pista desde="3.6s" {
+    texto "web" "brasa.cafe  ·  @brasacafe" x=1000 y=1000 {
+        fuente "sans-serif" tamaño=24
+        color "#a08a78"
+        alinear "derecha"
+    }
+    clave 0 opacidad=0
+    clave "0.5s" opacidad=1
+}

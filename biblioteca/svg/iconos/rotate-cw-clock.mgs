@@ -1,0 +1,5 @@
+// rotate-cw-clock — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 7v5l4 2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 8h5V3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m21 8-2.3-2.3A9.7 9.7 0 0012 3a9 9 0 109 9"

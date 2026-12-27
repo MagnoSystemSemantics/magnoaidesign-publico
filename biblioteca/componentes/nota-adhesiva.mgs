@@ -1,0 +1,17 @@
+// Nota adhesiva (post-it) escrita con marcador: para que el texto de la historia esté pegado a algo
+// del lugar (una hoja, un monitor) en vez de flotar encima.
+// incluir "nota-adhesiva.mgs" x=80 y=1200 rotacion=3 texto="Hola\nmundo" ancho=560 alto=340 tam=60
+parametros texto="TEXTO" ancho=560 alto=340 tam=60 color="#f6d85a" tinta="#1d1b18"
+
+// Sombra: la nota se despega un poco abajo
+forma x=10 y=16 ancho={{ancho}} alto={{alto}} color="#000000" opacidad=0.32 {
+    desenfoque radio=10
+}
+forma ancho={{ancho}} alto={{alto}} color="{{color}}"
+// Papel: fibras y algo de luz desigual
+imagen src="../texturas/papel-viejo.png" ancho={{ancho}} alto={{alto}} mezcla="multiplicar" opacidad=0.4
+forma ancho={{ancho}} alto=44 color="#000000" opacidad=0.05
+texto "{{texto}}" x=34 y=40 {
+    fuente "Caveat Brush" tamaño={{tam}} interlineado=1.0
+    color "{{tinta}}"
+}

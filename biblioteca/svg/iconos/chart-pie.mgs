@@ -1,0 +1,4 @@
+// chart-pie — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21.21 15.89A10 10 0 1 1 8 2.83"

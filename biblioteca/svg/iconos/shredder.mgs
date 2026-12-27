@@ -1,0 +1,9 @@
+// shredder — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 13V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14 2v5a1 1 0 0 0 1 1h5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10 22v-5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14 19v-2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 20v-3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 13h20"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6 20v-3"

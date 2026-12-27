@@ -1,0 +1,5 @@
+// La foto se extiende como café derramado en el papel.
+lienzo 900 800 duracion="6s" fps=30 fondo="#efe6d6"
+imagen "cafe" src="../../biblioteca/fotos/cafe-saco.jpg" x=-150 y=0 ancho=1200 {
+    revelar "mancha" tamaño=190 desde-x=0.5 desde-y=0.45 suave=0.05 inicio="0.2s" fin="3.6s"
+}

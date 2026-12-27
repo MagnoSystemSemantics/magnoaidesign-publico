@@ -1,0 +1,7 @@
+// moped — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m18.16 14.12-2.927-8.447A1 1 0 0 0 14.288 5H13"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M19 10a7 7 0 0 0-6.928 6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 10h5.5a3 3 0 0 1 2.747 1.795l1.669 3.803A1 1 0 0 1 11.01 17H8"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16.0 17.0 A3.0 3.0 0 1 0 22.0 17.0 A3.0 3.0 0 1 0 16.0 17.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.0 17.0 A3.0 3.0 0 1 0 8.0 17.0 A3.0 3.0 0 1 0 2.0 17.0 Z"

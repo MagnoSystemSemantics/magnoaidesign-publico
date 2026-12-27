@@ -1,0 +1,5 @@
+// navigation-off — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8.43 8.43 3 11l8 2 2 8 2.57-5.43"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17.39 11.73 22 2l-9.73 4.61"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.0 2.0 L22.0 22.0"

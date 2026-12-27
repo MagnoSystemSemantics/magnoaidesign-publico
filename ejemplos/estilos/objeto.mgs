@@ -1,0 +1,6 @@
+// Foto real del objeto: un tubo de radio encendido.
+// magnoaidesign render ejemplos/estilos/objeto.mgs -o objeto.png
+lienzo 1080 1350 fondo="#2b2d2b"
+imagen src="assets/tubo.jpg" x=-10 y=-90 ancho=1100
+texto "¿Me copia?" x=60 y=40 { fuente "Archivo Black" tamaño=140; color "#ffe2f1" }
+texto "Club de\nradioaficionados" x=66 y=1236 { fuente "Archivo Black" tamaño=27; color "#ffe2f1" }

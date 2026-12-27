@@ -1,0 +1,6 @@
+// card-sim — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 14v4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14.172 2a2 2 0 0 1 1.414.586l3.828 3.828A2 2 0 0 1 20 7.828V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 14h8"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10.0 10.0 H14.0 A2.0 2.0 0 0 1 16.0 12.0 V16.0 A2.0 2.0 0 0 1 14.0 18.0 H10.0 A2.0 2.0 0 0 1 8.0 16.0 V12.0 A2.0 2.0 0 0 1 10.0 10.0 Z"

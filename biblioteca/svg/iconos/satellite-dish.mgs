@@ -1,0 +1,6 @@
+// satellite-dish — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 12a6 6 0 00-6-6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.824 10.459a8 8 0 0010.717 10.717c.558-.276.623-1.012.183-1.452l-9.448-9.448c-.44-.44-1.176-.375-1.452.183"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M22 12A10 10 0 0012 2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m9 15 4-4"

@@ -1,0 +1,12 @@
+// El número del paso y lo que se hace, en una línea. entra y sale: en qué segundo
+lienzo 1080 1920
+parametros n="1" t="poné la foto" lado=118 entra=0 sale=5
+grupo {
+    clave 0 opacidad=0 x=-40
+    clave "{{entra}}s" opacidad=0 x=-40
+    clave "{{= entra + 0.4}}s" opacidad=1 x=0 curva="salida"
+    clave "{{= sale - 0.25}}s" opacidad=1 x=0
+    clave "{{sale}}s" opacidad=0 x=0 curva="entrada"
+    texto "{{n}}" x=60 y=1208 { fuente "Jost Light" tamaño=64; color "#24307e" }
+    texto "{{t}}" x="{{lado}}" y=1208 { fuente "Jost Light" tamaño=64; color "#1b120a" }
+}

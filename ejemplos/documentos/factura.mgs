@@ -1,0 +1,46 @@
+// Factura con datos JSON: las líneas que vengan, en las hojas que hagan falta.
+//   magnoaidesign pdf factura.mgs --datos factura.json --titulo "Factura" -o factura.pdf
+lienzo "carta"
+datos-prueba "factura.json"
+
+// encabezado grande solo en la primera hoja
+grupo paginas="primera" {
+    texto "{{empresa.nombre}}" x=60 y=52 { fuente "Montserrat" peso=700 tamaño=26; color "#0b1f3a" }
+    texto "RTN {{empresa.rtn}}\n{{empresa.direccion}}\n{{empresa.telefono}}" x=60 y=92 ancho=360 { fuente "Lato" tamaño=13 interlineado=1.45; color "#4a5568" }
+    texto "FACTURA" x=756 y=52 { fuente "Montserrat" peso=700 tamaño=26; color "#b42318"; alinear "derecha" }
+    texto "{{numero}}\n{{fecha|fecha:d de mes de aaaa}}" x=756 y=92 { fuente "Lato" peso=700 tamaño=13 interlineado=1.45; color "#4a5568"; alinear "derecha" }
+    forma x=60 y=176 ancho=696 alto=84 color="#f3f5f9"
+    texto "Cliente" x=80 y=190 { fuente "Lato" peso=700 tamaño=12; color "#4a5568" }
+    texto "{{cliente.nombre}}" x=80 y=208 ancho=400 { fuente "Lato" peso=700 tamaño=17; color "#0b1f3a" }
+    texto "RTN {{cliente.rtn|defecto:Consumidor final}}" x=80 y=232 { fuente "Lato" tamaño=13; color "#4a5568" }
+    texto "Forma de pago" x=736 y=190 { fuente "Lato" peso=700 tamaño=12; color "#4a5568"; alinear "derecha" }
+    texto "{{pago}}" x=736 y=208 { fuente "Lato" peso=700 tamaño=17; color "#0b1f3a"; alinear "derecha" }
+}
+grupo paginas="resto" {
+    texto "{{empresa.nombre}}" x=60 y=48 { fuente "Montserrat" peso=700 tamaño=15; color "#0b1f3a" }
+    texto "Factura {{numero}}" x=756 y=49 { fuente "Lato" tamaño=13; color "#4a5568"; alinear "derecha" }
+}
+texto "CAI {{cai}}" x=60 y=1006 { fuente "Lato" tamaño=11; color "#4a5568" }
+texto "Página {{pagina}} de {{paginas}}" x=756 y=1006 { fuente "Lato" tamaño=11; color "#4a5568"; alinear "derecha" }
+
+flujo x=60 y=284 ancho=696 hasta=980 sigue=88 {
+    tabla "productos" rayas="#f7f8fb" linea="#dde3ec" relleno=10 relleno-alto=7 {
+        encabezado color="#ffffff" fondo="#0b1f3a" { fuente "Lato" peso=700 tamaño=13 }
+        cuerpo color="#1f2937" { fuente "Lato" tamaño=13 }
+        columna "Descripción" "{{.descripcion}}"
+        columna "Cant." "{{.cantidad|miles}}" ancho=70 alinear="derecha"
+        columna "Precio" "{{.precio|moneda}}" ancho=110 alinear="derecha"
+        columna "Importe" "{{.importe|moneda}}" ancho=120 alinear="derecha"
+        total "Subtotal" "{{productos|suma:importe|moneda}}"
+        si "{{descuento}}" { total "Descuento" "-{{descuento|moneda}}" color="#b42318" }
+        total "ISV 15 %" "{{isv|moneda}}"
+        total "Total" "{{total|moneda}}" fuerte=#true color="#ffffff" fondo="#0b1f3a"
+    }
+    espacio 18
+    // en un grupo, el texto final y el QR no se separan entre hojas
+    grupo {
+        texto "Son: {{total|letras:lempiras}}." ancho=560 { fuente "Lato" peso=700 tamaño=13 interlineado=1.35; color "#1f2937" }
+        si "{{nota}}" { texto "{{nota}}" y=44 ancho=560 { fuente "Lato" tamaño=13 interlineado=1.45; color "#4a5568" } }
+        qr "{{verificar}}" x=606 tamaño=90 margen=0 color="#0b1f3a"
+    }
+}

@@ -1,0 +1,4 @@
+// circle-letter-b — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 12h4.846a2.24 2.24 0 011.523.586 2 2 0 01.001 2.828 2.24 2.24 0 01-1.524.586H9.5a.5.5 0 01-.5-.5v-7a.5.5 0 01.5-.5H13a2 2 0 010 4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.0 12.0 A10.0 10.0 0 1 0 22.0 12.0 A10.0 10.0 0 1 0 2.0 12.0 Z"

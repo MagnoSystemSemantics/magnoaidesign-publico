@@ -1,0 +1,6 @@
+// repeat-2 — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m2 9 3-3 3 3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M13 18H7a2 2 0 0 1-2-2V6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m22 15-3 3-3-3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M11 6h6a2 2 0 0 1 2 2v10"

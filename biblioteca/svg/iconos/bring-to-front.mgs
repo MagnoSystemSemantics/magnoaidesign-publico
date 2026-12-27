@@ -1,0 +1,5 @@
+// bring-to-front — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10.0 8.0 H14.0 A2.0 2.0 0 0 1 16.0 10.0 V14.0 A2.0 2.0 0 0 1 14.0 16.0 H10.0 A2.0 2.0 0 0 1 8.0 14.0 V10.0 A2.0 2.0 0 0 1 10.0 8.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 10a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14 20a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2"

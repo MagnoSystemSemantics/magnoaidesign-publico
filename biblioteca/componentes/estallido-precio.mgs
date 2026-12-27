@@ -1,0 +1,15 @@
+// Estallido de precio («SÚPER PROMO», «L 500») — 360×360
+// incluir "estallido-precio.mgs" precio="L 500" detalle="al mes" fondo="#e5484d" color="#ffffff"
+parametros precio="L 99" detalle="oferta" fondo="#e5484d" color="#ffffff" puntas=18 tam=96 tam-detalle=34
+forma tipo="estrella" puntas={{puntas}} interior=0.84 ancho=360 alto=360 color="{{fondo}}"
+forma tipo="circulo" x=46 y=46 ancho=268 alto=268 borde="{{color}}" grosor=3 opacidad=0.5
+texto "{{precio}}" x=180 y=104 {
+    fuente "URW Gothic" peso=700 tamaño={{tam}}
+    color "{{color}}"
+    alinear "centro"
+}
+texto "{{detalle}}" x=180 y=222 {
+    fuente "URW Gothic" peso=700 tamaño={{tam-detalle}} espaciado=0.04
+    color "{{color}}"
+    alinear "centro"
+}

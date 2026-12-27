@@ -1,0 +1,5 @@
+// chart-column-big — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3 3v16a2 2 0 0 0 2 2h16"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16.0 5.0 H18.0 A1.0 1.0 0 0 1 19.0 6.0 V16.0 A1.0 1.0 0 0 1 18.0 17.0 H16.0 A1.0 1.0 0 0 1 15.0 16.0 V6.0 A1.0 1.0 0 0 1 16.0 5.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8.0 8.0 H10.0 A1.0 1.0 0 0 1 11.0 9.0 V16.0 A1.0 1.0 0 0 1 10.0 17.0 H8.0 A1.0 1.0 0 0 1 7.0 16.0 V9.0 A1.0 1.0 0 0 1 8.0 8.0 Z"

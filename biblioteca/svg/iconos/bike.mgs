@@ -1,0 +1,6 @@
+// bike — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15.0 17.5 A3.5 3.5 0 1 0 22.0 17.5 A3.5 3.5 0 1 0 15.0 17.5 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.0 17.5 A3.5 3.5 0 1 0 9.0 17.5 A3.5 3.5 0 1 0 2.0 17.5 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14.0 5.0 A1.0 1.0 0 1 0 16.0 5.0 A1.0 1.0 0 1 0 14.0 5.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 17.5V14l-3-3 4-3 2 3h2"

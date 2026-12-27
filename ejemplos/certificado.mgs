@@ -1,0 +1,40 @@
+// Certificado en hoja carta (816×1056 = 8.5×11 in a 96 px por pulgada) con campos para llenar.
+//   magnoaidesign pdf ejemplos/certificado.mgs -o certificado.pdf
+//   magnoaidesign pdf ejemplos/certificado.mgs --datos ejemplos/assets/alumnos.json -o certificados.pdf   (una página por alumno)
+lienzo 816 1056 fondo="#f6f1e4"
+parametros nombre="NOMBRE DE PRUEBA APELLIDO" curso="Cocina básica" fecha="9 de diciembre de 2026"
+
+forma x=36 y=36 ancho=744 alto=984 borde="#1d3c78" grosor=6
+forma x=52 y=52 ancho=712 alto=952 borde="#c62828" grosor=1.5
+
+texto "CERTIFICADO" x=408 y=190 {
+    fuente "Archivo Black" tamaño=64 espaciado=-0.02
+    color "#1d3c78"
+    alinear "centro"
+}
+texto "Se otorga a" x=408 y=330 {
+    fuente "Instrument Serif" tamaño=34
+    color "#444444"
+    alinear "centro"
+}
+texto "{{nombre}}" x=408 y=400 ancho=680 ajustar=#true {
+    fuente "Archivo Black" tamaño=42
+    color "#c62828"
+    alinear "centro"
+}
+forma x=208 y=480 ancho=400 alto=2 color="#1d3c78"
+texto "por completar con éxito el curso de" x=408 y=520 {
+    fuente "Instrument Serif" tamaño=30
+    color "#444444"
+    alinear "centro"
+}
+texto "{{curso}}" x=408 y=580 ancho=680 ajustar=#true {
+    fuente "Instrument Serif" tamaño=52
+    color "#1d3c78"
+    alinear "centro"
+}
+texto "{{fecha}}" x=408 y=900 {
+    fuente "IBM Plex Mono" tamaño=22
+    color "#444444"
+    alinear "centro"
+}

@@ -1,0 +1,9 @@
+// boom-box — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 9V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 8v1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 8v1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 8v1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4.0 9.0 H20.0 A2.0 2.0 0 0 1 22.0 11.0 V19.0 A2.0 2.0 0 0 1 20.0 21.0 H4.0 A2.0 2.0 0 0 1 2.0 19.0 V11.0 A2.0 2.0 0 0 1 4.0 9.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6.0 15.0 A2.0 2.0 0 1 0 10.0 15.0 A2.0 2.0 0 1 0 6.0 15.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14.0 15.0 A2.0 2.0 0 1 0 18.0 15.0 A2.0 2.0 0 1 0 14.0 15.0 Z"

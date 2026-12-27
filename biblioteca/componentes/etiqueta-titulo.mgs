@@ -1,0 +1,8 @@
+// Etiqueta sobre el titular (kicker) con raya — 520×60
+// incluir "etiqueta-titulo.mgs" texto="NUEVO · PUNTO DE VENTA" color="#c8912a"
+parametros texto="ETIQUETA" color="#c8912a" tam=26
+forma x=0 y=16 ancho=56 alto=5 color="{{color}}"
+texto "{{texto}}" x=76 y=0 {
+    fuente "Noto Sans" peso=700 tamaño={{tam}} espaciado=0.18
+    color "{{color}}"
+}

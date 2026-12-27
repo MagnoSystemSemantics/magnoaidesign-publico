@@ -1,0 +1,7 @@
+// picture-in-picture — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 10h6V4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m2 4 6 6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 10V7a2 2 0 0 0-2-2h-7"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3 14v2a2 2 0 0 0 2 2h3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M13.0 14.0 H21.0 A1.0 1.0 0 0 1 22.0 15.0 V20.0 A1.0 1.0 0 0 1 21.0 21.0 H13.0 A1.0 1.0 0 0 1 12.0 20.0 V15.0 A1.0 1.0 0 0 1 13.0 14.0 Z"

@@ -1,0 +1,13 @@
+// table-rows-split — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14 10h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15 22v-8"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15 2v4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 10h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20 10h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3 19h18"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3 22v-6a2 2 135 0 1 2-2h14a2 2 45 0 1 2 2v6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3 2v2a2 2 45 0 0 2 2h14a2 2 135 0 0 2-2V2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 10h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 22v-8"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 2v4"

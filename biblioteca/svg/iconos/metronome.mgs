@@ -1,0 +1,6 @@
+// metronome — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 11.4V9.1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m12 17 6.59-6.59"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m15.05 5.7-.218-.691a3 3 0 0 0-5.663 0L4.418 19.695A1 1 0 0 0 5.37 21h13.253a1 1 0 0 0 .951-1.31L18.45 16.2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18.0 9.0 A2.0 2.0 0 1 0 22.0 9.0 A2.0 2.0 0 1 0 18.0 9.0 Z"

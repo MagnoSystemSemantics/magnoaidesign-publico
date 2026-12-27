@@ -1,0 +1,10 @@
+// Píldora (botón, etiqueta, fecha) — 420×96 por defecto
+// incluir "pildora.mgs" texto="Todo incluido" ancho=500 centro=250 alto=96 texto-y=22 tam=44
+// centro = ancho/2 · texto-y ≈ (alto − tam×1.2)/2
+parametros texto="Botón" fondo="#0b1440" color="#f3ead9" ancho=420 alto=96 centro=210 texto-y=24 tam=40 fuente="URW Gothic"
+forma tipo="rect" ancho={{ancho}} alto={{alto}} radio=999 color="{{fondo}}"
+texto "{{texto}}" x={{centro}} y={{texto-y}} {
+    fuente "{{fuente}}" peso=700 tamaño={{tam}}
+    color "{{color}}"
+    alinear "centro"
+}

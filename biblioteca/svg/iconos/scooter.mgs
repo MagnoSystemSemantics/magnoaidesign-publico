@@ -1,0 +1,6 @@
+// scooter — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 4h-3.5l2 11.05"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6.95 17h5.142c.523 0 .95-.406 1.063-.916a6.5 6.5 0 0 1 5.345-5.009"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17.0 17.5 A2.5 2.5 0 1 0 22.0 17.5 A2.5 2.5 0 1 0 17.0 17.5 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.0 17.5 A2.5 2.5 0 1 0 7.0 17.5 A2.5 2.5 0 1 0 2.0 17.5 Z"

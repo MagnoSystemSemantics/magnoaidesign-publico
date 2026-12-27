@@ -1,0 +1,164 @@
+{
+ "cosecha": "2025-2026",
+ "anterior": "2024-2025",
+ "resumen": [
+  {
+   "que": "Sacos exportados",
+   "antes": "6.1 millones",
+   "ahora": "7.3 millones",
+   "cambio": "+19 %",
+   "y": -190,
+   "color": "#1b100a"
+  },
+  {
+   "que": "Divisas",
+   "antes": "US$2148",
+   "ahora": "2285 millones",
+   "cambio": "+6 %",
+   "y": -64,
+   "color": "#1b100a"
+  },
+  {
+   "que": "Precio por saco",
+   "antes": "US$351.14",
+   "ahora": "US$312.58",
+   "cambio": "−11 %",
+   "y": 110,
+   "color": "#e02d3c"
+  }
+ ],
+ "destinos": [
+  {
+   "pais": "Estados Unidos",
+   "pct": 29,
+   "ancho": 383,
+   "color": "#e02d3c"
+  },
+  {
+   "pais": "Alemania",
+   "pct": 20.5,
+   "ancho": 271,
+   "color": "#f7ecd6"
+  },
+  {
+   "pais": "Bélgica",
+   "pct": 10.6,
+   "ancho": 140,
+   "color": "#f7ecd6"
+  },
+  {
+   "pais": "Italia",
+   "pct": 4.8,
+   "ancho": 63,
+   "color": "#f7ecd6"
+  },
+  {
+   "pais": "Canadá",
+   "pct": 4.6,
+   "ancho": 61,
+   "color": "#f7ecd6"
+  },
+  {
+   "pais": "Francia",
+   "pct": 3.6,
+   "ancho": 48,
+   "color": "#f7ecd6"
+  },
+  {
+   "pais": "Suecia",
+   "pct": 3.1,
+   "ancho": 41,
+   "color": "#f7ecd6"
+  },
+  {
+   "pais": "Reino Unido",
+   "pct": 2.9,
+   "ancho": 38,
+   "color": "#f7ecd6"
+  },
+  {
+   "pais": "Países Bajos",
+   "pct": 2.7,
+   "ancho": 36,
+   "color": "#f7ecd6"
+  },
+  {
+   "pais": "Japón",
+   "pct": 2.5,
+   "ancho": 33,
+   "color": "#f7ecd6"
+  }
+ ],
+ "fuentes": [
+  {
+   "dato": "Sacos de 46 kg exportados, 2025-2026",
+   "valor": "7.3 millones",
+   "fuente": "El Mundo, 5 oct. 2026"
+  },
+  {
+   "dato": "Divisas, 2025-2026",
+   "valor": "US$2285 millones",
+   "fuente": "El Mundo, 5 oct. 2026"
+  },
+  {
+   "dato": "Precio promedio por saco, 2025-2026",
+   "valor": "US$312.58",
+   "fuente": "El Mundo, 5 oct. 2026"
+  },
+  {
+   "dato": "Países de destino, 2025-2026",
+   "valor": "53",
+   "fuente": "Soy Datos, 1 oct. 2026"
+  },
+  {
+   "dato": "Productores registrados",
+   "valor": "96 903",
+   "fuente": "Soy Datos, 1 oct. 2026"
+  },
+  {
+   "dato": "Rendimiento promedio por manzana",
+   "valor": "18.53 quintales",
+   "fuente": "Soy Datos, 1 oct. 2026"
+  },
+  {
+   "dato": "Rendimiento en La Unión, Copán",
+   "valor": "26.63 sacos",
+   "fuente": "El Mundo, 5 oct. 2026"
+  },
+  {
+   "dato": "Producción de Comayagua, 2025-2026",
+   "valor": "1 229 199 sacos",
+   "fuente": "El Mundo, 5 oct. 2026"
+  },
+  {
+   "dato": "Producción de Comayagua, 2024-2025",
+   "valor": "986 429 sacos",
+   "fuente": "La Prensa, 1 oct. 2025"
+  },
+  {
+   "dato": "Sacos exportados, 2024-2025",
+   "valor": "6 117 313",
+   "fuente": "El Heraldo, 14 jul. 2026"
+  },
+  {
+   "dato": "Divisas, 2024-2025",
+   "valor": "US$2148 millones",
+   "fuente": "El Heraldo, 14 jul. 2026"
+  },
+  {
+   "dato": "Precio promedio, 2024-2025",
+   "valor": "US$351.14",
+   "fuente": "El Heraldo, 14 jul. 2026"
+  },
+  {
+   "dato": "EE. UU., Alemania, Bélgica e Italia",
+   "valor": "al 26 sep. 2025",
+   "fuente": "El Heraldo, 29 sep. 2025"
+  },
+  {
+   "dato": "Los otros seis destinos",
+   "valor": "al 26 ago. 2025",
+   "fuente": "EFE en La Prensa, 26 ago. 2025"
+  }
+ ]
+}

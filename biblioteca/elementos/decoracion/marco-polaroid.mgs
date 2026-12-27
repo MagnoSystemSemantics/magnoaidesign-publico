@@ -1,0 +1,9 @@
+// Marco polaroid — 360×430. Hueco de foto: x=20 y=20, 320×320 (pon la imagen ahí, debajo del marco no: encima del hueco)
+forma x=10 y=14 ancho=360 alto=430 color="#000000" opacidad=0.18 {
+    desenfoque radio=14
+}
+forma ancho=360 alto=430 color="#ffffff"
+// Hueco: fondo gris con un icono de foto (se tapa con la imagen real)
+forma x=20 y=20 ancho=320 alto=320 color="#e4e0d8"
+forma tipo="circulo" x=220 y=70 ancho=56 alto=56 color="#c9c3b8"
+forma tipo="poligono" puntos="40,320 140,180 210,270 250,230 320,320" color="#c9c3b8"

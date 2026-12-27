@@ -1,0 +1,12 @@
+// Catálogo de elementos de negocio (pulpería / punto de venta)
+lienzo 1600 1200 fondo="#f4f1ea"
+texto "ELEMENTOS · NEGOCIO" x=60 y=40 { fuente "URW Gothic" peso=700 tamaño=40 espaciado=0.12; color "#2b2b2b" }
+incluir "negocio/cuaderno.mgs" x=60 y=140 escala=0.8
+incluir "negocio/lapiz.mgs" x=440 y=160 escala=0.8 rotacion=20
+incluir "negocio/botella.mgs" x=540 y=140 escala=0.85
+incluir "negocio/bolsa-granos.mgs" x=720 y=200 escala=0.8
+incluir "negocio/monitor-pos.mgs" x=1000 y=150 escala=0.95
+incluir "negocio/moneda.mgs" x=80 y=740
+incluir "negocio/billete.mgs" x=230 y=720
+incluir "negocio/wifi-tachado.mgs" x=580 y=660
+incluir "negocio/celular-chat.mgs" x=1140 y=660 escala=0.75

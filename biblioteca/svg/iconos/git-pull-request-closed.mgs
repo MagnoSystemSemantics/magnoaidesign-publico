@@ -1,0 +1,8 @@
+// git-pull-request-closed — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m15.5 3.5 5 5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m15.5 8.5 5-5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 11.62V15"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6 9v12"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15.0 18.0 A3.0 3.0 0 1 0 21.0 18.0 A3.0 3.0 0 1 0 15.0 18.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3.0 6.0 A3.0 3.0 0 1 0 9.0 6.0 A3.0 3.0 0 1 0 3.0 6.0 Z"

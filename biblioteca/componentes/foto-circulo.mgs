@@ -1,0 +1,10 @@
+// Foto recortada en círculo con aro — 400×400
+// incluir "foto-circulo.mgs" src="assets/foto.jpg" aro="#eeb556"
+parametros src="../elementos/decoracion/hueco-foto.png" aro="#eeb556" grosor=14
+grupo {
+    imagen src="{{src}}" ancho=400 alto=400
+    mascara {
+        forma tipo="circulo" ancho=400 alto=400
+    }
+}
+forma tipo="circulo" x=0 y=0 ancho=400 alto=400 borde="{{aro}}" grosor={{grosor}}

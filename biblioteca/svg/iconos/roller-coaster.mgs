@@ -1,0 +1,9 @@
+// roller-coaster — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6 19V5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10 19V6.8"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14 19v-7.8"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 5v4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 19v-6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M22 19V9"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 19V9a4 4 0 0 1 4-4c2 0 4 1.33 6 4s4 4 6 4a4 4 0 1 0-3-6.65"

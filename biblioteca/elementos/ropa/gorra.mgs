@@ -1,0 +1,12 @@
+// Gorra — 380×210
+// Visera
+forma tipo="ruta" color="#d7c086" borde="#3a3226" grosor=3 d="M150 150 Q 270 132 372 172 Q 330 206 168 190 Z"
+// Copa
+forma tipo="ruta" color="#e9d8a6" borde="#3a3226" grosor=3 d="M30 166 Q 26 42 168 28 Q 300 22 318 156 Q 180 140 30 166 Z"
+// Costuras y paneles
+forma tipo="ruta" borde="#3a3226" grosor=2.5 d="M168 28 Q 140 90 156 152"
+forma tipo="ruta" borde="#3a3226" grosor=2.5 d="M168 28 Q 238 70 262 146"
+// Botón y ojales
+forma tipo="circulo" x=158 y=18 ancho=22 alto=14 color="#c9b57b" borde="#3a3226" grosor=2.5
+forma tipo="circulo" x=98 y=70 ancho=10 alto=10 color="#3a3226"
+forma tipo="circulo" x=230 y=66 ancho=10 alto=10 color="#3a3226"

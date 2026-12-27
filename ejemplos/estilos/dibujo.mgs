@@ -1,0 +1,6 @@
+// Dibujo técnico antiguo: la prensa en blanco sobre azul de plano.
+// magnoaidesign render ejemplos/estilos/dibujo.mgs -o dibujo.png
+lienzo 1080 1350 fondo="#067ade"
+imagen src="assets/prensa.png" x=-300 y=330 ancho=1500
+texto "Letra por letra" x=56 y=50 { fuente "Abril Fatface" tamaño=136; color "#ffffff" }
+texto "Imprenta de tipos móviles" x=62 y=236 { fuente "Lato" tamaño=40; color "#ffffff" }

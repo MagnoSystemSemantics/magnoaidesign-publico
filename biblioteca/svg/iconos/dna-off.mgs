@@ -1,0 +1,12 @@
+// dna-off — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15 2c-1.35 1.5-2.092 3-2.5 4.5L14 8"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m17 6-2.891-2.891"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 15c3.333-3 6.667-3 10-3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m2 2 20 20"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m20 9 .891.891"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M22 9c-1.5 1.35-3 2.092-4.5 2.5l-1-1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3.109 14.109 4 15"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m6.5 12.5 1 1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m7 18 2.891 2.891"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 22c1.35-1.5 2.092-3 2.5-4.5L10 16"

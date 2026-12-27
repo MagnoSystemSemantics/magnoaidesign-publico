@@ -1,0 +1,6 @@
+// tombstone — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M11 10h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M19 21V10a7 7 0 00-14 0v11"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 21h20"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 14h6"

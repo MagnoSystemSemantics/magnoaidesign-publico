@@ -1,0 +1,9 @@
+// mic-signal — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 17v4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 11a6 6 0 00-3-5.197"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 11a10 10 0 015-8.662"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M22 11a10 10 0 00-5-8.662"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6 11a6 6 0 013-5.197"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 21h6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12.0 9.0 H12.0 A2.0 2.0 0 0 1 14.0 11.0 V15.0 A2.0 2.0 0 0 1 12.0 17.0 H12.0 A2.0 2.0 0 0 1 10.0 15.0 V11.0 A2.0 2.0 0 0 1 12.0 9.0 Z"

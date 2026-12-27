@@ -1,0 +1,5 @@
+// strikethrough — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 4H9a3 3 0 0 0-2.83 4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14 12a4 4 0 0 1 0 8H6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4.0 12.0 L20.0 12.0"

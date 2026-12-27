@@ -1,0 +1,9 @@
+// truck-electric — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14 19V7a2 2 0 0 0-2-2H9"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15 19H9"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M19 19h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62L18.3 9.38a1 1 0 0 0-.78-.38H14"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 13v5a1 1 0 0 0 1 1h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 3 2.15 5.15a.495.495 0 0 0 .35.86h2.15a.47.47 0 0 1 .35.86L3 9.02"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15.0 19.0 A2.0 2.0 0 1 0 19.0 19.0 A2.0 2.0 0 1 0 15.0 19.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5.0 19.0 A2.0 2.0 0 1 0 9.0 19.0 A2.0 2.0 0 1 0 5.0 19.0 Z"

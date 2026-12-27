@@ -1,0 +1,16 @@
+// Un renglón de código que se escribe solo. Nace en añil y pasa a café cuando ya no es el del paso.
+// baja: en qué segundo le entra otro renglón arriba; hasta: a qué altura se corre
+lienzo 1080 1920
+parametros t="imagen" sale=0 apaga=5 baja=1 hasta=1370 quita=5
+grupo {
+    clave 0 y=1370
+    clave "{{baja}}s" y=1370
+    clave "{{= baja + 0.4}}s" y="{{hasta}}" curva="suave"
+    grupo {
+        clave 0 opacidad=1; clave "{{= quita - 0.3}}s" opacidad=1; clave "{{quita}}s" opacidad=0
+        texto "{{t}}" x=60 { fuente "IBM Plex Mono" tamaño=43; color "#24307e"; escalonar inicio="{{sale}}s" cada="0.03s" dura="0.05s" sube=0
+            clave 0 opacidad=1; clave "{{apaga}}s" opacidad=1; clave "{{= apaga + 0.4}}s" opacidad=0 }
+        texto "{{t}}" x=60 { fuente "IBM Plex Mono" tamaño=43; color "#8a6310"
+            clave 0 opacidad=0; clave "{{apaga}}s" opacidad=0; clave "{{= apaga + 0.4}}s" opacidad=1 }
+    }
+}

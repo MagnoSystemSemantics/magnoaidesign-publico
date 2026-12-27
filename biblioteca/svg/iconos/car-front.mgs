@@ -1,0 +1,8 @@
+// car-front — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7 14h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17 14h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5.0 10.0 H19.0 A2.0 2.0 0 0 1 21.0 12.0 V16.0 A2.0 2.0 0 0 1 19.0 18.0 H5.0 A2.0 2.0 0 0 1 3.0 16.0 V12.0 A2.0 2.0 0 0 1 5.0 10.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5 18v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M19 18v2"

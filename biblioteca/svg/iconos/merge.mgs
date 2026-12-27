@@ -1,0 +1,5 @@
+// merge — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m8 6 4-4 4 4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 2v10.3a4 4 0 0 1-1.172 2.872L4 22"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m20 22-5-5"

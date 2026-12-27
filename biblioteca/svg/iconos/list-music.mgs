@@ -1,0 +1,7 @@
+// list-music — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 5H3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M11 12H3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M11 19H3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 16V5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15.0 16.0 A3.0 3.0 0 1 0 21.0 16.0 A3.0 3.0 0 1 0 15.0 16.0 Z"

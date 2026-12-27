@@ -1,0 +1,7 @@
+// Lápiz amarillo (vertical, punta abajo) — 60×360
+forma tipo="rect" x=6 y=0 ancho=48 alto=40 radio=8 color="#f29bb0" borde="#3a2f2a" grosor=3
+forma tipo="rect" x=4 y=36 ancho=52 alto=30 color="#b9bcc4" borde="#3a2f2a" grosor=3
+forma tipo="rect" x=6 y=64 ancho=48 alto=220 color="#f6c445" borde="#3a2f2a" grosor=3
+forma x=22 y=66 ancho=16 alto=216 color="#e9b331"
+forma tipo="poligono" puntos="6,284 54,284 30,352" color="#efd2a8" borde="#3a2f2a" grosor=3
+forma tipo="poligono" puntos="22,330 38,330 30,352" color="#3a2f2a"

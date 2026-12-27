@@ -1,0 +1,9 @@
+// briefcase-conveyor-belt — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10 20v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14 20v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 20v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 20H3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6 20v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 16V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v12"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6.0 6.0 H18.0 A2.0 2.0 0 0 1 20.0 8.0 V14.0 A2.0 2.0 0 0 1 18.0 16.0 H6.0 A2.0 2.0 0 0 1 4.0 14.0 V8.0 A2.0 2.0 0 0 1 6.0 6.0 Z"

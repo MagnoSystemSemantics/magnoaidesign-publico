@@ -1,0 +1,9 @@
+// Chapita circular con texto corto (precio de un producto) — 120×120
+// incluir "chapita.mgs" texto="L 45" fondo="#4cb782"
+parametros texto="L 0" fondo="#4cb782" color="#ffffff" tam=34
+forma tipo="circulo" ancho=120 alto=120 color="{{fondo}}" borde="#ffffff" grosor=5
+texto "{{texto}}" x=60 y=36 {
+    fuente "URW Gothic" peso=700 tamaño={{tam}}
+    color "{{color}}"
+    alinear "centro"
+}

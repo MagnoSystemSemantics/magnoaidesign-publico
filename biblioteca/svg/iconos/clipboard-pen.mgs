@@ -1,0 +1,6 @@
+// clipboard-pen — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 4h2a2 2 0 0 1 2 2v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21.34 15.664a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 22H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9.0 2.0 H15.0 A1.0 1.0 0 0 1 16.0 3.0 V5.0 A1.0 1.0 0 0 1 15.0 6.0 H9.0 A1.0 1.0 0 0 1 8.0 5.0 V3.0 A1.0 1.0 0 0 1 9.0 2.0 Z"

@@ -1,0 +1,8 @@
+// Foto vieja de archivo público (California, hacia 1910): la barca es el punto de la i.
+// magnoaidesign render ejemplos/estilos/archivo.mgs -o archivo.png
+lienzo 1080 1350 fondo="#f5e9da"
+imagen "lago" src="assets/barca.jpg" x=-476 y=-12 ancho=1900 {
+    filtro "duotono" sombra="#361117" luz="#f5e9da"
+}
+texto "ısla" x=462 y=786 { fuente "Playfair Display" cursiva=#true tamaño=380 espaciado=-0.02; color "#361117" }
+texto "La barca sale a las 7, a las 10 y a las 3" x=60 y=1254 { fuente "Playfair Display" tamaño=40; color "#361117" }

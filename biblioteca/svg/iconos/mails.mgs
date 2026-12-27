@@ -1,0 +1,5 @@
+// mails — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 1-1.732"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m22 5.5-6.419 4.179a2 2 0 0 1-2.162 0L7 5.5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9.0 3.0 H20.0 A2.0 2.0 0 0 1 22.0 5.0 V13.0 A2.0 2.0 0 0 1 20.0 15.0 H9.0 A2.0 2.0 0 0 1 7.0 13.0 V5.0 A2.0 2.0 0 0 1 9.0 3.0 Z"

@@ -1,0 +1,5 @@
+// presentation — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 3h20"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m7 21 5-5 5 5"

@@ -1,0 +1,9 @@
+// Rama floral de línea — 300×300
+forma tipo="ruta" borde="#3a3a3a" grosor=2.5 d="M20 290 Q 120 220 160 120 Q 190 50 280 20"
+forma tipo="ruta" borde="#3a3a3a" grosor=2.5 d="M110 220 Q 60 200 50 150 Q 100 160 110 220 Z"
+forma tipo="ruta" borde="#3a3a3a" grosor=2.5 d="M150 150 Q 200 150 220 110 Q 170 100 150 150 Z"
+forma tipo="ruta" borde="#3a3a3a" grosor=2.5 d="M165 100 Q 120 70 130 30 Q 170 60 165 100 Z"
+forma tipo="ruta" borde="#3a3a3a" grosor=2.5 d="M230 52 Q 250 90 290 80 Q 270 44 230 52 Z"
+// Flor
+forma tipo="circulo" x=262 y=6 ancho=28 alto=28 borde="#3a3a3a" grosor=2.5
+forma tipo="ruta" borde="#3a3a3a" grosor=2.5 d="M276 6 Q 266 -14 280 -20 Q 294 -14 284 6 M290 20 Q 310 10 316 24 Q 310 38 290 30 M276 34 Q 266 54 280 60 Q 294 54 284 34 M262 20 Q 242 10 236 24 Q 242 38 262 30"

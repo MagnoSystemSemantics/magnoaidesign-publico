@@ -1,0 +1,6 @@
+// Video real con un solo cuadro que manda: lava del Kīlauea, grabada de noche.
+// magnoaidesign render ejemplos/estilos/video.mgs -o video.mp4
+lienzo 1080 1350 fondo="#120503" fps=15 duracion="6s"
+video "assets/lava.mp4" x=-65 y=-160 ancho=1212
+texto "CERCA" x=22 y=736 { fuente "Anton" tamaño=440; color "#ffffff" }
+texto "pero no tanto. Excursión para ver volcanes." x=56 y=1262 { fuente "IBM Plex Mono" tamaño=36; color "#ffffff" }

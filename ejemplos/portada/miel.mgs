@@ -1,0 +1,18 @@
+// El cartel de una apicultora. Cambiá la flor, el color o el precio y volvé a correrlo:
+// magnoaidesign render ejemplos/portada/miel.mgs -o miel.png
+// Tema y letras: magnoaidesign azar, semilla 082ad89c52605ca2, dirección 6. Foto: USGS, dominio público.
+lienzo 620 720 fondo="#eda92f"
+texto "miel de café" x=40 y=28 {
+    fuente "Jost Light" tamaño=88
+    color "#2b1401"
+}
+imagen src="abeja.png" x=-60 y=150 ancho=740
+texto "L. 140" x=44 y=648 {
+    fuente "Jost Light" tamaño=36
+    color "#2b1401"
+}
+texto "marzo" x=576 y=648 {
+    fuente "Jost Light" tamaño=36
+    color "#2b1401"
+    alinear "derecha"
+}

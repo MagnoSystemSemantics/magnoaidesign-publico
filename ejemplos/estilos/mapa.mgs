@@ -1,0 +1,24 @@
+// Mapa real: los pétalos son Tegucigalpa y sus montañas, en escala 1:50 000.
+// magnoaidesign render ejemplos/estilos/mapa.mgs -o mapa.png
+lienzo 1080 1350 fondo="#75d78f"
+forma x=530 y=640 ancho=22 alto=760 color="#05210e"
+forma tipo="ruta" d="M 541 1130 C 640 1010 800 990 900 1040 C 830 1150 680 1190 541 1130 Z" color="#05210e"
+grupo x=541 y=520 rotacion=0 pivote="0,0" { mascara { forma tipo="ruta" d="M 0 -40 C -190 -150 -210 -400 0 -500 C 210 -400 190 -150 0 -40 Z" }; imagen src="assets/tegucigalpa.jpg" x=-330 y=-560 ancho=1180 }
+grupo x=541 y=520 rotacion=0 pivote="0,0" { forma tipo="ruta" d="M 0 -40 C -190 -150 -210 -400 0 -500 C 210 -400 190 -150 0 -40 Z" borde="#05210e" grosor=5 }
+grupo x=541 y=520 rotacion=45 pivote="0,0" { mascara { forma tipo="ruta" d="M 0 -40 C -190 -150 -210 -400 0 -500 C 210 -400 190 -150 0 -40 Z" }; imagen src="assets/tegucigalpa.jpg" x=-352 y=-540 ancho=1180 }
+grupo x=541 y=520 rotacion=45 pivote="0,0" { forma tipo="ruta" d="M 0 -40 C -190 -150 -210 -400 0 -500 C 210 -400 190 -150 0 -40 Z" borde="#05210e" grosor=5 }
+grupo x=541 y=520 rotacion=90 pivote="0,0" { mascara { forma tipo="ruta" d="M 0 -40 C -190 -150 -210 -400 0 -500 C 210 -400 190 -150 0 -40 Z" }; imagen src="assets/tegucigalpa.jpg" x=-374 y=-520 ancho=1180 }
+grupo x=541 y=520 rotacion=90 pivote="0,0" { forma tipo="ruta" d="M 0 -40 C -190 -150 -210 -400 0 -500 C 210 -400 190 -150 0 -40 Z" borde="#05210e" grosor=5 }
+grupo x=541 y=520 rotacion=135 pivote="0,0" { mascara { forma tipo="ruta" d="M 0 -40 C -190 -150 -210 -400 0 -500 C 210 -400 190 -150 0 -40 Z" }; imagen src="assets/tegucigalpa.jpg" x=-396 y=-560 ancho=1180 }
+grupo x=541 y=520 rotacion=135 pivote="0,0" { forma tipo="ruta" d="M 0 -40 C -190 -150 -210 -400 0 -500 C 210 -400 190 -150 0 -40 Z" borde="#05210e" grosor=5 }
+grupo x=541 y=520 rotacion=180 pivote="0,0" { mascara { forma tipo="ruta" d="M 0 -40 C -190 -150 -210 -400 0 -500 C 210 -400 190 -150 0 -40 Z" }; imagen src="assets/tegucigalpa.jpg" x=-418 y=-540 ancho=1180 }
+grupo x=541 y=520 rotacion=180 pivote="0,0" { forma tipo="ruta" d="M 0 -40 C -190 -150 -210 -400 0 -500 C 210 -400 190 -150 0 -40 Z" borde="#05210e" grosor=5 }
+grupo x=541 y=520 rotacion=225 pivote="0,0" { mascara { forma tipo="ruta" d="M 0 -40 C -190 -150 -210 -400 0 -500 C 210 -400 190 -150 0 -40 Z" }; imagen src="assets/tegucigalpa.jpg" x=-440 y=-520 ancho=1180 }
+grupo x=541 y=520 rotacion=225 pivote="0,0" { forma tipo="ruta" d="M 0 -40 C -190 -150 -210 -400 0 -500 C 210 -400 190 -150 0 -40 Z" borde="#05210e" grosor=5 }
+grupo x=541 y=520 rotacion=270 pivote="0,0" { mascara { forma tipo="ruta" d="M 0 -40 C -190 -150 -210 -400 0 -500 C 210 -400 190 -150 0 -40 Z" }; imagen src="assets/tegucigalpa.jpg" x=-462 y=-560 ancho=1180 }
+grupo x=541 y=520 rotacion=270 pivote="0,0" { forma tipo="ruta" d="M 0 -40 C -190 -150 -210 -400 0 -500 C 210 -400 190 -150 0 -40 Z" borde="#05210e" grosor=5 }
+grupo x=541 y=520 rotacion=315 pivote="0,0" { mascara { forma tipo="ruta" d="M 0 -40 C -190 -150 -210 -400 0 -500 C 210 -400 190 -150 0 -40 Z" }; imagen src="assets/tegucigalpa.jpg" x=-484 y=-540 ancho=1180 }
+grupo x=541 y=520 rotacion=315 pivote="0,0" { forma tipo="ruta" d="M 0 -40 C -190 -150 -210 -400 0 -500 C 210 -400 190 -150 0 -40 Z" borde="#05210e" grosor=5 }
+forma tipo="circulo" x=456 y=435 ancho=170 alto=170 color="#5e2b98"
+texto "De la montaña\nal mercado" x=64 y=1090 { fuente "Montserrat" tamaño=52 peso=600; color "#05210e" }
+texto "Flores frescas desde las cinco" x=66 y=1254 { fuente "Montserrat" tamaño=30; color "#05210e" }

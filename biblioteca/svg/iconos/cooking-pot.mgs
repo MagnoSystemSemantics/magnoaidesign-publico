@@ -1,0 +1,6 @@
+// cooking-pot — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 12h20"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m4 8 16-4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8"

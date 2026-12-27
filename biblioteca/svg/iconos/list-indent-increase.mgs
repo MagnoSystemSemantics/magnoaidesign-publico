@@ -1,0 +1,6 @@
+// list-indent-increase — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 5H11"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 12H11"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 19H11"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m3 8 4 4-4 4"

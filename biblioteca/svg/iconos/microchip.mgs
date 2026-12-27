@@ -1,0 +1,12 @@
+// microchip — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10 12h4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10 17h4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10 7h4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 12h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 18h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 6h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 12h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 18h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 6h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8.0 2.0 H16.0 A2.0 2.0 0 0 1 18.0 4.0 V20.0 A2.0 2.0 0 0 1 16.0 22.0 H8.0 A2.0 2.0 0 0 1 6.0 20.0 V4.0 A2.0 2.0 0 0 1 8.0 2.0 Z"

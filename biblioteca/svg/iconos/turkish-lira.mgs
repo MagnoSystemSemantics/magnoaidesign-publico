@@ -1,0 +1,5 @@
+// turkish-lira — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m14 10-8 4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14 5 6 9"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 12a8 8 0 01-7.003 7.937c-.547.07-.997-.385-.997-.937V4"

@@ -1,0 +1,7 @@
+// Pintura de museo de dominio público: el título queda detrás de los árboles de Rousseau.
+// magnoaidesign render ejemplos/estilos/pintura.mgs -o pintura.png
+lienzo 1080 1350 fondo="#191d00"
+imagen src="assets/rousseau.jpg" ancho=1080 alto=1350
+texto "función" x=52 y=384 { fuente "Bebas Neue" tamaño=386; color "#ffffff" }
+imagen "ramas" src="assets/ramas.png" y=250 ancho=1080
+texto "hoy, cuando salga la luna" x=64 y=58 { fuente "Montserrat" tamaño=42; color "#ffffff" }

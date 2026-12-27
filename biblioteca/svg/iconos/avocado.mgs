@@ -1,0 +1,4 @@
+// avocado — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M13.465 3.464a5 5 0 017.07 0 5 5 0 010 7.072c-1.204 1.203-2.38 2.89-2.614 4.577A8 8 0 118.886 6.08c1.687-.235 3.375-1.41 4.579-2.615"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7.0 14.0 A3.0 3.0 0 1 0 13.0 14.0 A3.0 3.0 0 1 0 7.0 14.0 Z"

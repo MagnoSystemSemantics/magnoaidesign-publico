@@ -1,0 +1,7 @@
+// globe-ban — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 22a14.48 14.48 0 01-4.008-10C7.993 9.136 9 5.258 11 2.05A10 10 0 0012 22"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m15.172 3.172 5.656 5.656"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15.86 14a14.5 14.5 0 01-3.859 8 10 10 0 009.949-9"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 12h10.5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14.0 6.0 A4.0 4.0 0 1 0 22.0 6.0 A4.0 4.0 0 1 0 14.0 6.0 Z"

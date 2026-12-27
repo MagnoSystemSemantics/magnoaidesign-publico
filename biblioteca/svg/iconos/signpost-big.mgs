@@ -1,0 +1,6 @@
+// signpost-big — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10 9H4L2 7l2-2h6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14 5h6l2 2-2 2h-6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10 22V4a2 2 0 1 1 4 0v18"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 22h8"

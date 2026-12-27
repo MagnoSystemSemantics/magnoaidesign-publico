@@ -1,0 +1,9 @@
+// notebook-dot — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 11.75V22"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 10h4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 14h4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 18h4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 6h4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20 11.75V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h5.65"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15.0 5.0 A3.0 3.0 0 1 0 21.0 5.0 A3.0 3.0 0 1 0 15.0 5.0 Z"

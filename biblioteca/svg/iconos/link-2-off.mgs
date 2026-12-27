@@ -1,0 +1,6 @@
+// link-2-off — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 17H7A5 5 0 0 1 7 7"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15 7h2a5 5 0 0 1 4 8"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8.0 12.0 L12.0 12.0"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.0 2.0 L22.0 22.0"

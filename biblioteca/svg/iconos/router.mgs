@@ -1,0 +1,8 @@
+// router — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4.0 14.0 H20.0 A2.0 2.0 0 0 1 22.0 16.0 V20.0 A2.0 2.0 0 0 1 20.0 22.0 H4.0 A2.0 2.0 0 0 1 2.0 20.0 V16.0 A2.0 2.0 0 0 1 4.0 14.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6.01 18H6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10.01 18H10"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15 10v4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17.84 7.17a4 4 0 0 0-5.66 0"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20.66 4.34a8 8 0 0 0-11.31 0"

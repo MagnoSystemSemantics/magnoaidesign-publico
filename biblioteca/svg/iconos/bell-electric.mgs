@@ -1,0 +1,8 @@
+// bell-electric — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18.518 17.347A7 7 0 0 1 14 19"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18.8 4A11 11 0 0 1 20 9"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 9h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18.0 16.0 A2.0 2.0 0 1 0 22.0 16.0 A2.0 2.0 0 1 0 18.0 16.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.0 9.0 A7.0 7.0 0 1 0 16.0 9.0 A7.0 7.0 0 1 0 2.0 9.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6.0 16.0 H12.0 A2.0 2.0 0 0 1 14.0 18.0 V20.0 A2.0 2.0 0 0 1 12.0 22.0 H6.0 A2.0 2.0 0 0 1 4.0 20.0 V18.0 A2.0 2.0 0 0 1 6.0 16.0 Z"

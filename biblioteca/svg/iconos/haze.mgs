@@ -1,0 +1,10 @@
+// haze — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m5.2 6.2 1.4 1.4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 13h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20 13h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m17.4 7.6 1.4-1.4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M22 17H2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M22 21H2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 13a4 4 0 0 0-8 0"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 5V2.5"

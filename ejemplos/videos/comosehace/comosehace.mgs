@@ -1,0 +1,96 @@
+// Una foto adentro de un texto, en cuatro pasos. Sin voz: se ve el renglón y lo que hace.
+// Empieza y termina en el mismo cuadro: el nombre solo. Así el video da la vuelta sin corte.
+// Colores: hoja mostaza #d9a521 · letra café #1b120a · código añil #24307e.
+// Chasquido: «Single Finger Snap», Freesound 332604, CC0.
+// Foto: USGS Bee Inventory and Monitoring Lab, dominio público. Piano: aria de las Variaciones Goldberg (Bach), Kimiko Ishizaka, CC0.
+lienzo 1080 1920 fondo="#d9a521" fps=24 duracion="29s"
+
+// ——— abajo: qué se hace y con qué renglón ———
+grupo {
+    clave 0 opacidad=1; clave "5.7s" opacidad=1; clave "5.95s" opacidad=0
+    texto "una foto adentro de un texto" x=60 y=1208 { fuente "Jost Light" tamaño=72; color "#1b120a"; entra "aparece" en="1.2s" dura="0.6s" }
+    texto "se hace en cuatro pasos" x=60 y=1318 { fuente "Jost Light" tamaño=50; color "#24307e"; entra "aparece" en="4.3s" dura="0.4s" }
+}
+incluir "paso.mgs" n="1" t="poné la foto" entra=6 sale=9.1
+incluir "paso.mgs" n="2" t="escribile un texto encima" entra=9.1 sale=14.1
+incluir "paso.mgs" n="3" t="empezá de cerca, para que se lea" entra=14.1 sale=20.3
+incluir "paso.mgs" n="4" t="para terminar, hacela polvo" entra=20.3 sale=25
+incluir "paso.mgs" n="" lado=60 t="los cuatro renglones juntos" entra=25 sale=28.5
+
+incluir "codigo.mgs" t="camara { clave \"0s\" aumento=13 }" sale=14.5 apaga=20.3 quita=28.5
+incluir "codigo.mgs" t="mascara { texto \"lienzo 1280…\" }" sale=9.6 apaga=14.1 baja=14.2 hasta=1446 quita=28.5
+grupo {
+    clave 0 y=0; clave "9.3s" y=0; clave "9.7s" y=76 curva="suave"
+    incluir "codigo.mgs" t="imagen src=\"abeja.jpg\"" sale=6.3 apaga=9.1 baja=14.2 hasta=1446 quita=28.5
+}
+grupo y=228 { incluir "codigo.mgs" t="cuadritos viento=-52 desarmar=#true" sale=20.7 apaga=25 quita=28.5 }
+
+// ——— arriba: lo que va saliendo ———
+grupo {
+    mascara { forma ancho=1080 alto=1110 }
+    forma ancho=1080 alto=1110 color="#000000"
+    grupo y=-405 {
+        grupo "camara" {
+            camara {
+                // pegada al nombre; después se aleja
+                clave "0s" mira="850,509" aumento=13
+                clave "3s" mira="850,509" aumento=12 curva="lineal"
+                clave "5s" mira="640,485" aumento=0.84 curva="suave"
+                // 3: otra vez de cerca, unos segundos
+                clave "14.6s" mira="640,485" aumento=0.84
+                clave "16.2s" mira="850,509" aumento=12 curva="suave"
+                clave "18.5s" mira="850,509" aumento=13 curva="lineal"
+                clave "20.2s" mira="640,485" aumento=0.84 curva="suave"
+                clave "20.7s" mira="640,485" aumento=0.84
+                // 4: más cerca para el chasquido, y de ahí se mete hasta el nombre
+                clave "22.1s" mira="780,460" aumento=1.7 curva="suave"
+                clave "23.5s" mira="800,475" aumento=2 curva="lineal"
+                clave "26.2s" mira="850,509" aumento=13 curva="suave"
+                clave "29s" mira="850,509" aumento=13
+            }
+            // cómo va a quedar: el nombre se mezcla con las demás letras
+            grupo {
+                clave 0 opacidad=0; clave "1.6s" opacidad=0; clave "2.8s" opacidad=1 curva="suave"; clave "5.7s" opacidad=1; clave "6s" opacidad=0 curva="suave"
+                incluir "letras.mgs"
+            }
+            // 1: la foto
+            grupo {
+                clave 0 opacidad=0; clave "6.8s" opacidad=0; clave "6.85s" opacidad=1; clave "11.9s" opacidad=1; clave "12.9s" opacidad=0 curva="suave"
+                imagen src="assets/abeja-lejos.jpg" ancho=1280 { revelar "abajo" inicio="6.85s" fin="8s" suave=0.05 curva="suave" }
+            }
+            // 2: el texto encima; después la foto solo queda adentro de las letras
+            grupo {
+                clave 0 opacidad=0; clave "10.3s" opacidad=0; clave "10.35s" opacidad=1; clave "11.9s" opacidad=1; clave "12.7s" opacidad=0 curva="suave"
+                revelar "abajo" inicio="10.35s" fin="11.6s" suave=0.03 curva="lineal"
+                incluir "pared.mgs"
+            }
+            grupo {
+                clave 0 opacidad=0; clave "11.9s" opacidad=0; clave "12.6s" opacidad=1 curva="suave"; clave "22.27s" opacidad=1; clave "22.28s" opacidad=0
+                incluir "letras.mgs"
+            }
+            // 3: lo de alrededor se apaga un poco para que el nombre se lea
+            forma ancho=1280 alto=971 color="#000000b0" {
+                clave 0 opacidad=0; clave "15.9s" opacidad=0; clave "16.4s" opacidad=1 curva="suave"; clave "18.3s" opacidad=1; clave "18.8s" opacidad=0 curva="suave"
+            }
+            // 4: suena el chasquido y se hace polvo de la cabeza para atrás
+            grupo {
+                clave 0 opacidad=0; clave "22.27s" opacidad=0; clave "22.28s" opacidad=1; clave "24.8s" opacidad=1; clave "24.82s" opacidad=0
+                cuadritos tamaño=6 lejos=900 viento=-52 desde-x=0 desde-y=0.75 semilla=4 inicio="22.3s" fin="24.8s" desarmar=#true
+                incluir "letras.mgs"
+            }
+            // el nombre: abre el video, se lee en el paso 3 y es lo único que queda
+            grupo {
+                clave 0 opacidad=1; clave "2.4s" opacidad=1; clave "3.2s" opacidad=0 curva="suave"
+                clave "15.9s" opacidad=0; clave "16.4s" opacidad=1 curva="suave"; clave "18.3s" opacidad=1; clave "18.8s" opacidad=0 curva="suave"
+                clave "22.4s" opacidad=0; clave "23.2s" opacidad=1 curva="suave"; clave "29s" opacidad=1
+                texto "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n                                                                                                                                                   MagnoAiDesign" { fuente "IBM Plex Mono" peso=500 tamaño=9.2 interlineado=0.98; color "#f3e6c4" }
+            }
+        }
+    }
+}
+pista desde="25.6s" hasta="28.6s" {
+    texto "es gratis · la abeja completa está en guias/ABEJA.md" x=60 y=1760 { fuente "Jost Light" tamaño=38; color "#1b120a"; entra "aparece" dura="0.4s"; sale "aparece" dura="0.3s" }
+}
+
+audio "assets/chasquido.ogg" desde="22.15s" volumen=0.9
+audio "assets/aria.ogg" volumen=0.95

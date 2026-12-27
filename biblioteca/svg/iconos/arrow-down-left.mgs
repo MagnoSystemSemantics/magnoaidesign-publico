@@ -1,0 +1,4 @@
+// arrow-down-left — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17 7 7 17"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17 17H7V7"

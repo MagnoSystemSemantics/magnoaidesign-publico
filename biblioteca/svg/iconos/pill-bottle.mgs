@@ -1,0 +1,5 @@
+// pill-bottle — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 11h-4a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1h4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6 7v13a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5.0 2.0 H19.0 A1.0 1.0 0 0 1 20.0 3.0 V6.0 A1.0 1.0 0 0 1 19.0 7.0 H5.0 A1.0 1.0 0 0 1 4.0 6.0 V3.0 A1.0 1.0 0 0 1 5.0 2.0 Z"

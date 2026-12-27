@@ -1,0 +1,9 @@
+// tower-control — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18.2 12.27 20 6H4l1.8 6.27a1 1 0 0 0 .95.73h10.5a1 1 0 0 0 .96-.73Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 13v9"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 22v-9"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m9 6 1 7"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m15 6-1 7"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 6V2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M13 2h-2"

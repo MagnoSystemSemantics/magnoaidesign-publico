@@ -1,0 +1,11 @@
+// Silueta de un solo color: un perfil recortado en papel, y su eco.
+// magnoaidesign render ejemplos/estilos/silueta.mgs -o silueta.png
+lienzo 1080 1350 fondo="#fea483"
+imagen src="assets/perfil-b.png" x=-190 y=150 ancho=1053
+imagen src="assets/perfil-a.png" x=-90 y=150 ancho=1053
+imagen src="assets/perfil-b.png" x=10 y=150 ancho=1053
+imagen src="assets/perfil-a.png" x=110 y=150 ancho=1053
+imagen src="assets/perfil-b.png" x=210 y=150 ancho=1053
+imagen src="assets/perfil-a.png" x=310 y=150 ancho=1053
+texto "una canta,\nel pueblo contesta" x=60 y=64 { fuente "Oswald" tamaño=62 interlineado=1.08; color "#2d1107" }
+texto "Encuentro de coros" x=1020 y=72 { fuente "IBM Plex Mono" tamaño=30; color "#2d1107"; alinear "derecha" }

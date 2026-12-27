@@ -1,0 +1,6 @@
+// Captura real: el barro lleva impreso el texto de este mismo archivo.
+// magnoaidesign render ejemplos/estilos/captura.mgs -o captura.png
+lienzo 1080 1350 fondo="#002324"
+imagen src="assets/jarron.png" ancho=1080 alto=1350
+texto "Este jarrón se escribió" x=60 y=52 { fuente "Playfair Display" tamaño=84; color "#e3f6f6" }
+texto "Curso de cerámica con torno" x=64 y=1258 { fuente "Montserrat" tamaño=34; color "#a3dede" }

@@ -1,0 +1,30 @@
+// Cuaderno de fiado abierto — 440×540
+forma x=8 y=12 ancho=440 alto=540 radio=14 color="#000000" opacidad=0.12 {
+    desenfoque radio=12
+}
+forma tipo="rect" ancho=440 alto=540 radio=14 color="#fffdf7" borde="#2f3550" grosor=3
+forma x=0 y=0 ancho=440 alto=70 color="#5b7bd5"
+forma tipo="rect" ancho=440 alto=70 radio=14 color="#5b7bd5" borde="#2f3550" grosor=3
+// Espiral
+forma tipo="circulo" x=40 y=-14 ancho=22 alto=36 borde="#2f3550" grosor=4
+forma tipo="circulo" x=100 y=-14 ancho=22 alto=36 borde="#2f3550" grosor=4
+forma tipo="circulo" x=160 y=-14 ancho=22 alto=36 borde="#2f3550" grosor=4
+forma tipo="circulo" x=220 y=-14 ancho=22 alto=36 borde="#2f3550" grosor=4
+forma tipo="circulo" x=280 y=-14 ancho=22 alto=36 borde="#2f3550" grosor=4
+forma tipo="circulo" x=340 y=-14 ancho=22 alto=36 borde="#2f3550" grosor=4
+forma tipo="circulo" x=400 y=-14 ancho=22 alto=36 borde="#2f3550" grosor=4
+// Renglones y margen
+forma x=20 y=150 ancho=400 alto=2 color="#b9cbe9"
+forma x=20 y=220 ancho=400 alto=2 color="#b9cbe9"
+forma x=20 y=290 ancho=400 alto=2 color="#b9cbe9"
+forma x=20 y=360 ancho=400 alto=2 color="#b9cbe9"
+forma x=20 y=430 ancho=400 alto=2 color="#b9cbe9"
+forma x=78 y=72 ancho=2 alto=450 color="#e79a9a"
+texto "FIADO" x=94 y=86 {
+    fuente "Z003" tamaño=50
+    color "#2f3550"
+}
+texto "Doña Marta ...... 73\nChepe ............. 120\nla del 5 .......... 45 ?\nDon Tito ........... 260" x=94 y=164 {
+    fuente "Z003" tamaño=40 interlineado=1.75
+    color "#2a3a7a"
+}

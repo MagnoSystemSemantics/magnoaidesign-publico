@@ -1,0 +1,6 @@
+// stroke-line-cap-square — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M13.99 12H14"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 12h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 4h18a2 2 0 012 2v12a2 2 0 01-2 2H2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 12h2"

@@ -1,0 +1,6 @@
+// stroke-line-join-bevel — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M11 21v-2.002"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3 3h8.002a2.4 2.4 0 011.704.706l7.588 7.588A2.4 2.4 0 0121 12.998V21"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5 13H3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 13h1a1 1 0 011 1v1"

@@ -1,0 +1,6 @@
+// Wifi tachado («sin internet») — 260×230
+forma tipo="ruta" borde="#8792ab" grosor=18 d="M20 90 Q 130 -10 240 90"
+forma tipo="ruta" borde="#8792ab" grosor=18 d="M58 130 Q 130 64 202 130"
+forma tipo="ruta" borde="#8792ab" grosor=18 d="M96 170 Q 130 140 164 170"
+forma tipo="circulo" x=116 y=190 ancho=28 alto=28 color="#8792ab"
+forma tipo="trazo" puntos="40,20 220,210" borde="#e5484d" grosor=20

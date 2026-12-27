@@ -1,0 +1,14 @@
+// door-closed-cog — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m14.305 19.53.923-.382"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m15.229 16.852-.924-.383"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m16.852 15.228-.383-.923"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m16.852 20.773-.383.924"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M19 10.35V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m19.148 15.228.383-.923"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m19.53 21.697-.382-.924"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 21h8.58"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m20.773 16.852.922-.383"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m20.773 19.148.922.383"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 12h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15.0 18.0 A3.0 3.0 0 1 0 21.0 18.0 A3.0 3.0 0 1 0 15.0 18.0 Z"

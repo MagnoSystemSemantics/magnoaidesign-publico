@@ -1,0 +1,13 @@
+// graph-star — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m12.342 9.316 1.764-3.527"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m12.59 14.545 2.35 3.759"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m13.982 12.332 4.03.447"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5.414 17.586 8.88 14.12"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9.025 9.742 5.317 5.505"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8.0 12.0 A3.0 3.0 0 1 0 14.0 12.0 A3.0 3.0 0 1 0 8.0 12.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M13.0 4.0 A2.0 2.0 0 1 0 17.0 4.0 A2.0 2.0 0 1 0 13.0 4.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14.0 20.0 A2.0 2.0 0 1 0 18.0 20.0 A2.0 2.0 0 1 0 14.0 20.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18.0 13.0 A2.0 2.0 0 1 0 22.0 13.0 A2.0 2.0 0 1 0 18.0 13.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.0 19.0 A2.0 2.0 0 1 0 6.0 19.0 A2.0 2.0 0 1 0 2.0 19.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.0 4.0 A2.0 2.0 0 1 0 6.0 4.0 A2.0 2.0 0 1 0 2.0 4.0 Z"

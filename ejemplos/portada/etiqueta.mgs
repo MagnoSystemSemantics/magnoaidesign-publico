@@ -1,0 +1,15 @@
+// Una etiqueta por cada frasco de la lista, con su flor, su color y su número:
+// magnoaidesign pdf ejemplos/portada/etiqueta.mgs --datos ejemplos/portada/miel.json -o etiquetas.pdf
+lienzo 440 720 fondo="{{color}}"
+parametros flor="prueba" color="#dddddd" lugar="Lugar" frasco="000"
+
+texto "miel de\n{{flor}}" x=30 y=22 {
+    fuente "Jost Light" tamaño=78 interlineado=0.98
+    color "#2b1401"
+}
+imagen "abeja" src="abeja-lado.png" x=18 y=236 ancho=400
+texto "{{lugar}}\nFrasco {{frasco}}" x=32 y=612 {
+    fuente "Jost Light" tamaño=30
+    color "#2b1401"
+}
+qr "MIEL/{{flor}}/{{frasco}}" x=316 y=598 tamaño=96 margen=0 color="#2b1401"

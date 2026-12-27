@@ -1,0 +1,15 @@
+// Clic visible: aro que se expande y punto (para grabaciones de pantalla) — 120×120, centro en 60,60
+// incluir "clic.mgs" x=… y=… t0=1.5 t1=1.65 t2=2.1  (t1 = t0+0.15, t2 = t0+0.6; segundos absolutos)
+// Colócalo con x/y = punto del clic − 60.
+parametros t0=0 t1=0.15 t2=0.6 color="#eeb556"
+forma tipo="circulo" ancho=120 alto=120 borde="{{color}}" grosor=8 opacidad=0 {
+    clave 0 opacidad=0 escala=0.2
+    clave "{{t0}}s" opacidad=1 escala=0.2 curva="salto"
+    clave "{{t2}}s" opacidad=0 escala=1.6 curva="salida"
+}
+forma tipo="circulo" x=42 y=42 ancho=36 alto=36 color="{{color}}" opacidad=0 {
+    clave 0 opacidad=0
+    clave "{{t0}}s" opacidad=0.9 curva="salto"
+    clave "{{t1}}s" opacidad=0.9
+    clave "{{t2}}s" opacidad=0 curva="salida"
+}

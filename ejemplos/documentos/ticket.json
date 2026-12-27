@@ -1,0 +1,3 @@
+{"tienda": "Pulpería La Esquina", "direccion": "Col. de Prueba, bloque 4\nTel. 0000-0000", "fecha": "2026-12-22T16:42:00", "caja": 2, "numero": "TK20261222-00418",
+ "productos": [{"cantidad": 2, "nombre": "Refresco 3 L", "importe": 116}, {"cantidad": 1, "nombre": "Café molido 454 g de altura", "importe": 98.5}, {"cantidad": 6, "nombre": "Huevos", "importe": 33}, {"cantidad": 1, "nombre": "Pan molde", "importe": 62}],
+ "efectivo": 500, "cambio": 190.5}

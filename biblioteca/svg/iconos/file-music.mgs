@@ -1,0 +1,6 @@
+// file-music — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M11.65 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v10.35"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14 2v5a1 1 0 0 0 1 1h5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 20v-7l3 1.474"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4.0 20.0 A2.0 2.0 0 1 0 8.0 20.0 A2.0 2.0 0 1 0 4.0 20.0 Z"

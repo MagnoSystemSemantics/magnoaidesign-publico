@@ -1,0 +1,6 @@
+// mouse-off — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 6v.343"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18.218 18.218A7 7 0 0 1 5 15V9a7 7 0 0 1 .782-3.218"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M19 13.343V9A7 7 0 0 0 8.56 2.902"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M22 22 2 2"

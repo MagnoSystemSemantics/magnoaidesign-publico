@@ -1,0 +1,8 @@
+// calendar-clock — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 14v2.2l1.6 1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 2v3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 7.338V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h2.338"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3 9h5.859"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 2v3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10.0 16.0 A6.0 6.0 0 1 0 22.0 16.0 A6.0 6.0 0 1 0 10.0 16.0 Z"

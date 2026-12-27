@@ -1,0 +1,4 @@
+// handbag — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.048 18.566A2 2 0 0 0 4 21h16a2 2 0 0 0 1.952-2.434l-2-9A2 2 0 0 0 18 8H6a2 2 0 0 0-1.952 1.566z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 11V6a4 4 0 0 1 8 0v5"

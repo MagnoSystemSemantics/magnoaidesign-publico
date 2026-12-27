@@ -1,0 +1,12 @@
+// Laptop para grabaciones de pantalla — 1520×960. Pantalla: x=120 y=30, 1280×800
+// (escala el componente y coloca la grabación en el hueco de la pantalla).
+parametros color="#1b2238" base="#c9cfdc"
+forma x=120 y=60 ancho=1280 alto=860 color="#000000" opacidad=0.35 {
+    desenfoque radio=40
+}
+forma tipo="rect" x=80 y=0 ancho=1360 alto=870 radio=34 color="{{color}}"
+forma tipo="circulo" x=754 y=10 ancho=12 alto=12 color="#3a4466"
+forma tipo="rect" x=120 y=30 ancho=1280 alto=800 color="#000000"
+forma tipo="poligono" puntos="40,870 1480,870 1520,930 0,930" color="{{base}}"
+forma tipo="rect" x=0 y=926 ancho=1520 alto=24 radio=12 color="#a9b0c0"
+forma tipo="rect" x=660 y=870 ancho=200 alto=16 radio=8 color="#a9b0c0"

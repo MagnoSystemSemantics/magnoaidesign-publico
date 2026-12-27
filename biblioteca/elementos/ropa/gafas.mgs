@@ -1,0 +1,15 @@
+// Gafas de sol de carey — 360×140
+forma tipo="circulo" x=14 y=22 ancho=140 alto=110 color="#4a2c1e" opacidad=0.92 borde="#6b3f26" grosor=12
+forma tipo="circulo" x=206 y=22 ancho=140 alto=110 color="#4a2c1e" opacidad=0.92 borde="#6b3f26" grosor=12
+// Manchas del carey sobre la montura
+forma tipo="circulo" x=20 y=40 ancho=16 alto=24 color="#a8703f"
+forma tipo="circulo" x=118 y=24 ancho=22 alto=12 color="#a8703f"
+forma tipo="circulo" x=290 y=26 ancho=24 alto=12 color="#a8703f"
+forma tipo="circulo" x=330 y=78 ancho=14 alto=22 color="#a8703f"
+// Puente y patillas
+forma tipo="ruta" borde="#6b3f26" grosor=12 d="M150 60 Q 180 36 210 60"
+forma tipo="trazo" puntos="12,60 0,52" borde="#6b3f26" grosor=10
+forma tipo="trazo" puntos="348,60 360,52" borde="#6b3f26" grosor=10
+// Reflejos
+forma tipo="trazo" puntos="48,58 78,40" borde="#ffffff" grosor=6 opacidad=0.35
+forma tipo="trazo" puntos="240,58 270,40" borde="#ffffff" grosor=6 opacidad=0.35

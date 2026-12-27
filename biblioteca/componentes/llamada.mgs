@@ -1,0 +1,12 @@
+// Llamada: píldora con pico que señala hacia arriba — 520×130 (pico centrado arriba)
+// incluir "llamada.mgs" texto="Cobrar en 3 toques" ancho=520 centro=260
+parametros texto="Llamada" fondo="#eeb556" color="#0b1440" ancho=520 centro=260 tam=40
+forma tipo="rect" y=26 ancho={{ancho}} alto=100 radio=50 color="{{fondo}}"
+grupo x={{centro}} {
+    forma tipo="poligono" puntos="-22,30 0,0 22,30" color="{{fondo}}"
+}
+texto "{{texto}}" x={{centro}} y=48 {
+    fuente "URW Gothic" peso=700 tamaño={{tam}}
+    color "{{color}}"
+    alinear "centro"
+}

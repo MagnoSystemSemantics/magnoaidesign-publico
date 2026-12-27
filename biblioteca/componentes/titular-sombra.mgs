@@ -1,0 +1,11 @@
+// Titular con contorno y sombra desplazada (estilo cartel) — 900×260
+// incluir "titular-sombra.mgs" texto="¡YA ABRIMOS!" tam=150 color="#ffd23f" contorno="#1b1b3a" sombra="#1b1b3a"
+// El texto se centra en x=0: coloca el componente en el centro del titular.
+parametros texto="TITULAR" tam=140 color="#ffd23f" contorno="#1b1b3a" grosor=8 sombra="#1b1b3a" dx=10 dy=12 fuente="URW Gothic" interlineado=0.95
+texto "{{texto}}" x=0 y=0 {
+    fuente "{{fuente}}" peso=700 tamaño={{tam}} interlineado={{interlineado}}
+    color "{{color}}"
+    alinear "centro"
+    contorno color="{{contorno}}" grosor={{grosor}}
+    sombra x={{dx}} y={{dy}} desenfoque=0 color="{{sombra}}"
+}

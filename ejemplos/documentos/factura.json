@@ -1,0 +1,77 @@
+{
+ "empresa": {
+  "nombre": "Ferretería El Ejemplo",
+  "rtn": "0000-0000-000000",
+  "direccion": "Barrio El Centro, 3 calle, San Pedro Sula",
+  "telefono": "Tel. 0000-0000"
+ },
+ "numero": "000-001-01-00000123",
+ "fecha": "2026-12-22",
+ "cai": "000000-000000-000000-000000-000000-00",
+ "cliente": {
+  "nombre": "Constructora de Prueba, S. de R. L.",
+  "rtn": "0000-0000-000001"
+ },
+ "pago": "Contado",
+ "productos": [
+  {
+   "descripcion": "Cemento gris 42.5 kg",
+   "cantidad": 11,
+   "precio": 455.39,
+   "importe": 5009.29
+  },
+  {
+   "descripcion": "Varilla corrugada 3/8 de 9 m",
+   "cantidad": 13,
+   "precio": 315.24,
+   "importe": 4098.12
+  },
+  {
+   "descripcion": "Pintura de aceite blanco, galón",
+   "cantidad": 3,
+   "precio": 395.64,
+   "importe": 1186.92
+  },
+  {
+   "descripcion": "Bisagra de acero inoxidable de 3 pulgadas con tornillos",
+   "cantidad": 4,
+   "precio": 180.61,
+   "importe": 722.44
+  },
+  {
+   "descripcion": "Cable THHN #12, metro",
+   "cantidad": 2,
+   "precio": 437.38,
+   "importe": 874.76
+  },
+  {
+   "descripcion": "Tubo PVC 1/2 SDR 13.5",
+   "cantidad": 7,
+   "precio": 25.7,
+   "importe": 179.9
+  },
+  {
+   "descripcion": "Foco LED 9 W luz blanca",
+   "cantidad": 14,
+   "precio": 205.38,
+   "importe": 2875.32
+  },
+  {
+   "descripcion": "Lámina de zinc acanalada cal. 28 de 12 pies",
+   "cantidad": 8,
+   "precio": 50.82,
+   "importe": 406.56
+  },
+  {
+   "descripcion": "Llave de chorro de bronce",
+   "cantidad": 14,
+   "precio": 35.9,
+   "importe": 502.6
+  }
+ ],
+ "descuento": 100,
+ "isv": 2363.39,
+ "total": 18119.3,
+ "nota": "Los productos se revisan al momento de la entrega. Cambios con esta factura dentro de los 8 días.",
+ "verificar": "https://ejemplo.hn/verificar/000-001-01-00000123"
+}

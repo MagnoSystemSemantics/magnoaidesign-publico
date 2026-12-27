@@ -1,0 +1,7 @@
+// vibrate-off — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m2 8 2 2-2 2 2 2-2 2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m22 8-2 2 2 2-2 2 2 2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 8v10c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 10.34V6c0-.55-.45-1-1-1h-4.34"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.0 2.0 L22.0 22.0"

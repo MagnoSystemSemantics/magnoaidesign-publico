@@ -1,0 +1,5 @@
+// La panadería sube la cortina y ahí está el pan.
+lienzo 900 800 duracion="6s" fps=30 fondo="#3a2417"
+imagen "pan" src="../../biblioteca/fotos/pan-horneado.jpg" x=-150 y=0 ancho=1200 {
+    revelar "arriba" inicio="0.3s" fin="2.4s" curva="suave"
+}

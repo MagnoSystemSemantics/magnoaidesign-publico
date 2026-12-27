@@ -1,0 +1,39 @@
+// Post 4:5 para Instagram — ejemplo de la fase 1
+lienzo 1080 1350 fondo="#0b0b14"
+
+// Foto de fondo, un poco más saturada
+imagen "foto" src="assets/atardecer.jpg" x=0 y=0 ancho=1080 {
+    ajuste brillo=1.05 contraste=1.1 saturacion=1.2
+}
+
+// Degradado oscuro abajo para que el texto se lea
+forma "banda" tipo="rect" x=-120 y=930 ancho=1320 alto=540 color="#000000" opacidad=0.55 {
+    desenfoque radio=40
+}
+
+texto "titulo" "Verano 2026" x=540 y=980 {
+    fuente "sans-serif" peso=800 tamaño=120
+    color "#ffffff"
+    alinear "centro"
+    sombra x=0 y=6 desenfoque=18 color="#000000aa"
+}
+
+texto "subtitulo" "Atardeceres que no se olvidan" x=540 y=1140 {
+    fuente "sans-serif" peso=400 tamaño=44
+    color "#ffd9a8"
+    alinear "centro"
+}
+
+// Etiqueta redondeada arriba a la izquierda
+grupo "etiqueta" x=60 y=60 {
+    forma tipo="rect" ancho=260 alto=72 radio=36 color="#ffffff" opacidad=0.9
+    texto "NUEVO" x=130 y=12 {
+        fuente "sans-serif" peso=700 tamaño=40
+        color "#1a1a2e"
+        alinear "centro"
+    }
+}
+
+// Decoración: círculo con borde y una estrella
+forma "aro" tipo="circulo" x=880 y=60 ancho=140 alto=140 borde="#ffffff" grosor=6
+forma "estrella" tipo="poligono" x=915 y=95 color="#ffd166" puntos="35,0 45,25 70,27 50,43 57,70 35,55 13,70 20,43 0,27 25,25" rotacion=12

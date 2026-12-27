@@ -1,0 +1,4 @@
+// trending-down — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 17h6v-6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m22 17-8.5-8.5-5 5L2 7"

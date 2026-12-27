@@ -1,0 +1,8 @@
+// touchpad-off — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 20v-6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M19.656 14H22"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 14h12"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m2 2 20 20"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9.656 4H20a2 2 0 0 1 2 2v10.344"

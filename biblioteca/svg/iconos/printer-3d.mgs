@@ -1,0 +1,9 @@
+// printer-3d — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10 11v1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 8h8"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15 20v-3a1 1 0 00-1-1H9a1 1 0 00-1 1v3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 20h16"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 22V4a2 2 0 012-2h12a2 2 0 012 2v18"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 8h4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8.635 10.093A2 2 0 018 8.631V7a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 01-.293.707l-1 1a1 1 0 01-1.414 0z"

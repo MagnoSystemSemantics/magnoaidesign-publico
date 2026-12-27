@@ -1,0 +1,13 @@
+// calendar-check-2 — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M 19 3 L 5 3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M 21 13 L 21 5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M 21 5 A2 2 0 0 0 19 3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M 3 19 A2 2 0 0 0 5 21"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M 3 5 L 3 19"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M 5 3 A2 2 0 0 0 3 5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m16 19 2 2 4-4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 2v3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3 9h18"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5 21 L12.5 21"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 2v3"

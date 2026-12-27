@@ -1,0 +1,6 @@
+// hard-drive — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10 16h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.212 11.577a2 2 0 0 0-.212.896V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5.527a2 2 0 0 0-.212-.896L18.55 5.11A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21.946 12.013H2.054"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6 16h.01"

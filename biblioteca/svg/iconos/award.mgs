@@ -1,0 +1,4 @@
+// award — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6.0 8.0 A6.0 6.0 0 1 0 18.0 8.0 A6.0 6.0 0 1 0 6.0 8.0 Z"

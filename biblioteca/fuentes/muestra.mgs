@@ -1,0 +1,11 @@
+lienzo 1080 1100 fondo="#ffffff"
+texto "Bebas Neue JAZZ 123" x=40 y=20 { fuente "Bebas Neue" tamaño=80; color "#111" }
+texto "Anton JAZZ NIGHT" x=40 y=120 { fuente "Anton" tamaño=80; color "#111" }
+texto "Oswald 700 Barbería" x=40 y=220 { fuente "Oswald" peso=700 tamaño=70; color "#111" }
+texto "Montserrat 700 Lista para usar" x=40 y=320 { fuente "Montserrat" peso=700 tamaño=56; color "#111" }
+texto "Playfair Display Peluquería" x=40 y=410 { fuente "Playfair Display" peso=700 tamaño=64; color "#111" }
+texto "Abril Fatface Salón" x=40 y=510 { fuente "Abril Fatface" tamaño=70; color "#111" }
+texto "Permanent Marker ¡Ven!" x=40 y=610 { fuente "Permanent Marker" tamaño=70; color "#111" }
+texto "Caveat Brush melodías" x=40 y=710 { fuente "Caveat Brush" tamaño=80; color "#111" }
+texto "Rye BARBERÍA" x=40 y=810 { fuente "Rye" tamaño=70; color "#111" }
+texto "Sancreek Barbería" x=40 y=920 { fuente "Sancreek" tamaño=80; color "#111" }

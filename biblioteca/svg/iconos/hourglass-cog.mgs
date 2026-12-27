@@ -1,0 +1,15 @@
+// hourglass-cog — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m14.305 19.53.923-.382"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m15.228 16.852-.923-.383"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m16.852 15.228-.383-.923"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m16.852 20.772-.383.924"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17 2v4.172a2 2 0 0 1-.586 1.414l-8.828 8.828A2 2 0 0 0 7 17.828V22"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m19.148 15.228.383-.923"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m19.53 21.696-.382-.924"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m20.772 16.852.924-.383"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m20.772 19.148.924.383"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5 22h6.159"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5 2h14"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7 2v4.172a2 2 0 0 0 .586 1.414l5.188 5.188"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15.0 18.0 A3.0 3.0 0 1 0 21.0 18.0 A3.0 3.0 0 1 0 15.0 18.0 Z"

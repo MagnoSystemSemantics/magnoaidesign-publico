@@ -1,0 +1,7 @@
+// plug-2 — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 2v6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15 2v6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 17v5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5 8h14"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6 11V8h12v3a6 6 0 1 1-12 0Z"

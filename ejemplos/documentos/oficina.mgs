@@ -1,0 +1,72 @@
+// Tres papeles de oficina en un solo archivo, con los mismos datos.
+//   magnoaidesign pdf oficina.mgs                       los tres
+//   magnoaidesign pdf oficina.mgs --pieza cotizacion    uno
+datos-prueba "oficina.json"
+
+pieza "cotizacion" {
+    lienzo "carta" fondo="#ffffff"
+    forma ancho=250 alto=1056 color="#1f3d36"
+    grupo paginas="primera" {
+        texto "{{empresa.nombre}}" x=44 y=60 ancho=180 ajustar=#true { fuente "Archivo Black" tamaño=30 interlineado=1.05; color "#ffffff" }
+        texto "Para" x=44 y=236 { fuente "Lato" tamaño=14; color "#a9c4b8" }
+        texto "{{cliente.nombre}}\n{{cliente.contacto}}" x=44 y=256 ancho=180 { fuente "Lato" peso=700 tamaño=17 interlineado=1.35; color "#ffffff" }
+        texto "Vale hasta el" x=44 y=336 { fuente "Lato" tamaño=14; color "#a9c4b8" }
+        texto "{{vence|fecha:d de mes de aaaa}}" x=44 y=356 { fuente "Lato" peso=700 tamaño=17; color "#ffffff" }
+        texto "Total" x=44 y=436 { fuente "Lato" tamaño=14; color "#a9c4b8" }
+        texto "{{total|moneda}}" x=44 y=454 { fuente "Archivo Black" tamaño=28; color "#f2c14e" }
+        texto "Cotización {{numero}}" x=292 y=58 { fuente "Archivo Black" tamaño=34; color "#1f3d36" }
+        texto "{{fecha|fecha:d de mes de aaaa}}" x=292 y=106 { fuente "Lato" tamaño=15; color "#5d6b66" }
+    }
+    texto "{{empresa.lugar}}\n{{empresa.telefono}}\n{{empresa.correo}}" x=44 y=944 ancho=190 { fuente "Lato" tamaño=13 interlineado=1.5; color "#a9c4b8" }
+    flujo x=292 y=170 ancho=476 hasta=990 sigue=60 separacion=26 {
+        repetir "trabajos" {
+            grupo {
+                texto "{{.que}}" ancho=330 ajustar=#true { fuente "Lato" peso=700 tamaño=19; color "#17201d" }
+                texto "{{.detalle}}" y=27 ancho=330 ajustar=#true { fuente "Lato" tamaño=14 interlineado=1.4; color "#5d6b66" }
+                texto "{{.cantidad}} × {{.precio|moneda}}" y=52 { fuente "Lato" tamaño=14; color "#5d6b66" }
+                texto "{{.importe|moneda}}" x=476 y=0 { fuente "Archivo Black" tamaño=19; color "#1f3d36"; alinear "derecha" }
+                forma y=88 ancho=476 alto=1 color="#cfd8d4"
+            }
+        }
+        grupo {
+            texto "Se empieza con la mitad. El resto, al entregar.\nSi algo cambia, se cotiza de nuevo antes de hacerlo." ancho=476 { fuente "Lato" tamaño=15 interlineado=1.5; color "#17201d" }
+            forma y=128 ancho=220 alto=1 color="#17201d"
+            texto "Aceptado por {{cliente.nombre}}" y=138 { fuente "Lato" tamaño=13; color "#5d6b66" }
+        }
+    }
+}
+
+pieza "estado-de-cuenta" {
+    lienzo "carta" fondo="#ffffff"
+    texto "{{cliente.nombre}}" x=64 y=56 { fuente "Oswald" peso=700 tamaño=22; color "#22223b" }
+    texto "{{empresa.nombre}} · al {{fecha|fecha:d de mes de aaaa}}" x=64 y=90 { fuente "Lato" tamaño=14; color "#6b6b80" }
+    texto "{{saldo|moneda}}" x=58 y=140 paginas="primera" { fuente "Oswald" peso=700 tamaño=104 espaciado=-0.02; color "#22223b" }
+    texto "Saldo pendiente. Se paga antes del {{vence|fecha:d de mes}}." x=64 y=290 paginas="primera" { fuente "Lato" tamaño=18; color "#b3322c" }
+    texto "Página {{pagina}} de {{paginas}}" x=752 y=1006 { fuente "Lato" tamaño=12; color "#6b6b80"; alinear "derecha" }
+    tabla "movimientos" x=64 y=366 ancho=688 hasta=980 sigue=130 linea="#dcdce6" relleno=0 relleno-alto=13 {
+        encabezado color="#6b6b80" { fuente "Lato" tamaño=13 }
+        cuerpo color="#22223b" { fuente "Lato" tamaño=16 }
+        columna "Fecha" "{{.fecha|fecha}}" ancho=120
+        columna "Movimiento" "{{.que}}"
+        columna "Cargo" "{{.cargo|moneda}}" ancho=120 alinear="derecha"
+        columna "Abono" "{{.abono|moneda}}" ancho=120 alinear="derecha"
+        columna "Saldo" "{{.saldo|moneda}}" ancho=120 alinear="derecha" negrita=#true
+        total "Pendiente" "{{saldo|moneda}}" fuerte=#true color="#b3322c"
+    }
+}
+
+pieza "constancia" {
+    lienzo "carta" fondo="#ffffff"
+    forma x=0 y=0 ancho=816 alto=18 color="#7a1f2b"
+    texto "{{empresa.nombre}}" x=408 y=84 { fuente "Playfair Display" peso=700 tamaño=30; color "#7a1f2b"; alinear "centro" }
+    texto "{{empresa.lugar}} · {{empresa.telefono}}" x=408 y=130 { fuente "Lato" tamaño=14; color "#6d6266"; alinear "centro" }
+    texto "Constancia de trabajo" x=408 y=250 { fuente "Playfair Display" peso=700 tamaño=44; color "#231c1e"; alinear "centro" }
+    flujo x=118 y=370 ancho=580 hasta=940 separacion=20 {
+        texto "Se hace constar que {{persona.nombre}} trabaja en {{empresa.nombre}} como {{persona.cargo}} desde el {{persona.desde|fecha:d de mes de aaaa}}, y que hasta la fecha ha cumplido con su puesto." { fuente "Lato" tamaño=18 interlineado=1.7; color "#231c1e" }
+        texto "Se extiende a quien le interese, en San Pedro Sula, el {{fecha|fecha:d de mes de aaaa}}." { fuente "Lato" tamaño=18 interlineado=1.7; color "#231c1e" }
+    }
+    forma x=118 y=800 ancho=270 alto=1 color="#231c1e"
+    texto "Firma y sello" x=118 y=812 { fuente "Lato" tamaño=14; color "#6d6266" }
+    qr "{{verificar}}" x=598 y=738 tamaño=100 margen=0 color="#231c1e"
+    texto "Se verifica aquí" x=648 y=848 { fuente "Lato" tamaño=13; color "#6d6266"; alinear "centro" }
+}

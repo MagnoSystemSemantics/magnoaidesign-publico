@@ -1,0 +1,12 @@
+// Catálogo de componentes con parámetros
+lienzo 1500 1250 fondo="#f4f1ea"
+incluir "etiqueta-titulo.mgs" x=60 y=50 texto="COMPONENTES · ALTO NIVEL" color="#2b2b2b"
+incluir "titular-sombra.mgs" x=460 y=120 texto="¡YA ABRIMOS!" tam=130
+incluir "estallido-precio.mgs" x=1060 y=60 precio="L 500" detalle="al mes"
+incluir "pildora.mgs" x=60 y=420 texto="Todo incluido"
+incluir "pildora.mgs" x=520 y=420 texto="Pedí tu demostración" fondo="#eeb556" color="#000026" ancho=560 centro=280
+incluir "foto-circulo.mgs" x=60 y=580 escala=0.8
+incluir "chapita.mgs" x=420 y=600 texto="L 45"
+incluir "chapita.mgs" x=560 y=600 texto="L 28" fondo="#e5484d"
+incluir "barra-contacto.mgs" x=420 y=780 telefono="9999-9999" lugar="Tegucigalpa"
+incluir "papel-rasgado.mgs" x=0 y=1000 escala=1.39 color="#ffffff"

@@ -1,0 +1,463 @@
+// El reloj de Paolo Uccello en Florencia. La aguja se recortó de la foto para que dé la vuelta.
+lienzo 1080 1920 fondo="#301409" fps=24 duracion="43.6s"
+pista desde="0.00s" hasta="4.55s" { grupo { clave "0.00s" opacidad=1; clave "0.01s" opacidad=1;
+  grupo pivote="0,0" { clave "0.00s" x=-1450.0 y=-706.7 escala=1.55; clave "4.45s" x=-769.6 y=-231.0 escala=1.02 curva="suave"; imagen src="assets/reloj.jpg" ancho=2600
+    grupo x=805.0 y=536.0 pivote="490.9,490.8" { clave "0.00s" rotacion=77.30; clave "4.55s" rotacion=-27.70 curva="lineal"; imagen src="assets/sombra-aguja.png" ancho=980 }
+    grupo x=793.0 y=520.0 pivote="490.9,490.8" { clave "0.00s" rotacion=77.30; clave "4.55s" rotacion=-27.70 curva="lineal"; imagen src="assets/aguja.png" ancho=980 }
+  }
+  forma tipo="rect" y=1200 ancho=1080 alto=720 degradado="#30140900 #301409d8 #301409f0" angulo=90
+} }
+pista desde="4.15s" hasta="7.91s" { grupo { clave "0.00s" opacidad=0; clave "0.45s" opacidad=1; grupo pivote="0,0" { clave "0.00s" x=-728 y=-399 escala=0.98; clave "3.76s" x=-1724 y=-1060 escala=1.75 curva="suave"; imagen src="assets/nave.jpg" ancho=2600 }
+  forma tipo="rect" y=1150 ancho=1080 alto=770 degradado="#30140900 #301409e0 #301409" angulo=90 } }
+pista desde="7.51s" hasta="10.84s" { grupo { clave "0.00s" opacidad=0; clave "0.45s" opacidad=1;
+  grupo pivote="0,0" { clave "0.00s" x=-872.3 y=-311.9 escala=1.1; clave "3.13s" x=-268.9 y=123.2 escala=0.63 curva="suave"; imagen src="assets/reloj.jpg" ancho=2600
+    forma tipo="circulo" x=1470 y=1750 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="1.47s" dura="0.25s" }
+    forma tipo="circulo" x=1658 y=1672 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="1.53s" dura="0.25s" }
+    forma tipo="circulo" x=1821 y=1547 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="1.58s" dura="0.25s" }
+    forma tipo="circulo" x=1945 y=1385 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="1.64s" dura="0.25s" }
+    forma tipo="circulo" x=2023 y=1196 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="1.69s" dura="0.25s" }
+    forma tipo="circulo" x=2050 y=994 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="1.75s" dura="0.25s" }
+    forma tipo="circulo" x=2023 y=791 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="1.80s" dura="0.25s" }
+    forma tipo="circulo" x=1945 y=602 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="1.86s" dura="0.25s" }
+    forma tipo="circulo" x=1821 y=440 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="1.91s" dura="0.25s" }
+    forma tipo="circulo" x=1658 y=316 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="1.97s" dura="0.25s" }
+    forma tipo="circulo" x=1470 y=237 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="2.02s" dura="0.25s" }
+    forma tipo="circulo" x=1267 y=211 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="2.08s" dura="0.25s" }
+    forma tipo="circulo" x=1064 y=237 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="2.13s" dura="0.25s" }
+    forma tipo="circulo" x=875 y=316 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="2.19s" dura="0.25s" }
+    forma tipo="circulo" x=713 y=440 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="2.24s" dura="0.25s" }
+    forma tipo="circulo" x=589 y=602 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="2.30s" dura="0.25s" }
+    forma tipo="circulo" x=511 y=791 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="2.35s" dura="0.25s" }
+    forma tipo="circulo" x=484 y=994 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="2.41s" dura="0.25s" }
+    forma tipo="circulo" x=511 y=1196 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="2.46s" dura="0.25s" }
+    forma tipo="circulo" x=589 y=1385 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="2.52s" dura="0.25s" }
+    forma tipo="circulo" x=713 y=1547 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="2.57s" dura="0.25s" }
+    forma tipo="circulo" x=875 y=1672 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="2.63s" dura="0.25s" }
+    forma tipo="circulo" x=1064 y=1750 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="2.68s" dura="0.25s" }
+    forma tipo="circulo" x=1267 y=1777 ancho=34 alto=34 color="#f49a0e" { entra "crece" en="2.74s" dura="0.25s" }
+    grupo x=805.0 y=536.0 pivote="490.9,490.8" { clave "0.30s" rotacion=-27.70; clave "3.33s" rotacion=-53.20 curva="lineal"; imagen src="assets/sombra-aguja.png" ancho=980 }
+    grupo x=793.0 y=520.0 pivote="490.9,490.8" { clave "0.30s" rotacion=-27.70; clave "3.33s" rotacion=-53.20 curva="lineal"; imagen src="assets/aguja.png" ancho=980 }
+  }
+  forma tipo="rect" y=1200 ancho=1080 alto=720 degradado="#30140900 #301409d8 #301409f0" angulo=90
+} }
+pista desde="10.44s" hasta="14.72s" { grupo { clave "0.00s" opacidad=0; clave "0.40s" opacidad=1;
+  forma tipo="rect" ancho=1080 alto=1920 color="#301409"
+  grupo { clave "0.00s" y=0; clave "0.20s" y=0; clave "4.17s" y=640 curva="suave"; forma tipo="circulo" x=390 y=330 ancho=300 alto=300 color="#f49a0e" }
+  forma tipo="ruta" d="M-20 1010 C120 990 200 930 300 960 L300 880 L360 880 L360 960 L430 960 L430 850 C430 740 610 740 610 850 L610 960 L680 960 L680 700 L720 650 L760 700 L760 960 L840 960 C920 950 980 990 1100 980 L1100 1940 L-20 1940 Z" color="#301409"
+  forma tipo="ruta" d="M-20 1010 C120 990 200 930 300 960 L300 880 L360 880 L360 960 L430 960 L430 850 C430 740 610 740 610 850 L610 960 L680 960 L680 700 L720 650 L760 700 L760 960 L840 960 C920 950 980 990 1100 980" color="#0000" borde="#ffeee8" grosor=4
+  grupo opacidad=0 { clave "0.00s" opacidad=0; clave "3.77s" opacidad=0; clave "4.17s" opacidad=1; texto "hora uno" x=318 y=420 { fuente "Jost Light" tamaño=120; color "#f49a0e" } }
+} }
+pista desde="14.32s" hasta="21.59s" { grupo { clave "0.00s" opacidad=0; clave "0.45s" opacidad=1;
+  grupo pivote="0,0" { clave "0.00s" x=-256.0 y=133.3 escala=0.62; clave "3.43s" x=-333.1 y=72.7 escala=0.68 curva="suave"; clave "4.53s" x=-523.9 y=-450.8 escala=1.0 curva="suave"; clave "7.17s" x=-562.4 y=-481.1 escala=1.03 curva="suave"; imagen src="assets/reloj.jpg" ancho=2600
+    forma tipo="ruta" d="M892 1237 L578 1418 A815 815 0 0 0 708 1587 L964 1330 A452 452 0 0 1 892 1237 Z" color="#f49a0e99" { entra "aparece" en="5.13s" dura="0.2s" }
+    forma tipo="ruta" d="M964 1330 L708 1587 A815 815 0 0 0 876 1717 L1058 1402 A452 452 0 0 1 964 1330 Z" color="#f49a0e99" { entra "aparece" en="5.41s" dura="0.2s" }
+    forma tipo="ruta" d="M1058 1402 L876 1717 A815 815 0 0 0 1073 1798 L1167 1447 A452 452 0 0 1 1058 1402 Z" color="#f49a0e99" { entra "aparece" en="5.69s" dura="0.2s" }
+    forma tipo="ruta" d="M1167 1447 L1073 1798 A815 815 0 0 0 1284 1826 L1284 1463 A452 452 0 0 1 1167 1447 Z" color="#f49a0e99" { entra "aparece" en="5.97s" dura="0.2s" }
+    grupo x=805.0 y=536.0 pivote="490.9,490.8" { clave "0.00s" rotacion=39.80; clave "3.33s" rotacion=-20.20 curva="suave"; clave "4.53s" rotacion=-80.20 curva="suave"; clave "7.17s" rotacion=-82.45 curva="lineal"; imagen src="assets/sombra-aguja.png" ancho=980 }
+    grupo x=793.0 y=520.0 pivote="490.9,490.8" { clave "0.00s" rotacion=39.80; clave "3.33s" rotacion=-20.20 curva="suave"; clave "4.53s" rotacion=-80.20 curva="suave"; clave "7.17s" rotacion=-82.45 curva="lineal"; imagen src="assets/aguja.png" ancho=980 }
+  }
+  forma tipo="rect" y=1200 ancho=1080 alto=720 degradado="#30140900 #301409d8 #301409f0" angulo=90
+} }
+pista desde="21.29s" hasta="24.78s" { grupo { clave "0.00s" opacidad=0; clave "0.40s" opacidad=1; forma tipo="rect" ancho=1080 alto=1920 color="#301409"
+  grupo { clave "0.00s" y=0; clave "0.10s" y=0; clave "3.29s" y=500 curva="suave"; forma tipo="circulo" x=660 y=260 ancho=260 alto=260 color="#f49a0e" }
+  forma tipo="rect" x=60 y=1130 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="0.10s" dura="0.1s" }
+  forma tipo="rect" x=210 y=1130 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="0.15s" dura="0.1s" }
+  forma tipo="rect" x=360 y=1130 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="0.20s" dura="0.1s" }
+  forma tipo="rect" x=510 y=1130 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="0.25s" dura="0.1s" }
+  forma tipo="rect" x=60 y=1056 ancho=67 alto=66 color="#f5c5b4" { entra "aparece" en="0.30s" dura="0.1s" }
+  forma tipo="rect" x=135 y=1056 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="0.35s" dura="0.1s" }
+  forma tipo="rect" x=285 y=1056 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="0.40s" dura="0.1s" }
+  forma tipo="rect" x=435 y=1056 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="0.45s" dura="0.1s" }
+  forma tipo="rect" x=585 y=1056 ancho=67 alto=66 color="#f5c5b4" { entra "aparece" en="0.50s" dura="0.1s" }
+  forma tipo="rect" x=60 y=982 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="0.55s" dura="0.1s" }
+  forma tipo="rect" x=210 y=982 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="0.60s" dura="0.1s" }
+  forma tipo="rect" x=360 y=982 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="0.65s" dura="0.1s" }
+  forma tipo="rect" x=510 y=982 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="0.70s" dura="0.1s" }
+  forma tipo="rect" x=60 y=908 ancho=67 alto=66 color="#f5c5b4" { entra "aparece" en="0.75s" dura="0.1s" }
+  forma tipo="rect" x=135 y=908 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="0.80s" dura="0.1s" }
+  forma tipo="rect" x=285 y=908 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="0.85s" dura="0.1s" }
+  forma tipo="rect" x=435 y=908 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="0.90s" dura="0.1s" }
+  forma tipo="rect" x=585 y=908 ancho=67 alto=66 color="#f5c5b4" { entra "aparece" en="0.95s" dura="0.1s" }
+  forma tipo="rect" x=60 y=834 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="1.00s" dura="0.1s" }
+  forma tipo="rect" x=210 y=834 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="1.05s" dura="0.1s" }
+  forma tipo="rect" x=360 y=834 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="1.10s" dura="0.1s" }
+  forma tipo="rect" x=510 y=834 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="1.15s" dura="0.1s" }
+  forma tipo="rect" x=60 y=760 ancho=67 alto=66 color="#f5c5b4" { entra "aparece" en="1.20s" dura="0.1s" }
+  forma tipo="rect" x=135 y=760 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="1.25s" dura="0.1s" }
+  forma tipo="rect" x=285 y=760 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="1.30s" dura="0.1s" }
+  forma tipo="rect" x=435 y=760 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="1.35s" dura="0.1s" }
+  forma tipo="rect" x=585 y=760 ancho=67 alto=66 color="#f5c5b4" { entra "aparece" en="1.40s" dura="0.1s" }
+  forma tipo="rect" x=60 y=686 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="1.45s" dura="0.1s" }
+  forma tipo="rect" x=210 y=686 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="1.50s" dura="0.1s" }
+  forma tipo="rect" x=360 y=686 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="1.55s" dura="0.1s" }
+  forma tipo="rect" x=510 y=686 ancho=142 alto=66 color="#f5c5b4" { entra "aparece" en="1.60s" dura="0.1s" }
+  forma tipo="ruta" d="M700 1196 L700 960 L850 830 L1000 960 L1000 1196 Z" color="#301409" borde="#ffeee8" grosor=4
+  forma tipo="rect" x=795 y=1000 ancho=110 alto=110 color="#f49a0e" opacidad=0.12 { clave "0.00s" opacidad=0.12; clave "1.98s" opacidad=0.12; clave "2.38s" opacidad=1; }
+  forma tipo="linea" x=0 y=1198 x2=1080 y2=0 borde="#ffeee8" grosor=4
+} }
+pista desde="24.38s" hasta="31.93s" { grupo { clave "0.00s" opacidad=0; clave "0.45s" opacidad=1; escena3d ancho=1080 alto=1920 campo=46 resplandor=0.9 {
+  luz dir="0 1 0.4" ambiente=0.5; niebla color="#301409" desde=16 hasta=42
+  camara { clave "0s" pos="0 3.6 15" mira="0 0.2 0"; clave "1.80s" pos="0 5 15" mira="0 -0.6 0"; clave "6.05s" pos="0 13 11" mira="0 -0.4 2.6"; clave "7.55s" pos="0 17 6" mira="0 0 2.9" }
+  plano pos="0 0 0" tam="120 1 120" color="#a8562a"
+  cilindro pos="0 0.9 0" tam="0.14 1.8 0.14" color="#ffeee8"
+  esfera pos="4.6 1.2 -9" tam="1.7 1.7 1.7" color="#f49a0e" brillo=1 { clave "1.80s" pos="4.60 1.20 -9"; clave "2.22s" pos="4.44 2.13 -9"; clave "2.64s" pos="3.98 3.00 -9"; clave "3.06s" pos="3.25 3.75 -9"; clave "3.48s" pos="2.30 4.32 -9"; clave "3.90s" pos="1.19 4.68 -9"; clave "4.32s" pos="0.00 4.80 -9"; clave "4.75s" pos="-1.19 4.68 -9"; clave "5.17s" pos="-2.30 4.32 -9"; clave "5.59s" pos="-3.25 3.75 -9"; clave "6.01s" pos="-3.98 3.00 -9"; clave "6.43s" pos="-4.44 2.13 -9"; clave "6.85s" pos="-4.60 1.20 -9" }
+  conjunto "sombra" pos="0 0.03 0" { clave "1.80s" pos="0 0.03 0" giro="0 -90.0 0"; clave "2.22s" pos="0 0.03 0" giro="0 -75.0 0"; clave "2.64s" pos="0 0.03 0" giro="0 -60.0 0"; clave "3.06s" pos="0 0.03 0" giro="0 -45.0 0"; clave "3.48s" pos="0 0.03 0" giro="0 -30.0 0"; clave "3.90s" pos="0 0.03 0" giro="0 -15.0 0"; clave "4.32s" pos="0 0.03 0" giro="0 0.0 0"; clave "4.75s" pos="0 0.03 0" giro="0 15.0 0"; clave "5.17s" pos="0 0.03 0" giro="0 30.0 0"; clave "5.59s" pos="0 0.03 0" giro="0 45.0 0"; clave "6.01s" pos="0 0.03 0" giro="0 60.0 0"; clave "6.43s" pos="0 0.03 0" giro="0 75.0 0"; clave "6.85s" pos="0 0.03 0" giro="0 90.0 0"; caja pos="0 0 1.45" tam="0.17 0.02 2.9" color="#2a0f05" }
+  esfera pos="-3.35 0.05 0.00" tam="0.3 0.16 0.3" color="#ffeee8" brillo=0.05 { clave "0s" brillo=0.05; clave "1.75s" brillo=0.05; clave "2.00s" brillo=0.9 }
+  esfera pos="-2.90 0.05 1.68" tam="0.3 0.16 0.3" color="#ffeee8" brillo=0.05 { clave "0s" brillo=0.05; clave "2.59s" brillo=0.05; clave "2.84s" brillo=0.9 }
+  esfera pos="-1.67 0.05 2.90" tam="0.3 0.16 0.3" color="#ffeee8" brillo=0.05 { clave "0s" brillo=0.05; clave "3.43s" brillo=0.05; clave "3.68s" brillo=0.9 }
+  esfera pos="-0.00 0.05 3.35" tam="0.3 0.16 0.3" color="#ffeee8" brillo=0.05 { clave "0s" brillo=0.05; clave "4.27s" brillo=0.05; clave "4.52s" brillo=0.9 }
+  esfera pos="1.67 0.05 2.90" tam="0.3 0.16 0.3" color="#ffeee8" brillo=0.05 { clave "0s" brillo=0.05; clave "5.12s" brillo=0.05; clave "5.37s" brillo=0.9 }
+  esfera pos="2.90 0.05 1.68" tam="0.3 0.16 0.3" color="#ffeee8" brillo=0.05 { clave "0s" brillo=0.05; clave "5.96s" brillo=0.05; clave "6.21s" brillo=0.9 }
+  esfera pos="3.35 0.05 0.00" tam="0.3 0.16 0.3" color="#ffeee8" brillo=0.05 { clave "0s" brillo=0.05; clave "6.80s" brillo=0.05; clave "7.05s" brillo=0.9 }
+} } }
+pista desde="31.63s" hasta="36.12s" { grupo { clave "0.00s" opacidad=0; clave "0.40s" opacidad=1; forma tipo="rect" ancho=1080 alto=1920 color="#301409"
+  grupo x=200 y=230 pivote="0,0" { entra "crece" en="0.15s" dura="0.4s"; forma tipo="circulo" x=-135 y=-135 ancho=270 alto=270 color="#ffeee8"
+    forma tipo="circulo" x=-5.0 y=-120.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=110.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-5.0 y=110.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-120.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    grupo pivote="0,0" { clave "0s" rotacion=85.7; clave "4.49s" rotacion=624.5 curva="lineal"; forma tipo="linea" x2=0 y2=-95 borde="#301409" grosor=7 }
+    grupo pivote="0,0" { clave "0s" rotacion=85.7; clave "4.49s" rotacion=130.6 curva="lineal"; forma tipo="linea" x2=0 y2=-62 borde="#301409" grosor=11 }
+    forma tipo="circulo" x=-11 y=-11 ancho=22 alto=22 color="#f49a0e" }
+  grupo x=540 y=230 pivote="0,0" { entra "crece" en="0.24s" dura="0.4s"; forma tipo="circulo" x=-135 y=-135 ancho=270 alto=270 color="#f5c5b4"
+    forma tipo="circulo" x=-5.0 y=-120.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=110.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-5.0 y=110.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-120.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    grupo pivote="0,0" { clave "0s" rotacion=195.9; clave "4.49s" rotacion=734.7 curva="lineal"; forma tipo="linea" x2=0 y2=-95 borde="#301409" grosor=7 }
+    grupo pivote="0,0" { clave "0s" rotacion=195.9; clave "4.49s" rotacion=240.8 curva="lineal"; forma tipo="linea" x2=0 y2=-62 borde="#301409" grosor=11 }
+    forma tipo="circulo" x=-11 y=-11 ancho=22 alto=22 color="#f49a0e" }
+  grupo x=880 y=230 pivote="0,0" { entra "crece" en="0.33s" dura="0.4s"; forma tipo="circulo" x=-135 y=-135 ancho=270 alto=270 color="#ffeee8"
+    forma tipo="circulo" x=-5.0 y=-120.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=110.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-5.0 y=110.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-120.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    grupo pivote="0,0" { clave "0s" rotacion=133.2; clave "4.49s" rotacion=672.0 curva="lineal"; forma tipo="linea" x2=0 y2=-95 borde="#301409" grosor=7 }
+    grupo pivote="0,0" { clave "0s" rotacion=133.2; clave "4.49s" rotacion=178.1 curva="lineal"; forma tipo="linea" x2=0 y2=-62 borde="#301409" grosor=11 }
+    forma tipo="circulo" x=-11 y=-11 ancho=22 alto=22 color="#f49a0e" }
+  grupo x=200 y=550 pivote="0,0" { entra "crece" en="0.42s" dura="0.4s"; forma tipo="circulo" x=-135 y=-135 ancho=270 alto=270 color="#f5c5b4"
+    forma tipo="circulo" x=-5.0 y=-120.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=110.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-5.0 y=110.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-120.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    grupo pivote="0,0" { clave "0s" rotacion=217.4; clave "4.49s" rotacion=756.2 curva="lineal"; forma tipo="linea" x2=0 y2=-95 borde="#301409" grosor=7 }
+    grupo pivote="0,0" { clave "0s" rotacion=217.4; clave "4.49s" rotacion=262.3 curva="lineal"; forma tipo="linea" x2=0 y2=-62 borde="#301409" grosor=11 }
+    forma tipo="circulo" x=-11 y=-11 ancho=22 alto=22 color="#f49a0e" }
+  grupo x=540 y=550 pivote="0,0" { entra "crece" en="0.51s" dura="0.4s"; forma tipo="circulo" x=-135 y=-135 ancho=270 alto=270 color="#ffeee8"
+    forma tipo="circulo" x=-5.0 y=-120.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=110.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-5.0 y=110.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-120.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    grupo pivote="0,0" { clave "0s" rotacion=225.3; clave "4.49s" rotacion=764.1 curva="lineal"; forma tipo="linea" x2=0 y2=-95 borde="#301409" grosor=7 }
+    grupo pivote="0,0" { clave "0s" rotacion=225.3; clave "4.49s" rotacion=270.2 curva="lineal"; forma tipo="linea" x2=0 y2=-62 borde="#301409" grosor=11 }
+    forma tipo="circulo" x=-11 y=-11 ancho=22 alto=22 color="#f49a0e" }
+  grupo x=880 y=550 pivote="0,0" { entra "crece" en="0.60s" dura="0.4s"; forma tipo="circulo" x=-135 y=-135 ancho=270 alto=270 color="#f5c5b4"
+    forma tipo="circulo" x=-5.0 y=-120.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=110.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-5.0 y=110.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-120.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    grupo pivote="0,0" { clave "0s" rotacion=23.6; clave "4.49s" rotacion=562.4 curva="lineal"; forma tipo="linea" x2=0 y2=-95 borde="#301409" grosor=7 }
+    grupo pivote="0,0" { clave "0s" rotacion=23.6; clave "4.49s" rotacion=68.5 curva="lineal"; forma tipo="linea" x2=0 y2=-62 borde="#301409" grosor=11 }
+    forma tipo="circulo" x=-11 y=-11 ancho=22 alto=22 color="#f49a0e" }
+  grupo x=200 y=870 pivote="0,0" { entra "crece" en="0.69s" dura="0.4s"; forma tipo="circulo" x=-135 y=-135 ancho=270 alto=270 color="#ffeee8"
+    forma tipo="circulo" x=-5.0 y=-120.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=110.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-5.0 y=110.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-120.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    grupo pivote="0,0" { clave "0s" rotacion=4.7; clave "4.49s" rotacion=543.5 curva="lineal"; forma tipo="linea" x2=0 y2=-95 borde="#301409" grosor=7 }
+    grupo pivote="0,0" { clave "0s" rotacion=4.7; clave "4.49s" rotacion=49.6 curva="lineal"; forma tipo="linea" x2=0 y2=-62 borde="#301409" grosor=11 }
+    forma tipo="circulo" x=-11 y=-11 ancho=22 alto=22 color="#f49a0e" }
+  grupo x=540 y=870 pivote="0,0" { entra "crece" en="0.78s" dura="0.4s"; forma tipo="circulo" x=-135 y=-135 ancho=270 alto=270 color="#f5c5b4"
+    forma tipo="circulo" x=-5.0 y=-120.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=110.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-5.0 y=110.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-120.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    grupo pivote="0,0" { clave "0s" rotacion=301.5; clave "4.49s" rotacion=840.3 curva="lineal"; forma tipo="linea" x2=0 y2=-95 borde="#301409" grosor=7 }
+    grupo pivote="0,0" { clave "0s" rotacion=301.5; clave "4.49s" rotacion=346.4 curva="lineal"; forma tipo="linea" x2=0 y2=-62 borde="#301409" grosor=11 }
+    forma tipo="circulo" x=-11 y=-11 ancho=22 alto=22 color="#f49a0e" }
+  grupo x=880 y=870 pivote="0,0" { entra "crece" en="0.87s" dura="0.4s"; forma tipo="circulo" x=-135 y=-135 ancho=270 alto=270 color="#ffeee8"
+    forma tipo="circulo" x=-5.0 y=-120.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=110.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-5.0 y=110.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-120.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    grupo pivote="0,0" { clave "0s" rotacion=93.4; clave "4.49s" rotacion=632.2 curva="lineal"; forma tipo="linea" x2=0 y2=-95 borde="#301409" grosor=7 }
+    grupo pivote="0,0" { clave "0s" rotacion=93.4; clave "4.49s" rotacion=138.3 curva="lineal"; forma tipo="linea" x2=0 y2=-62 borde="#301409" grosor=11 }
+    forma tipo="circulo" x=-11 y=-11 ancho=22 alto=22 color="#f49a0e" }
+  grupo x=200 y=1190 pivote="0,0" { entra "crece" en="0.96s" dura="0.4s"; forma tipo="circulo" x=-135 y=-135 ancho=270 alto=270 color="#f5c5b4"
+    forma tipo="circulo" x=-5.0 y=-120.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=110.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-5.0 y=110.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-120.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    grupo pivote="0,0" { clave "0s" rotacion=84.4; clave "4.49s" rotacion=623.2 curva="lineal"; forma tipo="linea" x2=0 y2=-95 borde="#301409" grosor=7 }
+    grupo pivote="0,0" { clave "0s" rotacion=84.4; clave "4.49s" rotacion=129.3 curva="lineal"; forma tipo="linea" x2=0 y2=-62 borde="#301409" grosor=11 }
+    forma tipo="circulo" x=-11 y=-11 ancho=22 alto=22 color="#f49a0e" }
+  grupo x=540 y=1190 pivote="0,0" { entra "crece" en="1.05s" dura="0.4s"; forma tipo="circulo" x=-135 y=-135 ancho=270 alto=270 color="#ffeee8"
+    forma tipo="circulo" x=-5.0 y=-120.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=110.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-5.0 y=110.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-120.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    grupo pivote="0,0" { clave "0s" rotacion=358.4; clave "4.49s" rotacion=897.2 curva="lineal"; forma tipo="linea" x2=0 y2=-95 borde="#301409" grosor=7 }
+    grupo pivote="0,0" { clave "0s" rotacion=358.4; clave "4.49s" rotacion=403.3 curva="lineal"; forma tipo="linea" x2=0 y2=-62 borde="#301409" grosor=11 }
+    forma tipo="circulo" x=-11 y=-11 ancho=22 alto=22 color="#f49a0e" }
+  grupo x=880 y=1190 pivote="0,0" { entra "crece" en="1.14s" dura="0.4s"; forma tipo="circulo" x=-135 y=-135 ancho=270 alto=270 color="#f5c5b4"
+    forma tipo="circulo" x=-5.0 y=-120.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=110.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=94.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=52.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-5.0 y=110.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=94.6 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=52.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-120.0 y=-5.0 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-104.6 y=-62.5 ancho=10 alto=10 color="#301409"
+    forma tipo="circulo" x=-62.5 y=-104.6 ancho=10 alto=10 color="#301409"
+    grupo pivote="0,0" { clave "0s" rotacion=169.3; clave "4.49s" rotacion=708.1 curva="lineal"; forma tipo="linea" x2=0 y2=-95 borde="#301409" grosor=7 }
+    grupo pivote="0,0" { clave "0s" rotacion=169.3; clave "4.49s" rotacion=214.2 curva="lineal"; forma tipo="linea" x2=0 y2=-62 borde="#301409" grosor=11 }
+    forma tipo="circulo" x=-11 y=-11 ancho=22 alto=22 color="#f49a0e" }
+} }
+pista desde="35.82s" hasta="43.60s" { grupo { clave "0.00s" opacidad=0; clave "0.45s" opacidad=1;
+  grupo pivote="0,0" { clave "0.00s" x=-564.2 y=-69.3 escala=0.86; clave "4.53s" x=-898.0 y=-332.1 escala=1.12 curva="suave"; clave "7.78s" x=-1450.0 y=-706.7 escala=1.55 curva="suave"; imagen src="assets/reloj.jpg" ancho=2600
+    grupo x=805.0 y=536.0 pivote="490.9,490.8" { clave "0.00s" rotacion=182.30; clave "7.78s" rotacion=77.30 curva="lineal"; imagen src="assets/sombra-aguja.png" ancho=980 }
+    grupo x=793.0 y=520.0 pivote="490.9,490.8" { clave "0.00s" rotacion=182.30; clave "7.78s" rotacion=77.30 curva="lineal"; imagen src="assets/aguja.png" ancho=980 }
+  }
+  forma tipo="rect" y=1200 ancho=1080 alto=720 degradado="#30140900 #301409d8 #301409f0" angulo=90
+} }
+texto "hecho con MagnoAiDesign" x=315 y=1500 { fuente "Jost Light" tamaño=40; color "#f5c5b4"; entra "aparece" en="40.75s" dura="0.6s" }
+pista desde="0.25s" hasta="4.41s" { grupo {
+  texto "en" x=179.5 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.00s" dura="0.15s" }
+  texto "la" x=266.3 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.10s" dura="0.15s" }
+  texto "catedral" x=330.5 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.18s" dura="0.15s" }
+  texto "de" x=563.4 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.60s" dura="0.15s" }
+  texto "Florencia" x=653.7 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.76s" dura="0.15s" }
+  texto "hay" x=102.0 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.30s" dura="0.15s" }
+  texto "un" x=214.0 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.66s" dura="0.15s" }
+  texto "reloj" x=300.5 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.78s" dura="0.15s" }
+  texto "que" x=439.0 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="2.24s" dura="0.15s" }
+  texto "camina" x=562.6 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="2.38s" dura="0.15s" }
+  texto "al" x=773.1 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="2.80s" dura="0.15s" }
+  texto "revés" x=837.3 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="3.12s" dura="0.15s" }
+} }
+pista desde="4.40s" hasta="7.42s" { grupo {
+  texto "lo" x=241.7 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.00s" dura="0.15s" }
+  texto "pintó" x=311.7 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.22s" dura="0.15s" }
+  texto "Paolo" x=467.8 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.50s" dura="0.15s" }
+  texto "Uccello" x=637.0 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.78s" dura="0.15s" }
+  texto "en" x=417.3 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.16s" dura="0.15s" }
+  texto "1443," x=504.1 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.34s" dura="0.15s" }
+} }
+pista desde="7.76s" hasta="10.60s" { grupo {
+  texto "tiene" x=269.8 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.00s" dura="0.15s" }
+  texto "una" x=420.1 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.20s" dura="0.15s" }
+  texto "sola" x=537.1 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.40s" dura="0.15s" }
+  texto "aguja" x=664.2 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.62s" dura="0.15s" }
+  texto "y" x=278.6 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.04s" dura="0.15s" }
+  texto "veinticuatro" x=327.1 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.22s" dura="0.15s" }
+  texto "horas" x=653.3 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.68s" dura="0.15s" }
+} }
+pista desde="10.59s" hasta="12.37s" { grupo {
+  texto "y" x=272.3 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.00s" dura="0.15s" }
+  texto "el" x=320.7 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.10s" dura="0.15s" }
+  texto "día" x=388.1 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.20s" dura="0.15s" }
+  texto "no" x=490.6 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.34s" dura="0.15s" }
+  texto "empieza" x=580.0 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.52s" dura="0.15s" }
+  texto "a" x=338.0 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.86s" dura="0.15s" }
+  texto "medianoche:" x=388.3 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.98s" dura="0.15s" }
+} }
+pista desde="12.36s" hasta="14.42s" { grupo {
+  texto "empieza" x=315.2 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.00s" dura="0.15s" }
+  texto "cuando" x=562.7 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.26s" dura="0.15s" }
+  texto "se" x=352.6 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.46s" dura="0.15s" }
+  texto "mete" x=432.6 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.66s" dura="0.15s" }
+  texto "el" x=583.4 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.86s" dura="0.15s" }
+  texto "sol" x=650.7 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.00s" dura="0.15s" }
+} }
+pista desde="14.57s" hasta="17.91s" { grupo {
+  texto "así," x=164.7 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.00s" dura="0.15s" }
+  texto "con" x=276.4 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.50s" dura="0.15s" }
+  texto "solo" x=397.7 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.60s" dura="0.15s" }
+  texto "verlo," x=530.5 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.78s" dura="0.15s" }
+  texto "la" x=699.1 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.26s" dura="0.15s" }
+  texto "gente" x=763.3 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.32s" dura="0.15s" }
+  texto "sabía" x=161.9 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.48s" dura="0.15s" }
+  texto "cuánta" x=321.6 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.78s" dura="0.15s" }
+  texto "luz" x=515.6 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="2.10s" dura="0.15s" }
+  texto "le" x=612.2 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="2.24s" dura="0.15s" }
+  texto "quedaba" x=679.5 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="2.36s" dura="0.15s" }
+} }
+pista desde="17.90s" hasta="19.31s" { grupo {
+  texto "si" x=178.8 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.00s" dura="0.15s" }
+  texto "la" x=240.5 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.10s" dura="0.15s" }
+  texto "aguja" x=304.7 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.22s" dura="0.15s" }
+  texto "iba" x=470.4 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.44s" dura="0.15s" }
+  texto "en" x=572.9 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.54s" dura="0.15s" }
+  texto "el" x=659.7 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.64s" dura="0.15s" }
+  texto "veinte," x=727.0 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.74s" dura="0.15s" }
+} }
+pista desde="19.30s" hasta="21.39s" { grupo {
+  texto "faltaban" x=258.3 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.00s" dura="0.15s" }
+  texto "cuatro" x=487.0 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.30s" dura="0.15s" }
+  texto "horas" x=673.6 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.50s" dura="0.15s" }
+  texto "para" x=354.2 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.72s" dura="0.15s" }
+  texto "la" x=493.2 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.90s" dura="0.15s" }
+  texto "noche" x=557.4 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.04s" dura="0.15s" }
+} }
+pista desde="21.44s" hasta="24.64s" { grupo {
+  texto "alcanzaba" x=86.5 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.00s" dura="0.15s" }
+  texto "para" x=373.9 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.40s" dura="0.15s" }
+  texto "terminar" x=512.9 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.58s" dura="0.15s" }
+  texto "la" x=751.7 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.82s" dura="0.15s" }
+  texto "pared," x=815.9 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.06s" dura="0.15s" }
+  texto "o" x=267.6 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.42s" dura="0.15s" }
+  texto "para" x=323.7 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.64s" dura="0.15s" }
+  texto "volver" x=462.6 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.78s" dura="0.15s" }
+  texto "a" x=642.6 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="2.00s" dura="0.15s" }
+  texto "casa" x=692.9 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="2.14s" dura="0.15s" }
+} }
+pista desde="25.53s" hasta="28.56s" { grupo {
+  texto "en" x=41.4 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.00s" dura="0.15s" }
+  texto "Europa," x=128.2 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.16s" dura="0.15s" }
+  texto "clave" x=360.0 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.36s" dura="0.15s" }
+  texto "un" x=516.9 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.70s" dura="0.15s" }
+  texto "palo" x=603.4 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.86s" dura="0.15s" }
+  texto "en" x=740.7 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.06s" dura="0.15s" }
+  texto "el" x=827.5 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.16s" dura="0.15s" }
+  texto "suelo" x=894.8 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.24s" dura="0.15s" }
+  texto "y" x=274.7 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.50s" dura="0.15s" }
+  texto "mírelo" x=323.2 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.74s" dura="0.15s" }
+  texto "todo" x=511.5 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="2.02s" dura="0.15s" }
+  texto "el" x=655.2 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="2.14s" dura="0.15s" }
+  texto "día" x=722.6 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="2.32s" dura="0.15s" }
+} }
+pista desde="28.55s" hasta="31.53s" { grupo {
+  texto "la" x=244.7 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.00s" dura="0.15s" }
+  texto "sombra" x=309.0 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.29s" dura="0.15s" }
+  texto "da" x=529.4 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.58s" dura="0.15s" }
+  texto "la" x=616.6 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.87s" dura="0.15s" }
+  texto "vuelta" x=680.8 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.16s" dura="0.15s" }
+  texto "para" x=347.6 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.46s" dura="0.15s" }
+  texto "este" x=486.6 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.75s" dura="0.15s" }
+  texto "lado" x=614.8 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="2.04s" dura="0.15s" }
+} }
+pista desde="31.78s" hasta="35.22s" { grupo {
+  texto "los" x=70.6 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.00s" dura="0.15s" }
+  texto "relojeros" x=167.2 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.08s" dura="0.15s" }
+  texto "copiaron" x=422.6 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.54s" dura="0.15s" }
+  texto "ese" x=683.1 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.88s" dura="0.15s" }
+  texto "camino," x=796.8 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.16s" dura="0.15s" }
+  texto "y" x=191.9 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.48s" dura="0.15s" }
+  texto "así" x=240.3 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.72s" dura="0.15s" }
+  texto "quedaron" x=332.6 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.86s" dura="0.15s" }
+  texto "casi" x=613.5 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="2.18s" dura="0.15s" }
+  texto "todos" x=737.6 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="2.32s" dura="0.15s" }
+} }
+pista desde="35.97s" hasta="36.70s" { grupo {
+  texto "el" x=337.8 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.04s" dura="0.15s" }
+  texto "de" x=405.1 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.18s" dura="0.15s" }
+  texto "Florencia" x=495.4 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.28s" dura="0.15s" }
+} }
+pista desde="36.69s" hasta="37.96s" { grupo {
+  texto "va" x=201.2 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.00s" dura="0.15s" }
+  texto "para" x=280.1 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.08s" dura="0.15s" }
+  texto "seiscientos" x=419.1 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.30s" dura="0.15s" }
+  texto "años," x=732.6 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.62s" dura="0.15s" }
+} }
+pista desde="37.95s" hasta="40.55s" { grupo {
+  texto "y" x=226.9 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.00s" dura="0.15s" }
+  texto "sigue" x=275.3 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.22s" dura="0.15s" }
+  texto "dando" x=440.8 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.44s" dura="0.15s" }
+  texto "la" x=634.5 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.68s" dura="0.15s" }
+  texto "vuelta" x=698.7 y=1440 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="0.86s" dura="0.15s" }
+  texto "para" x=371.9 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.08s" dura="0.15s" }
+  texto "su" x=510.9 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.32s" dura="0.15s" }
+  texto "lado" x=590.6 y=1520 { fuente "Jost Light" tamaño=66; color "#ffeee8"; entra "aparece" en="1.46s" dura="0.15s" }
+} }
+audio "assets/sonido.ogg"

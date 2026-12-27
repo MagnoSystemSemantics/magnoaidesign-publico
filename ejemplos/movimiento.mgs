@@ -1,0 +1,29 @@
+// Movimiento sin escribir claves: entra, sale, cascada, escalonar por palabra, seguir y barras que crecen.
+//   magnoaidesign render movimiento.mgs -o movimiento.mp4
+lienzo 1280 720 fondo="#0b1f3a" duracion="8s" fps=30
+
+pista desde="0s" hasta="3s" {
+    texto "Un pedido entra y el documento sale" x=640 y=250 ancho=900 {
+        fuente "Montserrat" peso=700 tamaño=72 interlineado=1.1
+        color "#ffffff"
+        alinear "centro"
+        escalonar cada="0.09s" dura="0.5s" sube=50 por="palabra"
+        sale "sube"
+    }
+    forma tipo="circulo" x=-14 y=-14 ancho=28 alto=28 color="#f9b310" {
+        seguir d="M 120 600 C 400 400 700 700 1180 520" inicio="0.2s" fin="2.4s"
+        sale "aparece"
+    }
+}
+pista desde="3s" hasta="8s" {
+    texto "Documentos por segundo" x=120 y=90 { fuente "Montserrat" peso=700 tamaño=44; color "#ffffff"; entra "baja" }
+    grupo {
+        cascada "derecha" cada="0.12s" dura="0.55s" distancia=80
+        texto "Este motor" x=120 y=220 { fuente "Lato" peso=700 tamaño=30; color "#ffffff" }
+        texto "Un navegador" x=120 y=400 { fuente "Lato" peso=700 tamaño=30; color "#9fb3cc" }
+    }
+    forma x=120 y=270 ancho=0 alto=70 color="#f9b310" { animar ancho desde=0 hasta=1000 inicio="0.4s" fin="1.7s" curva="salida" }
+    forma x=120 y=450 ancho=0 alto=70 color="#3d5a80" { animar ancho desde=0 hasta=90 inicio="0.6s" fin="1.2s" curva="salida" }
+    texto "{n}" x=1096 y=278 { fuente "Montserrat" peso=700 tamaño=44; color "#0b1f3a"; alinear "derecha"; contar desde=0 hasta=149 inicio="0.4s" fin="1.7s"; entra "aparece" en="0.9s" }
+    texto "{n}" x=230 y=458 { fuente "Montserrat" peso=700 tamaño=44; color "#9fb3cc"; contar desde=0 hasta=13 inicio="0.6s" fin="1.2s"; entra "aparece" en="0.7s" }
+}

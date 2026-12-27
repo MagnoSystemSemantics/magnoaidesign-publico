@@ -1,0 +1,9 @@
+// Lo que lleva escrito el jarrón de jarron.mgs, extendido como una hoja que después le da la vuelta.
+// magnoaidesign render ejemplos/efectos/barro.mgs -o ejemplos/efectos/barro.png
+// Cada renglón mide justo el ancho de la hoja y va dos veces, corrido: así el final se une con el principio.
+lienzo 2592 1150 fondo="#a3dede"
+repetir 23 {
+    repetir 2 como="vez" {
+        texto "torno perfil=1.5,4.9 1.18,4.1 3.5,0.4 1.5,-4.4  textura=barro.png  barniz=0.34  giro=0 360 0  luz dir=-0.6 0.45 -0.8    " x="{{= -86.4 * (i % 5) + vez * 2592 }}" y="{{= i * 50 + 5 }}" { fuente "IBM Plex Mono" tamaño=36; color "#002324" }
+    }
+}

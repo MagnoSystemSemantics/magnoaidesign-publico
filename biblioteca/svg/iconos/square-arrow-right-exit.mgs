@@ -1,0 +1,5 @@
+// square-arrow-right-exit — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M11 12h10"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m17 16 4-4-4-4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 6.33V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-1.33"

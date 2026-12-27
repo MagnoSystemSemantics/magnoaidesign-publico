@@ -1,0 +1,6 @@
+// Foto de satélite: donde se acaban las dunas.
+// magnoaidesign render ejemplos/estilos/satelite.mgs -o satelite.png
+lienzo 1080 1350 fondo="#ffffff"
+imagen src="assets/dunas.jpg" ancho=1080 alto=1010
+texto "Riéguelo como llueve\naquí: casi nunca." x=60 y=1050 { fuente "Oswald" tamaño=82 interlineado=1.1; color "#1a1630" }
+texto "vivero de cactus" x=62 y=1258 { fuente "Kalam" tamaño=44; color "#a17009" }

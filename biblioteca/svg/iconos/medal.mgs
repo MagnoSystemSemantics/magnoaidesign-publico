@@ -1,0 +1,8 @@
+// medal — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M11 12 5.12 2.2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m13 12 5.88-9.8"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 7h8"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7.0 17.0 A5.0 5.0 0 1 0 17.0 17.0 A5.0 5.0 0 1 0 7.0 17.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 18v-2h-.5"

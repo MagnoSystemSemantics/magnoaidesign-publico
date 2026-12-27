@@ -1,0 +1,5 @@
+// badge-x — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15.0 9.0 L9.0 15.0"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9.0 9.0 L15.0 15.0"

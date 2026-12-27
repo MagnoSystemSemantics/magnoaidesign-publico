@@ -1,0 +1,5 @@
+// check-line — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20 4L9 15"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 19L3 19"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 15L4 10"

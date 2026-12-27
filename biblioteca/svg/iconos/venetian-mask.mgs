@@ -1,0 +1,5 @@
+// venetian-mask — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 11c-1.5 0-2.5.5-3 2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 6a2 2 0 0 0-2 2v4a5 5 0 0 0 5 5 8 8 0 0 1 5 2 8 8 0 0 1 5-2 5 5 0 0 0 5-5V8a2 2 0 0 0-2-2h-3a8 8 0 0 0-5 2 8 8 0 0 0-5-2z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6 11c1.5 0 2.5.5 3 2"

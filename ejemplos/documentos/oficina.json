@@ -1,0 +1,21 @@
+{
+  "empresa": {"nombre": "Taller El Ejemplo", "lugar": "Barrio El Centro, San Pedro Sula", "telefono": "0000-0000", "correo": "hola@ejemplo.hn"},
+  "cliente": {"nombre": "Panadería de Prueba", "contacto": "Ana de Prueba"},
+  "fecha": "2026-12-22", "numero": "0148", "vence": "2027-01-06",
+  "trabajos": [
+    {"que": "Rótulo de lámina para la entrada", "detalle": "2.40 × 0.90 m, impreso y con bastidor de hierro", "cantidad": 1, "precio": 4850, "importe": 4850},
+    {"que": "Menú de pared", "detalle": "PVC de 5 mm, impresión a color, con separadores", "cantidad": 2, "precio": 1320, "importe": 2640},
+    {"que": "Etiquetas para bolsa", "detalle": "Papel adhesivo, 6 cm, troqueladas", "cantidad": 500, "precio": 1.9, "importe": 950},
+    {"que": "Instalación", "detalle": "En San Pedro Sula, en un día", "cantidad": 1, "precio": 900, "importe": 900}
+  ],
+  "total": 9340,
+  "saldo": 4260.5,
+  "movimientos": [
+    {"fecha": "2026-11-28", "que": "Factura 0131", "cargo": 5210.5, "abono": 0, "saldo": 5210.5},
+    {"fecha": "2026-12-03", "que": "Pago por transferencia", "cargo": 0, "abono": 3000, "saldo": 2210.5},
+    {"fecha": "2026-12-09", "que": "Factura 0139", "cargo": 3550, "abono": 0, "saldo": 5760.5},
+    {"fecha": "2026-12-15", "que": "Pago en efectivo", "cargo": 0, "abono": 1500, "saldo": 4260.5}
+  ],
+  "persona": {"nombre": "Luis de Prueba", "cargo": "rotulista", "desde": "2023-02-01"},
+  "verificar": "https://ejemplo.hn/v/0148"
+}

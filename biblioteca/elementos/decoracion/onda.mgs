@@ -1,0 +1,2 @@
+// Borde ondulado (festón) — 1080×80; arriba las ondas, abajo relleno
+forma tipo="ruta" color="#f5dbe4" d="M0 40 Q 45 0 90 40 Q 135 0 180 40 Q 225 0 270 40 Q 315 0 360 40 Q 405 0 450 40 Q 495 0 540 40 Q 585 0 630 40 Q 675 0 720 40 Q 765 0 810 40 Q 855 0 900 40 Q 945 0 990 40 Q 1035 0 1080 40 L1080 80 L0 80 Z"

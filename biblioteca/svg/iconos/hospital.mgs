@@ -1,0 +1,7 @@
+// hospital — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 7v4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14 21v-3a2 2 0 0 0-4 0v3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14 9h-4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 11h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 21V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16"

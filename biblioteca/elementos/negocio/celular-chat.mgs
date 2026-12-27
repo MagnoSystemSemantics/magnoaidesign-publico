@@ -1,0 +1,22 @@
+// Celular con conversación de soporte — 360×700
+forma x=10 y=14 ancho=360 alto=700 color="#000000" opacidad=0.15 {
+    desenfoque radio=14
+}
+forma tipo="rect" ancho=360 alto=700 radio=46 color="#1b2238" borde="#0d1222" grosor=3
+forma tipo="rect" x=16 y=16 ancho=328 alto=668 radio=34 color="#efe9df"
+forma tipo="rect" x=16 y=16 ancho=328 alto=110 radio=34 color="#2e9e6b"
+forma x=16 y=90 ancho=328 alto=36 color="#2e9e6b"
+forma tipo="rect" x=140 y=28 ancho=80 alto=20 radio=10 color="#1b2238"
+forma tipo="circulo" x=40 y=68 ancho=44 alto=44 color="#f3ead9"
+texto "Soporte Magno" x=96 y=66 { fuente "Noto Sans" peso=700 tamaño=22; color "#ffffff" }
+texto "en línea" x=96 y=94 { fuente "Noto Sans" tamaño=16; color "#d8f2e4" }
+// Mensajes
+forma tipo="rect" x=36 y=160 ancho=240 alto=96 radio=18 color="#ffffff"
+texto "¿Me ayudás con el\ncierre de caja?" x=54 y=172 { fuente "Noto Sans" tamaño=22 interlineado=1.3; color "#1b2238" }
+forma tipo="rect" x=110 y=280 ancho=214 alto=96 radio=18 color="#d4f5c9"
+texto "¡Claro! Ya te\nlo explico." x=128 y=292 { fuente "Noto Sans" tamaño=22 interlineado=1.3; color "#1b2238" }
+forma tipo="rect" x=36 y=400 ancho=180 alto=58 radio=18 color="#ffffff"
+texto "¡Gracias!" x=54 y=412 { fuente "Noto Sans" tamaño=22; color "#1b2238" }
+// Barra de escribir
+forma tipo="rect" x=32 y=612 ancho=240 alto=52 radio=26 color="#ffffff"
+forma tipo="circulo" x=284 y=612 ancho=52 alto=52 color="#2e9e6b"

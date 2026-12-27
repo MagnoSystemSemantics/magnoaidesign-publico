@@ -1,0 +1,5 @@
+// atom — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M11.0 12.0 A1.0 1.0 0 1 0 13.0 12.0 A1.0 1.0 0 1 0 11.0 12.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5Z"

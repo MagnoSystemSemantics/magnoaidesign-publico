@@ -1,0 +1,17 @@
+// Barra de contacto (teléfono y lugar) — 940×110
+// incluir "barra-contacto.mgs" telefono="9999-9999" lugar="Tegucigalpa"
+parametros telefono="0000-0000" lugar="Tu ciudad" fondo="#0b1440" color="#f3ead9" acento="#4cb782"
+forma tipo="rect" ancho=940 alto=110 radio=55 color="{{fondo}}"
+// Icono de teléfono (círculo con auricular)
+forma tipo="circulo" x=18 y=17 ancho=76 alto=76 color="{{acento}}"
+forma tipo="ruta" color="#ffffff" d="M42 36 Q 46 32 50 36 L 56 44 Q 58 48 55 51 L 52 54 Q 56 62 64 66 L 67 63 Q 70 60 74 62 L 82 68 Q 86 72 82 76 L 78 80 Q 70 86 58 78 Q 44 68 38 54 Q 34 44 42 36 Z"
+texto "{{telefono}}" x=112 y=30 {
+    fuente "URW Gothic" peso=700 tamaño=44
+    color "{{color}}"
+}
+// Pin de ubicación
+forma tipo="ruta" x=560 y=26 color="{{acento}}" regla="parimpar" d="M24 0 Q 48 0 48 24 Q 48 40 24 64 Q 0 40 0 24 Q 0 0 24 0 Z M24 14 Q 34 14 34 24 Q 34 34 24 34 Q 14 34 14 24 Q 14 14 24 14 Z"
+texto "{{lugar}}" x=624 y=34 {
+    fuente "Noto Sans" peso=700 tamaño=34
+    color "{{color}}"
+}

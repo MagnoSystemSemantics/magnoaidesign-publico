@@ -1,0 +1,7 @@
+// Foto real recortada, sin fondo: todo el peso arriba.
+// magnoaidesign render ejemplos/estilos/recorte.mgs -o recorte.png
+lienzo 1080 1350 fondo="#e3f6f7"
+imagen src="assets/disco.png" x=-420 y=-860 ancho=1700
+texto "SÁBADO 9" x=52 y=880 { fuente "Anton" tamaño=250; color "#002324" }
+texto "Traiga los que ya no oye\ny llévese otros." x=60 y=1212 { fuente "IBM Plex Mono" tamaño=34 interlineado=1.35; color "#002324" }
+texto "Tienda de vinilos" x=1020 y=1258 { fuente "IBM Plex Mono" tamaño=28; color "#002324"; alinear "derecha" }

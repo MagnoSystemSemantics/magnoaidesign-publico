@@ -1,0 +1,9 @@
+// chart-quadrant — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M13 3v18"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3 12h18"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3 3v16a2 2 0 002 2h16"
+forma tipo="ruta" color="{{color}}" borde="{{color}}" grosor={{grosor}} d="M17.0 5.5 A0.5 0.5 0 1 0 18.0 5.5 A0.5 0.5 0 1 0 17.0 5.5 Z"
+forma tipo="ruta" color="{{color}}" borde="{{color}}" grosor={{grosor}} d="M19.0 16.5 A0.5 0.5 0 1 0 20.0 16.5 A0.5 0.5 0 1 0 19.0 16.5 Z"
+forma tipo="ruta" color="{{color}}" borde="{{color}}" grosor={{grosor}} d="M7.0 16.5 A0.5 0.5 0 1 0 8.0 16.5 A0.5 0.5 0 1 0 7.0 16.5 Z"
+forma tipo="ruta" color="{{color}}" borde="{{color}}" grosor={{grosor}} d="M7.0 7.5 A0.5 0.5 0 1 0 8.0 7.5 A0.5 0.5 0 1 0 7.0 7.5 Z"

@@ -1,0 +1,105 @@
+// Íconos SVG de la biblioteca: la misma tabla dos veces, borrosa afuera y nítida adentro de los lentes.
+// magnoaidesign render ejemplos/estilos/garabatos.mgs -o garabatos.png
+lienzo 1080 1350 fondo="#f0f4e5"
+grupo "borroso" {
+    incluir "../../biblioteca/svg/iconos/fish.mgs" x=415 y=70 escala=10.417 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/umbrella.mgs" x=307 y=354 escala=7.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/cat.mgs" x=583 y=354 escala=7.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/anchor.mgs" x=257 y=574 escala=6.042 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/leaf.mgs" x=468 y=574 escala=6.042 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/bike.mgs" x=678 y=574 escala=6.042 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/rabbit.mgs" x=240 y=747 escala=4.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/key.mgs" x=403 y=747 escala=4.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/guitar.mgs" x=565 y=747 escala=4.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/moon.mgs" x=728 y=747 escala=4.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/snail.mgs" x=241 y=885 escala=3.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/cherry.mgs" x=368 y=885 escala=3.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/sailboat.mgs" x=496 y=885 escala=3.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/star.mgs" x=624 y=885 escala=3.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/bell.mgs" x=751 y=885 escala=3.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/bird.mgs" x=251 y=997 escala=2.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/carrot.mgs" x=353 y=997 escala=2.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/house.mgs" x=454 y=997 escala=2.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/sun.mgs" x=556 y=997 escala=2.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/turtle.mgs" x=657 y=997 escala=2.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/scissors.mgs" x=759 y=997 escala=2.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/apple.mgs" x=268 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/flower.mgs" x=350 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/book.mgs" x=431 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/coffee.mgs" x=512 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/cloud.mgs" x=593 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/plane.mgs" x=674 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/heart.mgs" x=756 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    desenfoque radio=13
+}
+grupo {
+    mascara { forma tipo="ruta" x=300 y=690 d="M -200 -20 C -200 -120 -120 -160 0 -160 C 120 -160 200 -110 200 0 C 200 110 120 175 0 175 C -120 175 -200 100 -200 -20 Z" }
+    forma ancho=1080 alto=1350 color="#30d264"
+    incluir "../../biblioteca/svg/iconos/fish.mgs" x=415 y=70 escala=10.417 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/umbrella.mgs" x=307 y=354 escala=7.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/cat.mgs" x=583 y=354 escala=7.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/anchor.mgs" x=257 y=574 escala=6.042 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/leaf.mgs" x=468 y=574 escala=6.042 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/bike.mgs" x=678 y=574 escala=6.042 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/rabbit.mgs" x=240 y=747 escala=4.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/key.mgs" x=403 y=747 escala=4.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/guitar.mgs" x=565 y=747 escala=4.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/moon.mgs" x=728 y=747 escala=4.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/snail.mgs" x=241 y=885 escala=3.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/cherry.mgs" x=368 y=885 escala=3.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/sailboat.mgs" x=496 y=885 escala=3.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/star.mgs" x=624 y=885 escala=3.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/bell.mgs" x=751 y=885 escala=3.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/bird.mgs" x=251 y=997 escala=2.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/carrot.mgs" x=353 y=997 escala=2.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/house.mgs" x=454 y=997 escala=2.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/sun.mgs" x=556 y=997 escala=2.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/turtle.mgs" x=657 y=997 escala=2.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/scissors.mgs" x=759 y=997 escala=2.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/apple.mgs" x=268 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/flower.mgs" x=350 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/book.mgs" x=431 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/coffee.mgs" x=512 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/cloud.mgs" x=593 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/plane.mgs" x=674 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/heart.mgs" x=756 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+}
+forma tipo="ruta" x=300 y=690 borde="#1a2003" grosor=26 d="M -200 -20 C -200 -120 -120 -160 0 -160 C 120 -160 200 -110 200 0 C 200 110 120 175 0 175 C -120 175 -200 100 -200 -20 Z"
+grupo {
+    mascara { forma tipo="ruta" x=780 y=690 d="M -200 -20 C -200 -120 -120 -160 0 -160 C 120 -160 200 -110 200 0 C 200 110 120 175 0 175 C -120 175 -200 100 -200 -20 Z" }
+    forma ancho=1080 alto=1350 color="#30d264"
+    incluir "../../biblioteca/svg/iconos/fish.mgs" x=415 y=70 escala=10.417 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/umbrella.mgs" x=307 y=354 escala=7.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/cat.mgs" x=583 y=354 escala=7.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/anchor.mgs" x=257 y=574 escala=6.042 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/leaf.mgs" x=468 y=574 escala=6.042 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/bike.mgs" x=678 y=574 escala=6.042 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/rabbit.mgs" x=240 y=747 escala=4.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/key.mgs" x=403 y=747 escala=4.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/guitar.mgs" x=565 y=747 escala=4.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/moon.mgs" x=728 y=747 escala=4.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/snail.mgs" x=241 y=885 escala=3.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/cherry.mgs" x=368 y=885 escala=3.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/sailboat.mgs" x=496 y=885 escala=3.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/star.mgs" x=624 y=885 escala=3.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/bell.mgs" x=751 y=885 escala=3.667 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/bird.mgs" x=251 y=997 escala=2.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/carrot.mgs" x=353 y=997 escala=2.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/house.mgs" x=454 y=997 escala=2.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/sun.mgs" x=556 y=997 escala=2.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/turtle.mgs" x=657 y=997 escala=2.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/scissors.mgs" x=759 y=997 escala=2.917 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/apple.mgs" x=268 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/flower.mgs" x=350 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/book.mgs" x=431 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/coffee.mgs" x=512 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/cloud.mgs" x=593 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/plane.mgs" x=674 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+    incluir "../../biblioteca/svg/iconos/heart.mgs" x=756 y=1089 escala=2.333 color="#1a2003" grosor=1.7
+}
+forma tipo="ruta" x=780 y=690 borde="#1a2003" grosor=26 d="M -200 -20 C -200 -120 -120 -160 0 -160 C 120 -160 200 -110 200 0 C 200 110 120 175 0 175 C -120 175 -200 100 -200 -20 Z"
+forma tipo="ruta" x=540 y=640 borde="#1a2003" grosor=24 d="M -42 10 C -24 -26 24 -26 42 10"
+forma tipo="ruta" borde="#1a2003" grosor=26 d="M 102 640 L -30 600"
+forma tipo="ruta" borde="#1a2003" grosor=26 d="M 978 640 L 1110 600"
+texto "Léame el último renglón" x=64 y=1156 { fuente "Abril Fatface" tamaño=66; color "#1a2003" }
+texto "Examen de la vista. Óptica Zelaya, frente al parque." x=66 y=1262 { fuente "IBM Plex Mono" tamaño=27; color "#1a2003" }

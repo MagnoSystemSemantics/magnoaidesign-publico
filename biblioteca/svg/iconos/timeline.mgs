@@ -1,0 +1,10 @@
+// timeline — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 12h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 16h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 20h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 4h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 8h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9.414 13.414a2 2 0 0 0 1.414.586H19a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1h-8.172a2 2 0 0 0-1.414.586L8 12z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9.414 21.414a2 2 0 0 0 1.414.586H19a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1h-8.172a2 2 0 0 0-1.414.586L8 20z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9.414 5.414A2 2 0 0 0 10.828 6H19a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1h-8.172a2 2 0 0 0-1.414.586L8 4z"

@@ -1,0 +1,6 @@
+// tablets — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.0 7.0 A5.0 5.0 0 1 0 12.0 7.0 A5.0 5.0 0 1 0 2.0 7.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12.0 17.0 A5.0 5.0 0 1 0 22.0 17.0 A5.0 5.0 0 1 0 12.0 17.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 17h10"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m3.46 10.54 7.08-7.08"

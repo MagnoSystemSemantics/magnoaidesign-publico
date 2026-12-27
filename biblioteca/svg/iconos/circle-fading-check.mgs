@@ -1,0 +1,8 @@
+// circle-fading-check — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 2a10 10 0 017.38 16.75"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m16 9-5.5 5.5L8 12"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.5 8.875a10 10 0 00-.5 3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.83 16a10 10 0 002.43 3.4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4.636 5.235a10 10 0 01.891-.857"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8.644 21.42a10 10 0 007.631-.38"

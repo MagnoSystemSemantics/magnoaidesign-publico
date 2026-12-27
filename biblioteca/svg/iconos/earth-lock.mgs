@@ -1,0 +1,8 @@
+// earth-lock — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7 3.34V5a3 3 0 0 0 3 3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M11 21.95V18a2 2 0 0 0-2-2 2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21.54 15H17a2 2 0 0 0-2 2v4.54"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 2a10 10 0 1 0 9.54 13"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20 6V4a2 2 0 1 0-4 0v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15.0 6.0 H21.0 A1.0 1.0 0 0 1 22.0 7.0 V10.0 A1.0 1.0 0 0 1 21.0 11.0 H15.0 A1.0 1.0 0 0 1 14.0 10.0 V7.0 A1.0 1.0 0 0 1 15.0 6.0 Z"

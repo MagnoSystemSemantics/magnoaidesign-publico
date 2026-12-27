@@ -1,0 +1,5 @@
+// vegan — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 8q6 0 6-6-6 0-6 6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17.41 3.59a10 10 0 1 0 3 3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 2a26.6 26.6 0 0 1 10 20c.9-6.82 1.5-9.5 4-14"

@@ -1,0 +1,7 @@
+// book-key — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M13 2H6.5A2.5 2.5 0 0 0 4 4.5v15"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17 2v6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17 4h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20 15.2V21a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15.0 10.0 A2.0 2.0 0 1 0 19.0 10.0 A2.0 2.0 0 1 0 15.0 10.0 Z"

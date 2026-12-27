@@ -1,0 +1,3 @@
+// Línea fina con punta de flecha — 400×16
+forma tipo="trazo" puntos="0,8 392,8" borde="#1f1f1f" grosor=2
+forma tipo="poligono" puntos="384,2 400,8 384,14" color="#1f1f1f"

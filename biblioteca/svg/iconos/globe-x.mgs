@@ -1,0 +1,5 @@
+// globe-x — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m16 3 5 5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 12h20A10 10 0 1 1 12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 4-10"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m21 3-5 5"

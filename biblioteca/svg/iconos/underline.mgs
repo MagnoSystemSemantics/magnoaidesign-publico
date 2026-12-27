@@ -1,0 +1,4 @@
+// underline — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6 4v6a6 6 0 0 0 12 0V4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4.0 20.0 L20.0 20.0"

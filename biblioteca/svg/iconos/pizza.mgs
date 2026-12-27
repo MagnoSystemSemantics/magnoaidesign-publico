@@ -1,0 +1,7 @@
+// pizza — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m12 14-1 1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m13.75 18.25-1.25 1.42"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17.775 5.654a15.68 15.68 0 0 0-12.121 12.12"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18.8 9.3a1 1 0 0 0 2.1 7.7"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21.964 20.732a1 1 0 0 1-1.232 1.232l-18-5a1 1 0 0 1-.695-1.232A19.68 19.68 0 0 1 15.732 2.037a1 1 0 0 1 1.232.695z"

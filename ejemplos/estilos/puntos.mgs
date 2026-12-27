@@ -1,0 +1,7 @@
+// Foto pasada a puntos de imprenta, con dos tintas que se cruzan.
+// magnoaidesign render ejemplos/estilos/puntos.mgs -o puntos.png
+lienzo 1080 1350 fondo="#ffffff"
+imagen "tinta azul" src="assets/pez-azul.png" x=0 y=410 ancho=1080 mezcla="multiplicar"
+imagen "tinta oscura" src="assets/pez-oscuro.png" x=5 y=406 ancho=1080 mezcla="multiplicar"
+texto "Salió hoy" x=52 y=20 { fuente "Instrument Serif" tamaño=250; color "#001f28" }
+texto "del mar a las cuatro, a la pescadería a las seis" x=62 y=330 { fuente "IBM Plex Mono" tamaño=32; color "#001f28" }

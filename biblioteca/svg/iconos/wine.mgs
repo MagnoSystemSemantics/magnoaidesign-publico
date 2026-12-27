@@ -1,0 +1,6 @@
+// wine — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 22h8"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7 10h10"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 15v7"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"

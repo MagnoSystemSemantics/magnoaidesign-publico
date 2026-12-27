@@ -1,0 +1,5 @@
+// list-sort-descending — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15 12H3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3 5h18"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 19H3"

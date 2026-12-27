@@ -1,0 +1,11 @@
+// tractor — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m10 11 11 .9a1 1 0 0 1 .8 1.1l-.665 4.158a1 1 0 0 1-.988.842H20"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 18h-5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 5a1 1 0 0 0-1 1v5.573"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3 4h8.129a1 1 0 0 1 .99.863L13 11.246"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 11V4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7 15h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 10.1V4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16.0 18.0 A2.0 2.0 0 1 0 20.0 18.0 A2.0 2.0 0 1 0 16.0 18.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.0 15.0 A5.0 5.0 0 1 0 12.0 15.0 A5.0 5.0 0 1 0 2.0 15.0 Z"

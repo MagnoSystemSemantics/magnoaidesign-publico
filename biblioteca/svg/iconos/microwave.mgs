@@ -1,0 +1,7 @@
+// microwave — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4.0 4.0 H20.0 A2.0 2.0 0 0 1 22.0 6.0 V17.0 A2.0 2.0 0 0 1 20.0 19.0 H4.0 A2.0 2.0 0 0 1 2.0 17.0 V6.0 A2.0 2.0 0 0 1 4.0 4.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7.0 8.0 H13.0 A1.0 1.0 0 0 1 14.0 9.0 V14.0 A1.0 1.0 0 0 1 13.0 15.0 H7.0 A1.0 1.0 0 0 1 6.0 14.0 V9.0 A1.0 1.0 0 0 1 7.0 8.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 8v7"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6 19v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 19v2"

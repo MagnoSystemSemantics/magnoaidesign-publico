@@ -1,0 +1,7 @@
+// Grabado antiguo de dominio público: la rueda, más grande que el cartel.
+// magnoaidesign render ejemplos/estilos/grabado.mgs -o grabado.png
+lienzo 1080 1350 fondo="#ffe3ec"
+imagen src="assets/bici.png" x=-420 y=316 ancho=1840
+texto "80" x=40 y=30 { fuente "Michroma" tamaño=210; color "#b94378" }
+texto "kilómetros\nde subida" x=548 y=88 { fuente "Michroma" tamaño=50 interlineado=1.35; color "#08260c" }
+texto "Carrera de bicicletas" x=552 y=240 { fuente "Lato" tamaño=38; color "#08260c" }

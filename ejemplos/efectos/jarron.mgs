@@ -1,0 +1,12 @@
+// Un jarrón de torno: diez puntos de perfil que dan la vuelta, con lo escrito en barro.mgs pegado encima.
+// magnoaidesign render ejemplos/efectos/jarron.mgs -o jarron.mp4
+lienzo 1080 1350 fondo="#002324" duracion="8s" fps=30
+forma tipo="circulo" x=300 y=1130 ancho=560 alto=110 color="#000c0d" { desenfoque radio=26 }
+escena3d ancho=1080 alto=1350 campo=26 {
+    luz dir="-0.6 0.45 -0.8" ambiente=0.16
+    camara pos="0 3.4 -26" mira="0 0 0"
+    torno perfil="1.5,4.9 1.58,4.7 1.18,4.1 1.12,3.5 1.7,2.8 2.8,1.8 3.5,0.4 3.4,-0.8 2.75,-2 1.9,-3.8 1.5,-4.4 1.6,-4.8" textura="barro.png" barniz=0.34 {
+        clave "0s" giro="0 0 0"
+        clave "8s" giro="0 360 0"
+    }
+}

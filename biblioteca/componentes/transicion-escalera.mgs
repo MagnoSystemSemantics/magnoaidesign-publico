@@ -1,0 +1,21 @@
+// Transición «escaleritas» (técnica de un tutorial de After Effects): tres círculos crecen desde la esquina de
+// abajo, cada uno 2 cuadros después del anterior, y el de arriba es del color de la escena siguiente.
+// Para un lienzo de 1080×1920. Va en su propia pista, que empieza ~0.7 s antes del corte:
+//   pista desde="4.3s" hasta="5s" { incluir "…/transicion-escalera.mgs" c1="#2f5bff" c2="#ffcf33" c3="#111111" }
+// (con lienzo desenfoque-movimiento=180 se ve como con motion blur)
+parametros c1="#2f5bff" c2="#ffcf33" c3="#111111"
+grupo pivote="0,1920" {
+    clave 0 escala=0
+    clave "0.6s" escala=1 curva="0.7 0 0.2 1"
+    forma tipo="circulo" x=-2250 y=-330 ancho=4500 alto=4500 color="{{c1}}"
+}
+grupo pivote="0,1920" {
+    clave "0.067s" escala=0
+    clave "0.667s" escala=1 curva="0.7 0 0.2 1"
+    forma tipo="circulo" x=-2250 y=-330 ancho=4500 alto=4500 color="{{c2}}"
+}
+grupo pivote="0,1920" {
+    clave "0.133s" escala=0
+    clave "0.733s" escala=1 curva="0.7 0 0.2 1"
+    forma tipo="circulo" x=-2250 y=-330 ancho=4500 alto=4500 color="{{c3}}"
+}

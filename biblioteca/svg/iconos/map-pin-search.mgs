@@ -1,0 +1,6 @@
+// map-pin-search — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M 12.248 21.969 a 1 1 0 0 1 -0.849 -0.17 C 9.539 20.193 4 14.993 4 10 a 8 8 0 0 1 16 0 C 20 10.42 19.961 10.841 19.888 11.262"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m22 22-1.88-1.88"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9.0 10.0 A3.0 3.0 0 1 0 15.0 10.0 A3.0 3.0 0 1 0 9.0 10.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15.0 18.0 A3.0 3.0 0 1 0 21.0 18.0 A3.0 3.0 0 1 0 15.0 18.0 Z"

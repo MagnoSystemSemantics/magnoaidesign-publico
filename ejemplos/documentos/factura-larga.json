@@ -1,0 +1,443 @@
+{
+ "empresa": {
+  "nombre": "Ferretería El Ejemplo",
+  "rtn": "0000-0000-000000",
+  "direccion": "Barrio El Centro, 3 calle, San Pedro Sula",
+  "telefono": "Tel. 0000-0000"
+ },
+ "numero": "000-001-01-00000124",
+ "fecha": "2026-12-22",
+ "cai": "000000-000000-000000-000000-000000-00",
+ "cliente": {
+  "nombre": "Constructora de Prueba, S. de R. L.",
+  "rtn": "0000-0000-000001"
+ },
+ "pago": "Contado",
+ "productos": [
+  {
+   "descripcion": "Cemento gris 42.5 kg",
+   "cantidad": 19,
+   "precio": 66.43,
+   "importe": 1262.17
+  },
+  {
+   "descripcion": "Varilla corrugada 3/8 de 9 m",
+   "cantidad": 8,
+   "precio": 305.66,
+   "importe": 2445.28
+  },
+  {
+   "descripcion": "Pintura de aceite blanco, galón",
+   "cantidad": 19,
+   "precio": 455.32,
+   "importe": 8651.08
+  },
+  {
+   "descripcion": "Bisagra de acero inoxidable de 3 pulgadas con tornillos",
+   "cantidad": 19,
+   "precio": 284.38,
+   "importe": 5403.22
+  },
+  {
+   "descripcion": "Cable THHN #12, metro",
+   "cantidad": 2,
+   "precio": 468.79,
+   "importe": 937.58
+  },
+  {
+   "descripcion": "Tubo PVC 1/2 SDR 13.5",
+   "cantidad": 2,
+   "precio": 270.75,
+   "importe": 541.5
+  },
+  {
+   "descripcion": "Foco LED 9 W luz blanca",
+   "cantidad": 5,
+   "precio": 144.7,
+   "importe": 723.5
+  },
+  {
+   "descripcion": "Lámina de zinc acanalada cal. 28 de 12 pies",
+   "cantidad": 5,
+   "precio": 263.2,
+   "importe": 1316.0
+  },
+  {
+   "descripcion": "Llave de chorro de bronce",
+   "cantidad": 19,
+   "precio": 153.6,
+   "importe": 2918.4
+  },
+  {
+   "descripcion": "Clavo de 2 1/2, libra",
+   "cantidad": 22,
+   "precio": 93.3,
+   "importe": 2052.6
+  },
+  {
+   "descripcion": "Brocha de 4 pulgadas",
+   "cantidad": 19,
+   "precio": 277.61,
+   "importe": 5274.59
+  },
+  {
+   "descripcion": "Cinta aislante negra",
+   "cantidad": 7,
+   "precio": 183.77,
+   "importe": 1286.39
+  },
+  {
+   "descripcion": "Cemento gris 42.5 kg",
+   "cantidad": 18,
+   "precio": 344.12,
+   "importe": 6194.16
+  },
+  {
+   "descripcion": "Varilla corrugada 3/8 de 9 m",
+   "cantidad": 19,
+   "precio": 36.13,
+   "importe": 686.47
+  },
+  {
+   "descripcion": "Pintura de aceite blanco, galón",
+   "cantidad": 7,
+   "precio": 242.31,
+   "importe": 1696.17
+  },
+  {
+   "descripcion": "Bisagra de acero inoxidable de 3 pulgadas con tornillos",
+   "cantidad": 18,
+   "precio": 209.82,
+   "importe": 3776.76
+  },
+  {
+   "descripcion": "Cable THHN #12, metro",
+   "cantidad": 11,
+   "precio": 227.76,
+   "importe": 2505.36
+  },
+  {
+   "descripcion": "Tubo PVC 1/2 SDR 13.5",
+   "cantidad": 15,
+   "precio": 178.67,
+   "importe": 2680.05
+  },
+  {
+   "descripcion": "Foco LED 9 W luz blanca",
+   "cantidad": 8,
+   "precio": 382.95,
+   "importe": 3063.6
+  },
+  {
+   "descripcion": "Lámina de zinc acanalada cal. 28 de 12 pies",
+   "cantidad": 23,
+   "precio": 376.08,
+   "importe": 8649.84
+  },
+  {
+   "descripcion": "Llave de chorro de bronce",
+   "cantidad": 3,
+   "precio": 279.13,
+   "importe": 837.39
+  },
+  {
+   "descripcion": "Clavo de 2 1/2, libra",
+   "cantidad": 17,
+   "precio": 241.69,
+   "importe": 4108.73
+  },
+  {
+   "descripcion": "Brocha de 4 pulgadas",
+   "cantidad": 11,
+   "precio": 352.3,
+   "importe": 3875.3
+  },
+  {
+   "descripcion": "Cinta aislante negra",
+   "cantidad": 10,
+   "precio": 295.43,
+   "importe": 2954.3
+  },
+  {
+   "descripcion": "Cemento gris 42.5 kg",
+   "cantidad": 3,
+   "precio": 63.73,
+   "importe": 191.19
+  },
+  {
+   "descripcion": "Varilla corrugada 3/8 de 9 m",
+   "cantidad": 14,
+   "precio": 85.86,
+   "importe": 1202.04
+  },
+  {
+   "descripcion": "Pintura de aceite blanco, galón",
+   "cantidad": 11,
+   "precio": 79.74,
+   "importe": 877.14
+  },
+  {
+   "descripcion": "Bisagra de acero inoxidable de 3 pulgadas con tornillos",
+   "cantidad": 16,
+   "precio": 207.04,
+   "importe": 3312.64
+  },
+  {
+   "descripcion": "Cable THHN #12, metro",
+   "cantidad": 22,
+   "precio": 44.64,
+   "importe": 982.08
+  },
+  {
+   "descripcion": "Tubo PVC 1/2 SDR 13.5",
+   "cantidad": 18,
+   "precio": 278.47,
+   "importe": 5012.46
+  },
+  {
+   "descripcion": "Foco LED 9 W luz blanca",
+   "cantidad": 11,
+   "precio": 168.54,
+   "importe": 1853.94
+  },
+  {
+   "descripcion": "Lámina de zinc acanalada cal. 28 de 12 pies",
+   "cantidad": 12,
+   "precio": 288.54,
+   "importe": 3462.48
+  },
+  {
+   "descripcion": "Llave de chorro de bronce",
+   "cantidad": 19,
+   "precio": 384.13,
+   "importe": 7298.47
+  },
+  {
+   "descripcion": "Clavo de 2 1/2, libra",
+   "cantidad": 3,
+   "precio": 404.46,
+   "importe": 1213.38
+  },
+  {
+   "descripcion": "Brocha de 4 pulgadas",
+   "cantidad": 9,
+   "precio": 231.77,
+   "importe": 2085.93
+  },
+  {
+   "descripcion": "Cinta aislante negra",
+   "cantidad": 22,
+   "precio": 38.68,
+   "importe": 850.96
+  },
+  {
+   "descripcion": "Cemento gris 42.5 kg",
+   "cantidad": 24,
+   "precio": 339.1,
+   "importe": 8138.4
+  },
+  {
+   "descripcion": "Varilla corrugada 3/8 de 9 m",
+   "cantidad": 21,
+   "precio": 280.79,
+   "importe": 5896.59
+  },
+  {
+   "descripcion": "Pintura de aceite blanco, galón",
+   "cantidad": 22,
+   "precio": 395.95,
+   "importe": 8710.9
+  },
+  {
+   "descripcion": "Bisagra de acero inoxidable de 3 pulgadas con tornillos",
+   "cantidad": 10,
+   "precio": 346.25,
+   "importe": 3462.5
+  },
+  {
+   "descripcion": "Cable THHN #12, metro",
+   "cantidad": 22,
+   "precio": 171.79,
+   "importe": 3779.38
+  },
+  {
+   "descripcion": "Tubo PVC 1/2 SDR 13.5",
+   "cantidad": 15,
+   "precio": 175.78,
+   "importe": 2636.7
+  },
+  {
+   "descripcion": "Foco LED 9 W luz blanca",
+   "cantidad": 20,
+   "precio": 63.27,
+   "importe": 1265.4
+  },
+  {
+   "descripcion": "Lámina de zinc acanalada cal. 28 de 12 pies",
+   "cantidad": 2,
+   "precio": 110.99,
+   "importe": 221.98
+  },
+  {
+   "descripcion": "Llave de chorro de bronce",
+   "cantidad": 10,
+   "precio": 69.05,
+   "importe": 690.5
+  },
+  {
+   "descripcion": "Clavo de 2 1/2, libra",
+   "cantidad": 8,
+   "precio": 195.81,
+   "importe": 1566.48
+  },
+  {
+   "descripcion": "Brocha de 4 pulgadas",
+   "cantidad": 16,
+   "precio": 46.03,
+   "importe": 736.48
+  },
+  {
+   "descripcion": "Cinta aislante negra",
+   "cantidad": 15,
+   "precio": 197.58,
+   "importe": 2963.7
+  },
+  {
+   "descripcion": "Cemento gris 42.5 kg",
+   "cantidad": 9,
+   "precio": 424.96,
+   "importe": 3824.64
+  },
+  {
+   "descripcion": "Varilla corrugada 3/8 de 9 m",
+   "cantidad": 14,
+   "precio": 415.8,
+   "importe": 5821.2
+  },
+  {
+   "descripcion": "Pintura de aceite blanco, galón",
+   "cantidad": 9,
+   "precio": 341.42,
+   "importe": 3072.78
+  },
+  {
+   "descripcion": "Bisagra de acero inoxidable de 3 pulgadas con tornillos",
+   "cantidad": 12,
+   "precio": 330.25,
+   "importe": 3963.0
+  },
+  {
+   "descripcion": "Cable THHN #12, metro",
+   "cantidad": 13,
+   "precio": 460.05,
+   "importe": 5980.65
+  },
+  {
+   "descripcion": "Tubo PVC 1/2 SDR 13.5",
+   "cantidad": 5,
+   "precio": 47.17,
+   "importe": 235.85
+  },
+  {
+   "descripcion": "Foco LED 9 W luz blanca",
+   "cantidad": 5,
+   "precio": 117.48,
+   "importe": 587.4
+  },
+  {
+   "descripcion": "Lámina de zinc acanalada cal. 28 de 12 pies",
+   "cantidad": 8,
+   "precio": 13.69,
+   "importe": 109.52
+  },
+  {
+   "descripcion": "Llave de chorro de bronce",
+   "cantidad": 19,
+   "precio": 94.07,
+   "importe": 1787.33
+  },
+  {
+   "descripcion": "Clavo de 2 1/2, libra",
+   "cantidad": 10,
+   "precio": 9.93,
+   "importe": 99.3
+  },
+  {
+   "descripcion": "Brocha de 4 pulgadas",
+   "cantidad": 14,
+   "precio": 260.33,
+   "importe": 3644.62
+  },
+  {
+   "descripcion": "Cinta aislante negra",
+   "cantidad": 20,
+   "precio": 275.31,
+   "importe": 5506.2
+  },
+  {
+   "descripcion": "Cemento gris 42.5 kg",
+   "cantidad": 5,
+   "precio": 333.91,
+   "importe": 1669.55
+  },
+  {
+   "descripcion": "Varilla corrugada 3/8 de 9 m",
+   "cantidad": 17,
+   "precio": 456.51,
+   "importe": 7760.67
+  },
+  {
+   "descripcion": "Pintura de aceite blanco, galón",
+   "cantidad": 21,
+   "precio": 327.17,
+   "importe": 6870.57
+  },
+  {
+   "descripcion": "Bisagra de acero inoxidable de 3 pulgadas con tornillos",
+   "cantidad": 2,
+   "precio": 223.54,
+   "importe": 447.08
+  },
+  {
+   "descripcion": "Cable THHN #12, metro",
+   "cantidad": 22,
+   "precio": 384.6,
+   "importe": 8461.2
+  },
+  {
+   "descripcion": "Tubo PVC 1/2 SDR 13.5",
+   "cantidad": 13,
+   "precio": 195.89,
+   "importe": 2546.57
+  },
+  {
+   "descripcion": "Foco LED 9 W luz blanca",
+   "cantidad": 13,
+   "precio": 56.87,
+   "importe": 739.31
+  },
+  {
+   "descripcion": "Lámina de zinc acanalada cal. 28 de 12 pies",
+   "cantidad": 21,
+   "precio": 197.01,
+   "importe": 4137.21
+  },
+  {
+   "descripcion": "Llave de chorro de bronce",
+   "cantidad": 7,
+   "precio": 39.79,
+   "importe": 278.53
+  },
+  {
+   "descripcion": "Clavo de 2 1/2, libra",
+   "cantidad": 7,
+   "precio": 215.98,
+   "importe": 1511.86
+  }
+ ],
+ "descuento": 0,
+ "isv": 31696.08,
+ "total": 243003.28,
+ "nota": "Los productos se revisan al momento de la entrega. Cambios con esta factura dentro de los 8 días.",
+ "verificar": "https://ejemplo.hn/verificar/000-001-01-00000124"
+}

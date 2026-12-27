@@ -1,0 +1,4 @@
+// eye — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9.0 12.0 A3.0 3.0 0 1 0 15.0 12.0 A3.0 3.0 0 1 0 9.0 12.0 Z"

@@ -1,0 +1,7 @@
+// Lámina de ciencia real: las medusas que dibujó Haeckel en 1904.
+// magnoaidesign render ejemplos/estilos/lamina.mgs -o lamina.png
+lienzo 1080 1350 fondo="#ffffff"
+imagen src="assets/medusas.jpg" y=-60 ancho=1080
+forma y=1090 ancho=1080 alto=260 color="#0388a8"
+texto "se miran, no se tocan" x=54 y=1128 { fuente "Shrikhand" tamaño=88; color "#ffffff" }
+texto "Medusas en el acuario" x=60 y=1262 { fuente "Poppins" tamaño=34; color "#ffffff" }

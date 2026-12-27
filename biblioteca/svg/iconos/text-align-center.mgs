@@ -1,0 +1,5 @@
+// text-align-center — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 5H3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17 12H7"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M19 19H5"

@@ -1,0 +1,6 @@
+// Foto en blanco y negro con un solo color encima: el rojo que le queda al trompo.
+// magnoaidesign render ejemplos/estilos/blanconegro.mgs -o blanconegro.png
+lienzo 1080 1350 fondo="#ffffff"
+imagen src="assets/trompo.jpg" x=-330 y=-20 ancho=1560
+texto "Gana el que se duerme" x=58 y=54 { fuente "Abril Fatface" tamaño=88; color "#1a1a1a" }
+texto "Torneo de trompos" x=62 y=182 { fuente "Lato" tamaño=38; color "#1a1a1a" }

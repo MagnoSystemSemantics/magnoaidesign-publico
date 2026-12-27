@@ -1,0 +1,119 @@
+// Cambia la flor, el color, el precio y el mes; a la derecha, lo que sale de miel.mgs.
+// magnoaidesign render ejemplos/portada/cambiar.mgs -o cambiar.mp4
+lienzo 1280 720 duracion="11.5s" fps=15 fondo="#120a02"
+
+texto "fuente \"Jost Light\" tamaño=88" x=89.2 y=132 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" }
+texto "color \"#2b1401\"" x=89.2 y=174 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" }
+texto "}" x=34.0 y=216 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" }
+texto "imagen src=\"abeja.png\" x=-60 y=150 ancho=740" x=34.0 y=258 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" }
+texto "fuente \"Jost Light\" tamaño=36" x=89.2 y=342 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" }
+texto "color \"#2b1401\"" x=89.2 y=384 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" }
+texto "}" x=34.0 y=426 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" }
+texto "fuente \"Jost Light\" tamaño=36" x=89.2 y=510 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" }
+texto "color \"#2b1401\"" x=89.2 y=552 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" }
+texto "alinear \"derecha\"" x=89.2 y=594 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" }
+texto "}" x=34.0 y=636 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" }
+texto "texto \"miel de" x=34.0 y=90 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" }
+pista desde="1.0s" hasta="1.45s" { forma x=239.0 y=92 ancho=59.2 alto=34 color="#6b4208" }
+pista desde="0.000s" hasta="1.450s" { texto "café" x=241.0 y=90 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="0.000s" hasta="1.450s" { texto "\" x=40 y=28 {" x=296.2 y=90 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="1.450s" hasta="1.550s" { texto "a" x=241.0 y=90 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="1.450s" hasta="1.550s" { texto "\" x=40 y=28 {" x=254.8 y=90 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="1.450s" hasta="1.550s" { forma x=254.8 y=92 ancho=3 alto=34 color="#eda92f" }
+pista desde="1.550s" hasta="1.650s" { texto "az" x=241.0 y=90 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="1.550s" hasta="1.650s" { texto "\" x=40 y=28 {" x=268.6 y=90 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="1.550s" hasta="1.650s" { forma x=268.6 y=92 ancho=3 alto=34 color="#eda92f" }
+pista desde="1.650s" hasta="1.750s" { texto "aza" x=241.0 y=90 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="1.650s" hasta="1.750s" { texto "\" x=40 y=28 {" x=282.4 y=90 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="1.650s" hasta="1.750s" { forma x=282.4 y=92 ancho=3 alto=34 color="#eda92f" }
+pista desde="1.750s" hasta="1.850s" { texto "azah" x=241.0 y=90 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="1.750s" hasta="1.850s" { texto "\" x=40 y=28 {" x=296.2 y=90 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="1.750s" hasta="1.850s" { forma x=296.2 y=92 ancho=3 alto=34 color="#eda92f" }
+pista desde="1.850s" hasta="1.950s" { texto "azaha" x=241.0 y=90 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="1.850s" hasta="1.950s" { texto "\" x=40 y=28 {" x=310.0 y=90 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="1.850s" hasta="1.950s" { forma x=310.0 y=92 ancho=3 alto=34 color="#eda92f" }
+pista desde="1.950s" hasta="11.500s" { texto "azahar" x=241.0 y=90 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="1.950s" hasta="11.500s" { texto "\" x=40 y=28 {" x=323.8 y=90 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="1.950s" hasta="2.550s" { forma x=323.8 y=92 ancho=3 alto=34 color="#eda92f" }
+texto "lienzo 620 720 fondo=\"" x=34.0 y=48 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" }
+pista desde="3.1s" hasta="3.5500000000000003s" { forma x=335.6 y=50 ancho=100.6 alto=34 color="#6b4208" }
+pista desde="0.000s" hasta="3.550s" { texto "#eda92f" x=337.6 y=48 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="0.000s" hasta="3.550s" { texto "\"" x=434.2 y=48 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="3.550s" hasta="3.650s" { texto "#" x=337.6 y=48 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="3.550s" hasta="3.650s" { texto "\"" x=351.4 y=48 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="3.550s" hasta="3.650s" { forma x=351.4 y=50 ancho=3 alto=34 color="#eda92f" }
+pista desde="3.650s" hasta="3.750s" { texto "#b" x=337.6 y=48 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="3.650s" hasta="3.750s" { texto "\"" x=365.2 y=48 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="3.650s" hasta="3.750s" { forma x=365.2 y=50 ancho=3 alto=34 color="#eda92f" }
+pista desde="3.750s" hasta="3.850s" { texto "#b8" x=337.6 y=48 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="3.750s" hasta="3.850s" { texto "\"" x=379.0 y=48 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="3.750s" hasta="3.850s" { forma x=379.0 y=50 ancho=3 alto=34 color="#eda92f" }
+pista desde="3.850s" hasta="3.950s" { texto "#b8d" x=337.6 y=48 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="3.850s" hasta="3.950s" { texto "\"" x=392.8 y=48 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="3.850s" hasta="3.950s" { forma x=392.8 y=50 ancho=3 alto=34 color="#eda92f" }
+pista desde="3.950s" hasta="4.050s" { texto "#b8d3" x=337.6 y=48 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="3.950s" hasta="4.050s" { texto "\"" x=406.6 y=48 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="3.950s" hasta="4.050s" { forma x=406.6 y=50 ancho=3 alto=34 color="#eda92f" }
+pista desde="4.050s" hasta="4.150s" { texto "#b8d39" x=337.6 y=48 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="4.050s" hasta="4.150s" { texto "\"" x=420.4 y=48 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="4.050s" hasta="4.150s" { forma x=420.4 y=50 ancho=3 alto=34 color="#eda92f" }
+pista desde="4.150s" hasta="11.500s" { texto "#b8d39b" x=337.6 y=48 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="4.150s" hasta="11.500s" { texto "\"" x=434.2 y=48 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="4.150s" hasta="4.750s" { forma x=434.2 y=50 ancho=3 alto=34 color="#eda92f" }
+texto "texto \"" x=34.0 y=300 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" }
+pista desde="5.6s" hasta="6.05s" { forma x=128.6 y=302 ancho=86.8 alto=34 color="#6b4208" }
+pista desde="0.000s" hasta="6.050s" { texto "L. 140" x=130.6 y=300 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="0.000s" hasta="6.050s" { texto "\" x=44 y=648 {" x=213.4 y=300 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="6.050s" hasta="6.150s" { texto "L" x=130.6 y=300 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="6.050s" hasta="6.150s" { texto "\" x=44 y=648 {" x=144.4 y=300 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="6.050s" hasta="6.150s" { forma x=144.4 y=302 ancho=3 alto=34 color="#eda92f" }
+pista desde="6.150s" hasta="6.250s" { texto "L." x=130.6 y=300 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="6.150s" hasta="6.250s" { texto "\" x=44 y=648 {" x=158.2 y=300 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="6.150s" hasta="6.250s" { forma x=158.2 y=302 ancho=3 alto=34 color="#eda92f" }
+pista desde="6.250s" hasta="6.350s" { texto "L." x=130.6 y=300 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="6.250s" hasta="6.350s" { texto "\" x=44 y=648 {" x=172.0 y=300 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="6.250s" hasta="6.350s" { forma x=172.0 y=302 ancho=3 alto=34 color="#eda92f" }
+pista desde="6.350s" hasta="6.450s" { texto "L. 1" x=130.6 y=300 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="6.350s" hasta="6.450s" { texto "\" x=44 y=648 {" x=185.8 y=300 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="6.350s" hasta="6.450s" { forma x=185.8 y=302 ancho=3 alto=34 color="#eda92f" }
+pista desde="6.450s" hasta="6.550s" { texto "L. 16" x=130.6 y=300 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="6.450s" hasta="6.550s" { texto "\" x=44 y=648 {" x=199.6 y=300 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="6.450s" hasta="6.550s" { forma x=199.6 y=302 ancho=3 alto=34 color="#eda92f" }
+pista desde="6.550s" hasta="11.500s" { texto "L. 160" x=130.6 y=300 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="6.550s" hasta="11.500s" { texto "\" x=44 y=648 {" x=213.4 y=300 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="6.550s" hasta="7.150s" { forma x=213.4 y=302 ancho=3 alto=34 color="#eda92f" }
+texto "texto \"" x=34.0 y=468 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" }
+pista desde="7.2s" hasta="7.65s" { forma x=128.6 y=470 ancho=73.0 alto=34 color="#6b4208" }
+pista desde="0.000s" hasta="7.650s" { texto "marzo" x=130.6 y=468 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="0.000s" hasta="7.650s" { texto "\" x=576 y=648 {" x=199.6 y=468 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="7.650s" hasta="7.750s" { texto "m" x=130.6 y=468 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="7.650s" hasta="7.750s" { texto "\" x=576 y=648 {" x=144.4 y=468 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="7.650s" hasta="7.750s" { forma x=144.4 y=470 ancho=3 alto=34 color="#eda92f" }
+pista desde="7.750s" hasta="7.850s" { texto "ma" x=130.6 y=468 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="7.750s" hasta="7.850s" { texto "\" x=576 y=648 {" x=158.2 y=468 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="7.750s" hasta="7.850s" { forma x=158.2 y=470 ancho=3 alto=34 color="#eda92f" }
+pista desde="7.850s" hasta="7.950s" { texto "may" x=130.6 y=468 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="7.850s" hasta="7.950s" { texto "\" x=576 y=648 {" x=172.0 y=468 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="7.850s" hasta="7.950s" { forma x=172.0 y=470 ancho=3 alto=34 color="#eda92f" }
+pista desde="7.950s" hasta="11.500s" { texto "mayo" x=130.6 y=468 { fuente "IBM Plex Mono" tamaño=23; color "#eda92f" } }
+pista desde="7.950s" hasta="11.500s" { texto "\" x=576 y=648 {" x=185.8 y=468 { fuente "IBM Plex Mono" tamaño=23; color "#fff1d6" } }
+pista desde="7.950s" hasta="8.550s" { forma x=185.8 y=470 ancho=3 alto=34 color="#eda92f" }
+
+grupo "cartel" x=660 {
+    mascara { forma ancho=620 alto=720 }
+    forma ancho=620 alto=720 color="#eda92f"
+    forma "azahar" ancho=620 alto=720 color="#b8d39b" { revelar "circulo" desde-x=0.5 desde-y=0.62 inicio="4.30s" fin="5.40s" curva="suave" }
+    grupo "abeja" pivote="310,420" {
+        clave 0 escala=1
+        clave "5.75s" escala=1.045 curva="suave"
+        clave "11.5s" escala=1 curva="suave"
+        imagen src="abeja.png" x=-60 y=150 ancho=740
+    }
+    texto "miel de " x=40 y=28 { fuente "Jost Light" tamaño=88; color "#2b1401" }
+}
+pista desde="0.00s" hasta="2.10s" { texto "café" x=996.0 y=28 { fuente "Jost Light" tamaño=88; color "#2b1401" } }
+pista desde="2.10s" hasta="11.50s" { texto "azahar" x=996.0 y=28 { fuente "Jost Light" tamaño=88; color "#2b1401"; escalonar cada="0.05s" dura="0.35s" sube=18 curva="salida" } }
+pista desde="0.00s" hasta="6.70s" { texto "L. 140" x=704 y=648 { fuente "Jost Light" tamaño=36; color "#2b1401" } }
+pista desde="6.70s" hasta="11.50s" { texto "L. 160" x=704 y=648 { fuente "Jost Light" tamaño=36; color "#2b1401"; escalonar cada="0.05s" dura="0.35s" sube=18 curva="salida" } }
+pista desde="0.00s" hasta="8.10s" { texto "marzo" x=1236 y=648 { fuente "Jost Light" tamaño=36; color "#2b1401"; alinear "derecha" } }
+pista desde="8.10s" hasta="11.50s" { texto "mayo" x=1236 y=648 { fuente "Jost Light" tamaño=36; color "#2b1401"; alinear "derecha"; escalonar cada="0.05s" dura="0.35s" sube=18 curva="salida" } }

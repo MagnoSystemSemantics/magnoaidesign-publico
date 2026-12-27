@@ -1,0 +1,5 @@
+// circle-off — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m2 2 20 20"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8.35 2.69A10 10 0 0 1 21.3 15.65"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M19.08 19.08A10 10 0 1 1 4.92 4.92"

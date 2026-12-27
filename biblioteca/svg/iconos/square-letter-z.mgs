@@ -1,0 +1,4 @@
+// square-letter-z — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 8h5.501a.5.5 0 0 1 .37.836L9.13 15.164A.5.5 0 0 0 9.5 16H15"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5.0 3.0 H19.0 A2.0 2.0 0 0 1 21.0 5.0 V19.0 A2.0 2.0 0 0 1 19.0 21.0 H5.0 A2.0 2.0 0 0 1 3.0 19.0 V5.0 A2.0 2.0 0 0 1 5.0 3.0 Z"

@@ -1,0 +1,10 @@
+[
+  {"flor": "café", "color": "#eda92f", "lugar": "Marcala", "frasco": "012"},
+  {"flor": "azahar", "color": "#b8d39b", "lugar": "Sonaguera", "frasco": "029"},
+  {"flor": "mangle", "color": "#e3946f", "lugar": "Guapinol", "frasco": "046"},
+  {"flor": "eucalipto", "color": "#9cc9c6", "lugar": "La Esperanza", "frasco": "063"},
+  {"flor": "aguacate", "color": "#c3bd62", "lugar": "Siguatepeque", "frasco": "080"},
+  {"flor": "campanilla", "color": "#b9b2dd", "lugar": "Choluteca", "frasco": "097"},
+  {"flor": "girasol", "color": "#f6d04d", "lugar": "Comayagua", "frasco": "114"},
+  {"flor": "montaña", "color": "#e9b3bd", "lugar": "Celaque", "frasco": "131"}
+]

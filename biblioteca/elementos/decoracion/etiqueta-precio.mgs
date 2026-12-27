@@ -1,0 +1,3 @@
+// Etiqueta de precio con ojal — 280×140 (el texto se pone encima)
+forma tipo="ruta" color="#c9b8f0" borde="#3d3550" grosor=3 d="M48 0 L272 0 Q 280 0 280 8 L280 132 Q 280 140 272 140 L48 140 L0 70 Z"
+forma tipo="circulo" x=36 y=58 ancho=24 alto=24 color="#f6f3ee" borde="#3d3550" grosor=3

@@ -1,0 +1,8 @@
+// triangles-centerline-dashed-vertical — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 14v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 20v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 2v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 8v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20.288 16.703A1 1 0 0022 16V8a1 1 0 00-1.712-.703l-3.99 3.991a1 1 0 00-.001 1.424z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3.712 16.703A1 1 0 012 16V8a1 1 0 011.712-.703l3.99 3.991a1 1 0 01.001 1.424z"

@@ -1,0 +1,6 @@
+// clipboard-plus — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9.0 2.0 H15.0 A1.0 1.0 0 0 1 16.0 3.0 V5.0 A1.0 1.0 0 0 1 15.0 6.0 H9.0 A1.0 1.0 0 0 1 8.0 5.0 V3.0 A1.0 1.0 0 0 1 9.0 2.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 14h6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 17v-6"

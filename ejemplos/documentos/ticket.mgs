@@ -1,0 +1,25 @@
+// Ticket de 80 mm: el papel mide lo que lleva.
+//   magnoaidesign render ticket.mgs --datos ticket.json --escala 2 -o ticket.png
+lienzo "ticket80" margen=18
+datos-prueba "ticket.json"
+
+flujo x=14 y=16 {
+    texto "{{tienda}}" { fuente "Montserrat" peso=700 tamaño=20; alinear "centro" }
+    espacio 4
+    texto "{{direccion}}" { fuente "Lato" tamaño=12 interlineado=1.35; alinear "centro" }
+    espacio 10
+    texto "{{fecha|fecha:dd/mm/aaaa hh:mi}}  ·  Caja {{caja}}" { fuente "Lato" tamaño=12; alinear "centro" }
+    espacio 8
+    tabla "productos" linea="#000000" relleno=0 relleno-alto=4 {
+        cuerpo color="#000000" { fuente "Lato" tamaño=13 }
+        columna "Producto" "{{.cantidad}} × {{.nombre}}"
+        columna "L" "{{.importe|decimales}}" ancho=74 alinear="derecha"
+        total "Total" "{{productos|suma:importe|moneda}}" fuerte=#true
+        total "Efectivo" "{{efectivo|moneda}}"
+        total "Cambio" "{{cambio|moneda}}"
+    }
+    espacio 12
+    barras "{{numero}}" ancho=250 alto=64 x=12
+    espacio 8
+    texto "Gracias por su compra" { fuente "Lato" peso=700 tamaño=13; alinear "centro" }
+}

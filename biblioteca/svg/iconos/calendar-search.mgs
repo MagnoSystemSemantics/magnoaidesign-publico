@@ -1,0 +1,8 @@
+// calendar-search — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 2v3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 10.69V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h7.25"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m22 21-1.875-1.875"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3 9h18"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 2v3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15.0 17.0 A3.0 3.0 0 1 0 21.0 17.0 A3.0 3.0 0 1 0 15.0 17.0 Z"

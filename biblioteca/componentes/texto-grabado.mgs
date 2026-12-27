@@ -1,0 +1,46 @@
+// Texto grabado en piedra (o madera): sin color propio, solo el material oscurecido dentro de las
+// letras, con sombra interior arriba a la izquierda, luz interior abajo a la derecha y desgaste.
+// Va ENCIMA de una foto de la superficie: todo se mezcla con lo que hay debajo.
+// incluir "texto-grabado.mgs" texto="Copán" tam=250 fuente="Abril Fatface" ancho=900 alto=330
+// (ancho/alto: caja que cubre el texto, para las capas de sombra y luz)
+parametros texto="TEXTO" tam=200 fuente="Abril Fatface" ancho=900 alto=300 hondo=0.55 sombra="#2a1a0a" luz="#d8b98a"
+
+// 1 · El hueco: la piedra oscurecida, gastada a trozos (multiplicar)
+grupo mezcla="multiplicar" opacidad={{hondo}} {
+    mascara {
+        imagen src="../texturas/tinta-gastada-2.png" x=-120 y=-60 ancho={{ancho}} alto={{alto}}
+    }
+    texto "{{texto}}" {
+        fuente "{{fuente}}" tamaño={{tam}}
+        color "#000000"
+    }
+}
+// 2 · Sombra interior arriba a la izquierda: dentro de la letra, oscuro salvo donde cae la letra corrida
+grupo mezcla="multiplicar" opacidad=0.85 {
+    mascara {
+        texto "{{texto}}" {
+            fuente "{{fuente}}" tamaño={{tam}}
+            color "#ffffff"
+        }
+    }
+    forma x=-40 y=-40 ancho={{ancho}} alto={{alto}} color="{{sombra}}"
+    texto "{{texto}}" x=8 y=9 {
+        fuente "{{fuente}}" tamaño={{tam}}
+        color "#ffffff"
+        desenfoque radio=1.5
+    }
+}
+// 3 · Luz interior abajo a la derecha (el borde donde pega el sol)
+grupo mezcla="pantalla" opacidad=0.38 {
+    mascara {
+        texto "{{texto}}" {
+            fuente "{{fuente}}" tamaño={{tam}}
+            color "#ffffff"
+        }
+    }
+    forma x=-40 y=-40 ancho={{ancho}} alto={{alto}} color="{{luz}}"
+    texto "{{texto}}" x=-6 y=-7 {
+        fuente "{{fuente}}" tamaño={{tam}}
+        color "#000000"
+    }
+}

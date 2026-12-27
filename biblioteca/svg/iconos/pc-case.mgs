@@ -1,0 +1,6 @@
+// pc-case — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7.0 2.0 H17.0 A2.0 2.0 0 0 1 19.0 4.0 V20.0 A2.0 2.0 0 0 1 17.0 22.0 H7.0 A2.0 2.0 0 0 1 5.0 20.0 V4.0 A2.0 2.0 0 0 1 7.0 2.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15 14h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 6h6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 10h6"

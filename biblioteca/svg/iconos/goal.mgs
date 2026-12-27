@@ -1,0 +1,5 @@
+// goal — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 13V2l8 4-8 4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20.561 10.222a9 9 0 1 1-12.55-5.29"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8.002 9.997a5 5 0 1 0 8.9 2.02"

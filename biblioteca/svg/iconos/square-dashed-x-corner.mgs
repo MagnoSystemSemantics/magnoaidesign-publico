@@ -1,0 +1,13 @@
+// square-dashed-x-corner — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14 3h1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m16 16 5 5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M19 3a2 2 0 012 2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m21 16-5 5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 9v1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3 14v1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3 9v1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5 21a2 2 0 01-2-2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5 3a2 2 0 00-2 2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 21h1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 3h1"

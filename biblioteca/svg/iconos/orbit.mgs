@@ -1,0 +1,7 @@
+// orbit — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20.341 6.484A10 10 0 0 1 10.266 21.85"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3.659 17.516A10 10 0 0 1 13.74 2.152"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9.0 12.0 A3.0 3.0 0 1 0 15.0 12.0 A3.0 3.0 0 1 0 9.0 12.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17.0 5.0 A2.0 2.0 0 1 0 21.0 5.0 A2.0 2.0 0 1 0 17.0 5.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3.0 19.0 A2.0 2.0 0 1 0 7.0 19.0 A2.0 2.0 0 1 0 3.0 19.0 Z"

@@ -1,0 +1,11 @@
+// grape — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M22 5V2l-5.89 5.89"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M13.600000000000001 15.89 A3.0 3.0 0 1 0 19.6 15.89 A3.0 3.0 0 1 0 13.600000000000001 15.89 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5.109999999999999 7.4 A3.0 3.0 0 1 0 11.11 7.4 A3.0 3.0 0 1 0 5.109999999999999 7.4 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9.35 11.65 A3.0 3.0 0 1 0 15.35 11.65 A3.0 3.0 0 1 0 9.35 11.65 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10.91 5.85 A3.0 3.0 0 1 0 16.91 5.85 A3.0 3.0 0 1 0 10.91 5.85 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15.149999999999999 10.09 A3.0 3.0 0 1 0 21.15 10.09 A3.0 3.0 0 1 0 15.149999999999999 10.09 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3.5599999999999996 13.2 A3.0 3.0 0 1 0 9.559999999999999 13.2 A3.0 3.0 0 1 0 3.5599999999999996 13.2 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7.800000000000001 17.44 A3.0 3.0 0 1 0 13.8 17.44 A3.0 3.0 0 1 0 7.800000000000001 17.44 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.0 19.0 A3.0 3.0 0 1 0 8.0 19.0 A3.0 3.0 0 1 0 2.0 19.0 Z"

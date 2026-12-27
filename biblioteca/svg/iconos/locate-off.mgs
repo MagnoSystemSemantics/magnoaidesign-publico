@@ -1,0 +1,9 @@
+// locate-off — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 19v3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 2v3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18.89 13.24a7 7 0 0 0-8.13-8.13"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M19 12h3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 12h3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m2 2 20 20"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7.05 7.05a7 7 0 0 0 9.9 9.9"

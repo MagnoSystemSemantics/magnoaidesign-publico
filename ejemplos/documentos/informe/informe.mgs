@@ -1,0 +1,89 @@
+// Informe de seis hojas carta: fotos, recorte sobre el título, gráficas que salen de los datos y tabla de fuentes.
+// Tres colores: café, crema y rojo cereza. Para otra cosecha se cambia datos.json:
+// magnoaidesign pdf informe.mgs --datos datos.json -o informe.pdf
+lienzo "carta"
+datos-prueba "datos.json"
+
+pagina {
+    forma ancho=816 alto=1056 color="#f7ecd6"
+    texto "CAFÉ DE" x=50 y=26 { fuente "Anton" tamaño=246; color "#1b100a" }
+    texto "HONDURAS" x=48 y=312 { fuente "Anton" tamaño=188; color "#1b100a" }
+    imagen src="assets/inf-racimo.png" x=-6 y=478 ancho=780
+    texto "Cosecha {{cosecha}}" x=500 y=918 { fuente "Anton" tamaño=33; color "#e02d3c" }
+    texto "Cuánto salió, a dónde fue\ny cuánto dejó." x=501 y=970 { fuente "Lato" tamaño=20 interlineado=1.35; color "#1b100a" }
+}
+
+pagina {
+    forma ancho=816 alto=1056 color="#f7ecd6"
+    imagen src="assets/inf-sacos.jpg" x=0 y=-48 ancho=816 alto=408
+    texto "Más sacos,\nmenos precio" x=52 y=384 { fuente "Anton" tamaño=84 interlineado=1.12; color "#1b100a" }
+    texto "Se exportó casi una quinta parte más que en la cosecha anterior. El precio bajó, y aun así entró más dinero: lo que se perdió en cada saco se recuperó en cantidad." x=548 y=406 ancho=216 { fuente "Lato" tamaño=15.5 interlineado=1.5; color "#1b100a" }
+    // Todo sale del mismo punto: así se ve quién subió y quién bajó
+    forma tipo="linea" x=150 y=860 x2=264 y2=0 borde="#cbb994" grosor=1.5
+    repetir "resumen" x=150 y=860 {
+        forma tipo="linea" x=0 y=0 x2=260 y2="{{.y}}" borde="{{.color}}" grosor=7
+        grupo x=278 y="{{.y}}" {
+            texto "{{.cambio}}" x=0 y=-40 { fuente "Anton" tamaño=54; color "{{.color}}" }
+            texto "{{.que}}" x=148 y=-27 { fuente "Lato" peso=700 tamaño=19; color "#1b100a" }
+            texto "{{.antes}}  →  {{.ahora}}" x=148 y=0 { fuente "Lato" tamaño=15.5; color "#1b100a" }
+        }
+    }
+    forma tipo="circulo" x=139 y=849 ancho=22 alto=22 color="#1b100a"
+    texto "{{anterior}}" x=126 y=848 { fuente "Lato" peso=700 tamaño=17; color "#1b100a"; alinear "derecha" }
+}
+
+pagina {
+    forma ancho=816 alto=1056 color="#1b100a"
+    texto "Tres de cada diez sacos\nfueron a Estados Unidos" x=52 y=36 { fuente "Anton" tamaño=66 interlineado=1.15; color "#f7ecd6" }
+    imagen src="assets/inf-globo.png" x=276 y=144 ancho=560 alto=560
+    texto "53 %" x=50 y=330 { fuente "Anton" tamaño=104; color "#f7ecd6" }
+    texto "se fue a Europa" x=54 y=486 { fuente "Lato" peso=700 tamaño=24; color "#f7ecd6" }
+    repetir "destinos" x=52 y=662 y-paso=34 {
+        texto "{{.pais}}" x=140 y=3 { fuente "Lato" peso=700 tamaño=17; color "#f7ecd6"; alinear "derecha" }
+        forma x=156 y=0 ancho="{{.ancho}}" alto=26 color="{{.color}}"
+        texto "{{.pct}} %" x=712 y=-3 { fuente "Anton" tamaño=22; color "#f7ecd6"; alinear "derecha" }
+    }
+    texto "Parte de lo exportado en la cosecha {{anterior}}, la última con detalle por país." x=52 y=1012 { fuente "Lato" tamaño=14; color "#f7ecd6" }
+}
+
+pagina {
+    imagen src="assets/inf-taza.jpg" x=0 y=0 ancho=816 alto=1056
+    texto "8 centavos" x=48 y=36 { fuente "Anton" tamaño=150; color "#f7ecd6" }
+    texto "de dólar es lo que Honduras recibió por el café de cada taza." x=54 y=232 ancho=620 { fuente "Lato" peso=700 tamaño=27 interlineado=1.35; color "#f7ecd6" }
+    texto "Cuenta propia: US$312.58 por saco de 46 kg, 16 % que se pierde al tostar y 10 g por taza." x=54 y=1014 { fuente "Lato" peso=700 tamaño=15; color "#f7ecd6" }
+}
+
+pagina {
+    forma ancho=816 alto=1056 color="#e02d3c"
+    texto "La misma tierra,\ncasi la mitad más" x=52 y=44 { fuente "Anton" tamaño=92 interlineado=1.1; color "#f7ecd6" }
+    grupo x=52 y=300 {
+        imagen src="assets/inf-granos.jpg" x=0 y=0 ancho=297 alto=297
+        mascara { forma tipo="circulo" ancho=297 alto=297 }
+    }
+    grupo x=408 y=274 {
+        imagen src="assets/inf-granos.jpg" x=0 y=0 ancho=356 alto=356
+        mascara { forma tipo="circulo" ancho=356 alto=356 }
+    }
+    texto "18.5" x=200 y=372 { fuente "Anton" tamaño=104; color "#f7ecd6"; alinear "centro" }
+    texto "26.6" x=586 y=364 { fuente "Anton" tamaño=126; color "#f7ecd6"; alinear "centro" }
+    texto "Promedio del país" x=200 y=644 { fuente "Lato" peso=700 tamaño=22; color "#f7ecd6"; alinear "centro" }
+    texto "La Unión, Copán" x=586 y=644 { fuente "Lato" peso=700 tamaño=22; color "#f7ecd6"; alinear "centro" }
+    texto "Quintales de café por manzana. Es el municipio que más saca de cada una." x=52 y=692 { fuente "Lato" tamaño=18; color "#f7ecd6" }
+    forma y=752 ancho=816 alto=304 color="#f7ecd6"
+    texto "1 de cada 6" x=52 y=776 { fuente "Anton" tamaño=92; color "#1b100a" }
+    texto "sacos del país se cosechó en Comayagua: 1.23 millones, una cuarta parte más que el año anterior. Es el departamento que más produce." x=54 y=912 ancho=400 { fuente "Lato" tamaño=17 interlineado=1.5; color "#1b100a" }
+    imagen src="assets/inf-racimo2.png" x=500 y=806 ancho=380
+}
+
+pagina {
+    forma ancho=816 alto=1056 color="#f7ecd6"
+    texto "De dónde sale cada número" x=52 y=48 { fuente "Anton" tamaño=52; color "#1b100a" }
+    tabla "fuentes" x=52 y=150 ancho=712 linea="#d9cdb4" relleno=8 relleno-alto=13 {
+        encabezado color="#f7ecd6" fondo="#1b100a" { fuente "Lato" peso=700 tamaño=15 }
+        cuerpo color="#1b100a" { fuente "Lato" tamaño=15 }
+        columna "Dato" "{{.dato}}"
+        columna "Valor" "{{.valor}}" ancho=160 alinear="derecha" negrita=#true
+        columna "Fuente" "{{.fuente}}" ancho=230
+    }
+    texto "Los medios citan los balances del Instituto Hondureño del Café (IHCAFE). Fotos de dominio público (CC0): iruiz90693, Alina Kakshapati y rawpixel. La Tierra: Blue Marble, NASA." x=52 y=900 ancho=712 { fuente "Lato" tamaño=14 interlineado=1.5; color "#1b100a" }
+}

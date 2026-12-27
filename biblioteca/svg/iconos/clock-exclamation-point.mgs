@@ -1,0 +1,6 @@
+// clock-exclamation-point — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 6v6l4 2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20 12v5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M20 21h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21.25 8.2A10 10 0 1 0 16 21.16"

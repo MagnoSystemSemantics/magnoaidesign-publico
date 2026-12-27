@@ -1,0 +1,11 @@
+// sliders-vertical — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10 8h4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 21v-9"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 8V3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17 16h4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M19 12V3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M19 21v-5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3 14h4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5 10V3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5 21v-7"

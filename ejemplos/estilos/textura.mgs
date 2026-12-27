@@ -1,0 +1,6 @@
+// Textura real fotografiada: vidrio de color con la luz detrás.
+// magnoaidesign render ejemplos/estilos/textura.mgs -o textura.png
+lienzo 1080 1350 fondo="#ff98c8"
+imagen src="assets/vitral.jpg" y=0 ancho=1080 alto=1080
+texto "A mediodía se prende solo" x=56 y=1112 ancho=968 ajustar=#true { fuente "Playfair Display" tamaño=100; color "#2b101d" }
+texto "Taller de vitrales" x=60 y=1250 { fuente "Montserrat" tamaño=36; color "#7a3700" }

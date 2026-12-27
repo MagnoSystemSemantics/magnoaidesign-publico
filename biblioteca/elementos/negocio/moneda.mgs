@@ -1,0 +1,8 @@
+// Moneda dorada — 120×120
+forma tipo="circulo" ancho=120 alto=120 color="#e8b04a" borde="#8a5f1c" grosor=3
+forma tipo="circulo" x=14 y=14 ancho=92 alto=92 borde="#c38f2e" grosor=3
+texto "L" x=60 y=26 {
+    fuente "URW Gothic" peso=700 tamaño=52
+    color "#8a5f1c"
+    alinear "centro"
+}

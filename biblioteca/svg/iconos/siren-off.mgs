@@ -1,0 +1,11 @@
+// siren-off — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 12v6"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 2v1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12.707 7.05a5 5 0 0 1 4.243 4.243"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17 17v1H7a2 2 0 0 0-2 2v1a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18.5 4.5 18 5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 12h1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m2 2 20 20"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 12h1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7 18v-6a5 5 0 0 1 1.464-3.536"

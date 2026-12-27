@@ -1,0 +1,5 @@
+// indian-rupee — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m14 20-8-8h4c5.333 0 5.333-8 0-8"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6 4h12"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6 8h12"

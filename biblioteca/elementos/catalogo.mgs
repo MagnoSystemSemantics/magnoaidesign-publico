@@ -1,0 +1,21 @@
+// Catálogo de elementos — vista de todos con su nombre
+lienzo 1500 1100 fondo="#f4f1ea"
+
+texto "titulo" "ELEMENTOS · ROPA" x=60 y=40 {
+    fuente "URW Gothic" peso=700 tamaño=40 espaciado=0.12
+    color "#2b2b2b"
+}
+
+incluir "ropa/pantalon.mgs" x=80 y=150 escala=0.75
+incluir "ropa/tenis.mgs" x=420 y=220 escala=0.9
+incluir "ropa/gorra.mgs" x=900 y=200 escala=1
+incluir "ropa/gafas.mgs" x=440 y=640 escala=0.9
+incluir "ropa/bolso.mgs" x=880 y=560 escala=0.9
+incluir "ropa/camiseta.mgs" x=1180 y=520 escala=0.7
+
+texto "pantalon.mgs" x=80 y=530 { fuente "Noto Sans Mono" tamaño=20; color "#6b6459" }
+texto "tenis.mgs" x=420 y=470 { fuente "Noto Sans Mono" tamaño=20; color "#6b6459" }
+texto "gorra.mgs" x=900 y=430 { fuente "Noto Sans Mono" tamaño=20; color "#6b6459" }
+texto "gafas.mgs" x=440 y=800 { fuente "Noto Sans Mono" tamaño=20; color "#6b6459" }
+texto "bolso.mgs" x=880 y=850 { fuente "Noto Sans Mono" tamaño=20; color "#6b6459" }
+texto "camiseta.mgs" x=1180 y=800 { fuente "Noto Sans Mono" tamaño=20; color "#6b6459" }

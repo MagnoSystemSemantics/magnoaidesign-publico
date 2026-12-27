@@ -1,0 +1,10 @@
+// Bolsa de frijoles/café de papel — 300×360
+forma tipo="ruta" color="#d9b47c" borde="#5a4128" grosor=3 d="M30 60 L270 60 L290 340 Q 290 356 274 356 L26 356 Q 10 356 10 340 Z"
+// Doblez de arriba
+forma tipo="ruta" color="#c9a16a" borde="#5a4128" grosor=3 d="M30 60 L270 60 L262 20 Q 150 8 38 20 Z"
+forma tipo="trazo" puntos="40,40 260,40" borde="#5a4128" grosor=2
+// Etiqueta con granos
+forma tipo="circulo" x=80 y=150 ancho=140 alto=140 color="#fffaf0" borde="#5a4128" grosor=3
+forma tipo="circulo" x=112 y=196 ancho=34 alto=24 color="#7a3d26" rotacion=-20
+forma tipo="circulo" x=150 y=190 ancho=34 alto=24 color="#8a4a2e" rotacion=25
+forma tipo="circulo" x=130 y=226 ancho=34 alto=24 color="#6e3520" rotacion=10

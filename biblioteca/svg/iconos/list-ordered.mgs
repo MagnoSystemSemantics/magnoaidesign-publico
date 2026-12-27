@@ -1,0 +1,8 @@
+// list-ordered — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M11 5h10"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M11 12h10"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M11 19h10"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 4h1v5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 9h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6.5 20H3.4c0-1 2.6-1.925 2.6-3.5a1.5 1.5 0 0 0-2.6-1.02"

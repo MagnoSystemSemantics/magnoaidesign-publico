@@ -1,0 +1,8 @@
+// square-centerline-dashed-vertical — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 12H2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10 12H8"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 12h-2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M22 12h-2"

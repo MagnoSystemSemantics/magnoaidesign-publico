@@ -1,0 +1,13 @@
+// Una estela de Copán, a oscuras: la luz entra de lado y se lee la talla. «iluminar» sin mapa: el volumen sale de la foto.
+// Foto: Alfred P. Maudslay, 1890, dominio público (biblioteca/fotos/CREDITOS.md).
+lienzo 900 1200 duracion="7s" fps=24 fondo="#0b0a09"
+imagen src="../../biblioteca/fotos/copan-estela-1890-bn.jpg" ancho=900 {
+    recorte x=345 y=545 ancho=540 alto=720
+    filtro "duotono" sombra="#0b0a09" luz="#ffe6c2"
+    iluminar ambiente=0.1 brillo=0.6 {
+        clave "0s" x=-0.4 y=0.15 luz=0
+        clave "1.5s" x=-0.1 y=0.2 luz=1.4
+        clave "5s" x=1.1 y=0.3
+        clave "7s" x=0.75 y=0.15
+    }
+}

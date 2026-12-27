@@ -1,0 +1,12 @@
+// calculator — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6.0 2.0 H18.0 A2.0 2.0 0 0 1 20.0 4.0 V20.0 A2.0 2.0 0 0 1 18.0 22.0 H6.0 A2.0 2.0 0 0 1 4.0 20.0 V4.0 A2.0 2.0 0 0 1 6.0 2.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8.0 6.0 L16.0 6.0"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16.0 14.0 L16.0 18.0"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 10h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 10h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 10h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 14h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 14h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 18h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 18h.01"

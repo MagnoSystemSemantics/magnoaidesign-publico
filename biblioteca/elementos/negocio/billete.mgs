@@ -1,0 +1,6 @@
+// Billete genérico — 300×150
+forma tipo="rect" ancho=300 alto=150 radio=8 color="#9fd3b0" borde="#2f6a49" grosor=3
+forma tipo="rect" x=12 y=12 ancho=276 alto=126 radio=6 borde="#2f6a49" grosor=2 opacidad=0.6
+forma tipo="circulo" x=105 y=30 ancho=90 alto=90 color="#c4e6cf" borde="#2f6a49" grosor=2
+texto "100" x=26 y=22 { fuente "URW Gothic" peso=700 tamaño=30; color "#2f6a49" }
+texto "100" x=274 y=92 { fuente "URW Gothic" peso=700 tamaño=30; color "#2f6a49"; alinear "derecha" }

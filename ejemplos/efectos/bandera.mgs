@@ -1,0 +1,16 @@
+// La bandera de Honduras ondea: «onda» sobre un grupo de formas.
+lienzo 900 800 duracion="6s" fps=30 fondo="#dfeaf2"
+forma "asta" tipo="rect" x=118 y=90 ancho=14 alto=710 radio=7 color="#8d8f94"
+forma "punta" tipo="circulo" x=112 y=70 ancho=26 alto=26 color="#e59824"
+grupo "bandera" x=132 y=150 {
+    forma tipo="rect" x=0 y=0 ancho=640 alto=360 color="#0073cf"
+    forma tipo="rect" x=0 y=120 ancho=640 alto=120 color="#ffffff"
+    grupo x=320 y=180 {
+        forma tipo="estrella" x=-18 y=-18 ancho=36 alto=36 puntas=5 color="#0073cf"
+        forma tipo="estrella" x=-98 y=-50 ancho=36 alto=36 puntas=5 color="#0073cf"
+        forma tipo="estrella" x=62 y=-50 ancho=36 alto=36 puntas=5 color="#0073cf"
+        forma tipo="estrella" x=-98 y=14 ancho=36 alto=36 puntas=5 color="#0073cf"
+        forma tipo="estrella" x=62 y=14 ancho=36 alto=36 puntas=5 color="#0073cf"
+    }
+    onda altura=26 largo=430 velocidad=0.5 sombra=0.28 fija=#true
+}

@@ -1,0 +1,8 @@
+// calendars — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 2v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15.726 21.01A2 2 0 0 1 14 22H4a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M18 2v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 13h2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 8h14"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10.0 3.0 H20.0 A2.0 2.0 0 0 1 22.0 5.0 V15.0 A2.0 2.0 0 0 1 20.0 17.0 H10.0 A2.0 2.0 0 0 1 8.0 15.0 V5.0 A2.0 2.0 0 0 1 10.0 3.0 Z"

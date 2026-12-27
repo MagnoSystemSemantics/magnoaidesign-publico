@@ -1,0 +1,6 @@
+// road — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 17v4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 5V3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 9v3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2.077 18.449A2 2 0 0 0 4 21h16a2 2 0 0 0 1.924-2.55l-4-14A2 2 0 0 0 16 3H8a2 2 0 0 0-1.924 1.45z"

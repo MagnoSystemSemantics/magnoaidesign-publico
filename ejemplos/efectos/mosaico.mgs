@@ -1,0 +1,16 @@
+// La foto se arma con cuadritos que llegan volando, y al final se riega otra vez.
+// Corre con: magnoaidesign render ejemplos/efectos/mosaico.mgs -o mosaico.mp4
+// Mosaico de Alejandro, Pompeya. Dominio público (Wikimedia Commons).
+lienzo 1200 800 duracion="8s" fps=30 fondo="#ffffff"
+pista hasta="6s" {
+    imagen "llega" src="../assets/mosaico-alejandro.jpg" x=80 y=80 ancho=1040 {
+        recorte x=196 y=236 ancho=1684 alto=1036
+        cuadritos tamaño=8 junta=0.8 lejos=420 desde-x=0.33 desde-y=0.36 gastado=0.9 fin="4s"
+    }
+}
+pista desde="6s" {
+    imagen "se-va" src="../assets/mosaico-alejandro.jpg" x=80 y=80 ancho=1040 {
+        recorte x=196 y=236 ancho=1684 alto=1036
+        cuadritos tamaño=8 junta=0.8 lejos=420 desde-x=0.33 desde-y=0.36 gastado=0.9 fin="2s" desarmar=#true
+    }
+}

@@ -1,0 +1,14 @@
+// germ — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m11 2 .925 1.848"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M13 15h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m16 21-1-2.472"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m19 2-1 1.804"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m2 19 2.746-1.373"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m22 16-2.474-2.13"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m22 5-1.804 1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m3 10 2 2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 16h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9 20v2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M9.33 7.035c-.51 1.478-1.786 2.93-3.09 3.794A5 5 0 009 20a12.1 12.1 0 0011.902-9.916A6 6 0 009.33 7.035"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M13.0 9.0 A2.0 2.0 0 1 0 17.0 9.0 A2.0 2.0 0 1 0 13.0 9.0 Z"

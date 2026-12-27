@@ -1,0 +1,14 @@
+// lighthouse — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 3V2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16.066 16.865 7 22l2-11V6a3 3 0 016 0v5l2 11"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m19.792 4.5.866-.5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m19.797 13.5.866.5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M21 9h1"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3 9H2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m4.203 13.5-.866.5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4.208 4.5 3.342 4"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5.5 22h13"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m7.932 16.875 7.377-4.178"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 11h8"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8 7h8"

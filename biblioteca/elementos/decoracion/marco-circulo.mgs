@@ -1,0 +1,5 @@
+// Marco circular con aro — 400×400. Hueco de foto: círculo de 360 centrado
+forma tipo="circulo" ancho=400 alto=400 color="#e8b04a"
+forma tipo="circulo" x=20 y=20 ancho=360 alto=360 color="#e4e0d8"
+forma tipo="circulo" x=226 y=110 ancho=60 alto=60 color="#c9c3b8"
+forma tipo="poligono" puntos="70,300 160,190 230,270 270,232 330,300" color="#c9c3b8"

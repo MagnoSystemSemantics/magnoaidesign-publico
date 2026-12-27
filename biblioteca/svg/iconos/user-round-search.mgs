@@ -1,0 +1,6 @@
+// user-round-search — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5.0 8.0 A5.0 5.0 0 1 0 15.0 8.0 A5.0 5.0 0 1 0 5.0 8.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 21a8 8 0 0 1 10.434-7.62"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M15.0 18.0 A3.0 3.0 0 1 0 21.0 18.0 A3.0 3.0 0 1 0 15.0 18.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m22 22-1.9-1.9"

@@ -1,0 +1,7 @@
+// decimals-arrow-right — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10 18h10"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m17 21 3-3-3-3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3 11h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17.5 3.0 H17.5 A2.5 2.5 0 0 1 20.0 5.5 V8.5 A2.5 2.5 0 0 1 17.5 11.0 H17.5 A2.5 2.5 0 0 1 15.0 8.5 V5.5 A2.5 2.5 0 0 1 17.5 3.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M8.5 3.0 H8.5 A2.5 2.5 0 0 1 11.0 5.5 V8.5 A2.5 2.5 0 0 1 8.5 11.0 H8.5 A2.5 2.5 0 0 1 6.0 8.5 V5.5 A2.5 2.5 0 0 1 8.5 3.0 Z"

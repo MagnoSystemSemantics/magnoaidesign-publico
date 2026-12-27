@@ -1,0 +1,10 @@
+// vector-square — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17.055 4.533a24 24 0 00-10.11 0"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M19.467 17.055a24 24 0 000-10.11"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4.533 6.945a24 24 0 000 10.11"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M6.945 19.467a24 24 0 0010.11 0"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17.0 19.0 A2.0 2.0 0 1 0 21.0 19.0 A2.0 2.0 0 1 0 17.0 19.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M17.0 5.0 A2.0 2.0 0 1 0 21.0 5.0 A2.0 2.0 0 1 0 17.0 5.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3.0 19.0 A2.0 2.0 0 1 0 7.0 19.0 A2.0 2.0 0 1 0 3.0 19.0 Z"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3.0 5.0 A2.0 2.0 0 1 0 7.0 5.0 A2.0 2.0 0 1 0 3.0 5.0 Z"

@@ -1,0 +1,18 @@
+// Tenis (vista lateral) — 420×250
+// Suela
+forma tipo="ruta" color="#f4f1ea" borde="#2b2b2b" grosor=3 d="M8 196 L410 196 L410 212 Q 410 244 378 244 L44 244 Q 8 244 8 212 Z"
+forma tipo="rect" x=10 y=222 ancho=398 alto=8 color="#e2574c"
+// Parte de arriba
+forma tipo="ruta" color="#fbfaf7" borde="#2b2b2b" grosor=3 d="M28 196 L28 118 Q 28 88 66 82 L166 68 Q 200 38 242 60 L304 108 Q 366 126 398 160 Q 412 176 406 196 Z"
+// Puntera
+forma tipo="ruta" color="#e9e5dc" borde="#2b2b2b" grosor=3 d="M310 112 Q 366 128 398 160 Q 412 176 406 196 L334 196 Q 328 146 310 112 Z"
+// Talón y franja de color
+forma tipo="ruta" color="#e2574c" borde="#2b2b2b" grosor=3 d="M28 196 L28 118 Q 28 92 56 86 L70 150 L70 196 Z"
+forma tipo="ruta" color="#e2574c" borde="#2b2b2b" grosor=3 d="M110 186 Q 196 116 296 132 Q 222 150 150 194 Z"
+// Cordones
+forma tipo="trazo" puntos="182,70 214,92" borde="#2b2b2b" grosor=4
+forma tipo="trazo" puntos="206,64 236,92" borde="#2b2b2b" grosor=4
+forma tipo="trazo" puntos="228,70 258,100" borde="#2b2b2b" grosor=4
+forma tipo="trazo" puntos="250,82 278,108" borde="#2b2b2b" grosor=4
+// Lengüeta
+forma tipo="ruta" color="#f0ece3" borde="#2b2b2b" grosor=3 d="M170 70 Q 174 30 214 26 Q 236 28 240 58 Z"

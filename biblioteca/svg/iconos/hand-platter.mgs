@@ -1,0 +1,8 @@
+// hand-platter — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M12 3V2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m15.4 17.4 3.2-2.8a2 2 0 1 1 2.8 2.9l-3.6 3.3c-.7.8-1.7 1.2-2.8 1.2h-4c-1.1 0-2.1-.4-2.8-1.2l-1.302-1.464A1 1 0 0 0 6.151 19H5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M2 14h12a2 2 0 0 1 0 4h-2"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M4 10h16"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5 10a7 7 0 0 1 14 0"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M5 14v6a1 1 0 0 1-1 1H2"

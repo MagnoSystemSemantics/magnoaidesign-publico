@@ -1,0 +1,8 @@
+// bird — convertido de SVG (Lucide, ISC). Tamaño original 24×24: usa escala= al incluir.
+parametros color="#111111" grosor=2
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M16 7h.01"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="m20 7 2 .5-2 .5"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M10 18v3"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M14 17.75V21"
+forma tipo="ruta" borde="{{color}}" grosor={{grosor}} d="M7 18a6 6 0 0 0 3.84-10.61"

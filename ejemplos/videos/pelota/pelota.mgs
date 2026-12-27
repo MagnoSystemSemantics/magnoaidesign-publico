@@ -1,0 +1,175 @@
+// La pelota de la cuadra: once tomas y lo redondo siempre en el mismo punto de la pantalla.
+lienzo 1080 1920 fondo="#000000" fps=24 duracion="43.0s"
+pista desde="0.00s" hasta="4.18s" { grupo pivote="540,1180" {
+  clave "0.00s" escala=1.05 rotacion=0; clave "3.88s" escala=1.0 rotacion=0 curva="suave"; clave "3.94s" escala=1.045 rotacion=0 curva="lineal"; clave "4.18s" escala=1.22 rotacion=6 curva="suave";
+  grupo pivote="0,0" escala=1.2 x=-211.2 y=-351.2 { clave "0s" x=-211.2 y=-351.2 curva="lineal"; clave "0.5s" x=-208.8 y=-364.0 curva="lineal"; clave "1.0s" x=-204.8 y=-383.2 curva="lineal"; clave "1.5s" x=-202.0 y=-384.0 curva="lineal"; clave "2.0s" x=-197.2 y=-384.0 curva="lineal"; clave "2.5s" x=-192.0 y=-384.0 curva="lineal"; clave "3.0s" x=-186.0 y=-384.0 curva="lineal"; clave "3.5s" x=-180.0 y=-384.0 curva="lineal"; clave "4.0s" x=-173.2 y=-384.0 curva="lineal"; clave "4.5s" x=-166.0 y=-384.0 curva="lineal"; video "assets/tomas/reloj.mp4" ancho=1080 desde="0s" inicio="0s" velocidad=1;  }
+  desenfoque radio=0 { clave "0s" radio=0; clave "3.98s" radio=0; clave "4.18s" radio=18 }
+} }
+pista desde="4.18s" hasta="9.57s" { grupo pivote="540,1180" {
+  clave "0.00s" escala=1.16 rotacion=-5; clave "0.38s" escala=1.0 rotacion=0 curva="suave"; clave "5.15s" escala=1.045 rotacion=0 curva="lineal"; clave "5.39s" escala=1.22 rotacion=6 curva="suave";
+  grupo pivote="0,0" escala=1.14 x=-126.9 y=-176.6 { clave "0s" x=-126.9 y=-176.6 curva="suave"; video "assets/tomas/huevo.mp4" ancho=1080 desde="0s" inicio="0s" velocidad=1;  }
+  desenfoque radio=0 { clave "0s" radio=16; clave "0.3s" radio=0; clave "5.19s" radio=0; clave "5.39s" radio=18 }
+} }
+pista desde="9.57s" hasta="13.09s" { grupo pivote="540,1180" {
+  clave "0.00s" escala=1.16 rotacion=-5; clave "0.38s" escala=1.0 rotacion=0 curva="suave"; clave "3.28s" escala=1.045 rotacion=0 curva="lineal"; clave "3.52s" escala=1.22 rotacion=6 curva="suave";
+  grupo pivote="0,0" escala=1.42 x=-329.0 y=-666.0 { clave "0s" x=-329.0 y=-666.0 curva="lineal"; clave "0.681s" x=-295.0 y=-460.1 curva="lineal"; clave "1.249s" x=-340.4 y=-353.6 curva="lineal"; clave "1.817s" x=-312.0 y=-346.5 curva="lineal"; clave "2.385s" x=-340.4 y=-360.7 curva="lineal"; clave "3.066s" x=-212.6 y=-488.5 curva="lineal"; clave "3.634s" x=-212.6 y=-488.5 curva="lineal"; video "assets/tomas/rueda.mp4" ancho=1080 desde="0s" inicio="0s" velocidad=0.8806818181818183;  }
+  desenfoque radio=0 { clave "0s" radio=16; clave "0.3s" radio=0; clave "3.32s" radio=0; clave "3.52s" radio=18 }
+} }
+pista desde="13.09s" hasta="16.78s" { grupo pivote="540,1180" {
+  clave "0.00s" escala=1.16 rotacion=-5; clave "0.38s" escala=1.0 rotacion=0 curva="suave"; clave "3.45s" escala=1.045 rotacion=0 curva="lineal"; clave "3.69s" escala=1.22 rotacion=6 curva="suave";
+  grupo pivote="0,0" escala=1.62 x=-342.9 y=-1190.4 { clave "0s" x=-342.9 y=-1190.4 curva="suave"; video "assets/tomas/pizza.mp4" ancho=1080 desde="0s" inicio="0s" velocidad=1;  }
+  desenfoque radio=0 { clave "0s" radio=16; clave "0.3s" radio=0; clave "3.49s" radio=0; clave "3.69s" radio=18 }
+} }
+pista desde="16.78s" hasta="19.76s" { grupo pivote="540,1180" {
+  clave "0.00s" escala=1.16 rotacion=-5; clave "0.38s" escala=1.0 rotacion=0 curva="suave"; clave "2.74s" escala=1.045 rotacion=0 curva="lineal"; clave "2.98s" escala=1.22 rotacion=6 curva="suave";
+  grupo pivote="0,0" escala=1.0 x=-1310.0 y=0.0 { clave "0s" x=-1310.0 y=0.0 curva="suave"; clave "2.222s" x=-1340.0 y=0.0 curva="suave"; video "assets/tomas/monedas.mp4" ancho=3413 desde="0s" inicio="1.0s" velocidad=1.35;  }
+  desenfoque radio=0 { clave "0s" radio=16; clave "0.3s" radio=0; clave "2.78s" radio=0; clave "2.98s" radio=18 }
+} }
+pista desde="19.76s" hasta="22.70s" { grupo pivote="540,1180" {
+  clave "0.00s" escala=1.16 rotacion=-5; clave "0.38s" escala=1.0 rotacion=0 curva="suave"; clave "2.70s" escala=1.045 rotacion=0 curva="lineal"; clave "2.94s" escala=1.22 rotacion=6 curva="suave";
+  grupo pivote="0,0" escala=1.24 x=-171.8 y=-186.9 { clave "0s" x=-171.8 y=-186.9 curva="lineal"; clave "0.1s" x=-115.5 y=-154.2 curva="lineal"; clave "0.22s" x=-85.4 y=-192.3 curva="lineal"; clave "0.35s" x=-77.1 y=-237.7 curva="lineal"; clave "0.48s" x=-113.1 y=-274.9 curva="lineal"; clave "0.6s" x=-161.8 y=-229.1 curva="lineal"; clave "0.72s" x=-196.6 y=-186.5 curva="lineal"; clave "0.85s" x=-204.4 y=-155.5 curva="lineal"; clave "0.98s" x=-182.9 y=-138.9 curva="lineal"; clave "1.1s" x=-162.3 y=-151.3 curva="lineal"; clave "1.22s" x=-134.6 y=-154.2 curva="lineal"; clave "1.35s" x=-122.2 y=-123.7 curva="lineal"; clave "1.48s" x=-128.8 y=-137.3 curva="lineal"; clave "1.6s" x=-136.2 y=-141.4 curva="lineal"; clave "1.72s" x=-121.3 y=-135.2 curva="lineal"; clave "1.85s" x=-103.6 y=-108.4 curva="lineal"; clave "1.98s" x=-87.0 y=-115.0 curva="lineal"; clave "2.1s" x=-89.5 y=-125.7 curva="lineal"; clave "2.22s" x=-93.6 y=-141.4 curva="lineal"; clave "2.35s" x=-95.7 y=-170.4 curva="lineal"; clave "2.48s" x=-93.2 y=-186.5 curva="lineal"; clave "2.6s" x=-111.0 y=-154.2 curva="lineal"; clave "2.72s" x=-125.5 y=-150.1 curva="lineal"; clave "2.85s" x=-128.8 y=-134.4 curva="lineal"; clave "2.98s" x=-106.9 y=-118.7 curva="lineal"; clave "3.1s" x=-103.6 y=-156.7 curva="lineal"; clave "3.22s" x=-108.5 y=-220.0 curva="lineal"; clave "3.35s" x=-111.4 y=-215.8 curva="lineal"; clave "3.48s" x=-109.8 y=-183.6 curva="lineal"; video "assets/tomas/pelota.mp4" ancho=1080 desde="0s" inicio="0.4s" velocidad=1;  }
+  texto "alcanzó" x=74 y=850 opacidad=0 { fuente "Jost Light" tamaño=300; color "#ffffff"; clave "0.35s" opacidad=0 y=850; clave "0.95s" opacidad=1 y=620 curva="suave" }
+  grupo { mascara { forma tipo="circulo" x=182 y=822 ancho=716 alto=716 }; grupo pivote="0,0" escala=1.24 x=-171.8 y=-186.9 { clave "0s" x=-171.8 y=-186.9 curva="lineal"; clave "0.1s" x=-115.5 y=-154.2 curva="lineal"; clave "0.22s" x=-85.4 y=-192.3 curva="lineal"; clave "0.35s" x=-77.1 y=-237.7 curva="lineal"; clave "0.48s" x=-113.1 y=-274.9 curva="lineal"; clave "0.6s" x=-161.8 y=-229.1 curva="lineal"; clave "0.72s" x=-196.6 y=-186.5 curva="lineal"; clave "0.85s" x=-204.4 y=-155.5 curva="lineal"; clave "0.98s" x=-182.9 y=-138.9 curva="lineal"; clave "1.1s" x=-162.3 y=-151.3 curva="lineal"; clave "1.22s" x=-134.6 y=-154.2 curva="lineal"; clave "1.35s" x=-122.2 y=-123.7 curva="lineal"; clave "1.48s" x=-128.8 y=-137.3 curva="lineal"; clave "1.6s" x=-136.2 y=-141.4 curva="lineal"; clave "1.72s" x=-121.3 y=-135.2 curva="lineal"; clave "1.85s" x=-103.6 y=-108.4 curva="lineal"; clave "1.98s" x=-87.0 y=-115.0 curva="lineal"; clave "2.1s" x=-89.5 y=-125.7 curva="lineal"; clave "2.22s" x=-93.6 y=-141.4 curva="lineal"; clave "2.35s" x=-95.7 y=-170.4 curva="lineal"; clave "2.48s" x=-93.2 y=-186.5 curva="lineal"; clave "2.6s" x=-111.0 y=-154.2 curva="lineal"; clave "2.72s" x=-125.5 y=-150.1 curva="lineal"; clave "2.85s" x=-128.8 y=-134.4 curva="lineal"; clave "2.98s" x=-106.9 y=-118.7 curva="lineal"; clave "3.1s" x=-103.6 y=-156.7 curva="lineal"; clave "3.22s" x=-108.5 y=-220.0 curva="lineal"; clave "3.35s" x=-111.4 y=-215.8 curva="lineal"; clave "3.48s" x=-109.8 y=-183.6 curva="lineal"; video "assets/tomas/pelota.mp4" ancho=1080 desde="0s" inicio="0.4s" velocidad=1;  }  }
+  desenfoque radio=0 { clave "0s" radio=16; clave "0.3s" radio=0; clave "2.74s" radio=0; clave "2.94s" radio=18 }
+} }
+pista desde="22.70s" hasta="26.60s" { grupo pivote="540,1180" {
+  clave "0.00s" escala=1.16 rotacion=-5; clave "0.38s" escala=1.0 rotacion=0 curva="suave"; clave "3.66s" escala=1.045 rotacion=0 curva="lineal"; clave "3.90s" escala=1.22 rotacion=6 curva="suave";
+  grupo pivote="0,0" escala=2.25 x=-996.3 y=-2320.1 { clave "0s" x=-996.3 y=-2320.1 curva="lineal"; clave "0.12s" x=-1004.0 y=-2310.2 curva="lineal"; clave "0.25s" x=-1003.5 y=-2287.7 curva="lineal"; clave "0.38s" x=-990.0 y=-2262.1 curva="lineal"; clave "0.5s" x=-963.9 y=-2238.2 curva="lineal"; clave "0.62s" x=-922.0 y=-2220.2 curva="lineal"; clave "0.75s" x=-887.4 y=-2204.5 curva="lineal"; clave "0.88s" x=-870.8 y=-2201.3 curva="lineal"; clave "1.0s" x=-876.2 y=-2212.6 curva="lineal"; clave "1.12s" x=-895.5 y=-2229.7 curva="lineal"; clave "1.25s" x=-932.0 y=-2247.7 curva="lineal"; clave "1.38s" x=-968.9 y=-2268.8 curva="lineal"; clave "1.5s" x=-977.4 y=-2284.6 curva="lineal"; clave "1.62s" x=-963.9 y=-2301.7 curva="lineal"; clave "1.75s" x=-928.8 y=-2321.0 curva="lineal"; clave "1.88s" x=-868.1 y=-2340.4 curva="lineal"; clave "2.0s" x=-788.0 y=-2361.1 curva="lineal"; clave "2.12s" x=-707.4 y=-2380.0 curva="lineal"; clave "2.25s" x=-645.3 y=-2396.6 curva="lineal"; clave "2.38s" x=-617.4 y=-2400.0 curva="lineal"; clave "2.5s" x=-621.5 y=-2400.0 curva="lineal"; clave "2.62s" x=-652.0 y=-2400.0 curva="lineal"; clave "2.75s" x=-720.5 y=-2400.0 curva="lineal"; clave "2.88s" x=-799.6 y=-2400.0 curva="lineal"; clave "3.0s" x=-873.5 y=-2400.0 curva="lineal"; clave "3.12s" x=-937.8 y=-2400.0 curva="lineal"; clave "3.25s" x=-991.8 y=-2400.0 curva="lineal"; clave "3.38s" x=-1038.1 y=-2386.7 curva="lineal"; clave "3.5s" x=-1079.5 y=-2345.3 curva="lineal"; clave "3.62s" x=-1105.6 y=-2318.8 curva="lineal"; clave "3.75s" x=-1084.0 y=-2304.8 curva="lineal"; clave "3.88s" x=-1020.1 y=-2300.3 curva="lineal"; clave "4.0s" x=-910.8 y=-2317.4 curva="lineal"; clave "4.12s" x=-758.7 y=-2352.0 curva="lineal"; clave "4.25s" x=-589.0 y=-2387.2 curva="lineal"; clave "4.38s" x=-483.3 y=-2400.0 curva="lineal"; video "assets/tomas/juego.mp4" ancho=1080 desde="0s" inicio="0s" velocidad=1;  }
+  desenfoque radio=0 { clave "0s" radio=16; clave "0.3s" radio=0; clave "3.70s" radio=0; clave "3.90s" radio=18 }
+} }
+pista desde="26.60s" hasta="30.44s" { grupo pivote="540,1180" {
+  clave "0.00s" escala=1.16 rotacion=-5; clave "0.38s" escala=1.0 rotacion=0 curva="suave"; clave "3.60s" escala=1.045 rotacion=0 curva="lineal"; clave "3.84s" escala=1.22 rotacion=6 curva="suave";
+  grupo pivote="0,0" escala=1.05 x=-54.0 y=0.0 { clave "0s" x=-54.0 y=0.0 curva="lineal"; clave "0.5s" x=-54.0 y=0.0 curva="lineal"; clave "1.0s" x=-54.0 y=0.0 curva="lineal"; clave "1.5s" x=-54.0 y=0.0 curva="lineal"; clave "2.0s" x=-54.0 y=0.0 curva="lineal"; clave "2.5s" x=-54.0 y=0.0 curva="lineal"; clave "3.0s" x=-54.0 y=0.0 curva="lineal"; clave "3.5s" x=-54.0 y=0.0 curva="lineal"; clave "4.0s" x=-54.0 y=0.0 curva="lineal"; video "assets/tomas/luna.mp4" ancho=1080 desde="0s" inicio="0s" velocidad=1;  }
+  desenfoque radio=0 { clave "0s" radio=16; clave "0.3s" radio=0; clave "3.64s" radio=0; clave "3.84s" radio=18 }
+} }
+pista desde="30.44s" hasta="33.46s" { grupo pivote="540,1180" {
+  clave "0.00s" escala=1.16 rotacion=-5; clave "0.38s" escala=1.0 rotacion=0 curva="suave"; clave "2.78s" escala=1.045 rotacion=0 curva="lineal"; clave "3.02s" escala=1.22 rotacion=6 curva="suave";
+  grupo pivote="0,0" escala=1.3 x=-240.0 y=-55.0 { clave "0s" x=-240.0 y=-55.0 curva="suave"; video "assets/tomas/duerme.mp4" ancho=1080 desde="0s" inicio="0s" velocidad=1;  }
+  desenfoque radio=0 { clave "0s" radio=16; clave "0.3s" radio=0; clave "2.82s" radio=0; clave "3.02s" radio=18 }
+} }
+pista desde="33.46s" hasta="37.14s" { grupo pivote="540,1180" {
+  clave "0.00s" escala=1.16 rotacion=-5; clave "0.38s" escala=1.0 rotacion=0 curva="suave"; clave "3.44s" escala=1.045 rotacion=0 curva="lineal"; clave "3.68s" escala=1.22 rotacion=6 curva="suave";
+  grupo pivote="0,0" escala=1.2 x=-211.2 y=-351.2 { clave "0s" x=-211.2 y=-351.2 curva="lineal"; clave "0.5s" x=-208.8 y=-364.0 curva="lineal"; clave "1.0s" x=-204.8 y=-383.2 curva="lineal"; clave "1.5s" x=-202.0 y=-384.0 curva="lineal"; clave "2.0s" x=-197.2 y=-384.0 curva="lineal"; clave "2.5s" x=-192.0 y=-384.0 curva="lineal"; clave "3.0s" x=-186.0 y=-384.0 curva="lineal"; clave "3.5s" x=-180.0 y=-384.0 curva="lineal"; clave "4.0s" x=-173.2 y=-384.0 curva="lineal"; video "assets/tomas/reloj.mp4" ancho=1080 desde="0s" inicio="0s" velocidad=1;  }
+  desenfoque radio=0 { clave "0s" radio=16; clave "0.3s" radio=0; clave "3.48s" radio=0; clave "3.68s" radio=18 }
+} }
+pista desde="37.14s" hasta="43.00s" { grupo pivote="540,1180" {
+  clave "0.00s" escala=1.16 rotacion=-5; clave "0.38s" escala=1.0 rotacion=0 curva="suave"; clave "5.62s" escala=1.045 rotacion=0 curva="lineal"; clave "5.86s" escala=1.06 rotacion=0 curva="suave";
+  grupo pivote="0,0" escala=1.16 x=-109.6 y=-63.5 { clave "0s" x=-109.6 y=-63.5 curva="suave"; video "assets/tomas/banca.mp4" ancho=1080 desde="0s" inicio="0s" velocidad=1;  }
+  desenfoque radio=0 { clave "0s" radio=16; clave "0.3s" radio=0; }
+} }
+forma tipo="rect" ancho=1080 alto=860 degradado="#000000a0 #00000000" angulo=90
+pista desde="0.70s" hasta="4.13s" { grupo { clave "0s" opacidad=1; clave "3.18s" opacidad=1; clave "3.41s" opacidad=0
+  grupo pivote="540,1180" rotacion=-33.27 { texto "a" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=672; clave "0.00s" opacidad=0; clave "0.25s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=-26.70 { texto "las" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=672; clave "0.43s" opacidad=0; clave "0.68s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=-16.24 { texto "diez" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=672; clave "0.85s" opacidad=0; clave "1.10s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=-7.75 { texto "y" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=672; clave "1.28s" opacidad=0; clave "1.53s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=0.75 { texto "diez" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=672; clave "1.70s" opacidad=0; clave "1.95s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=10.71 { texto "se" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=672; clave "2.13s" opacidad=0; clave "2.38s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=25.02 { texto "ponchó" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=672; clave "2.55s" opacidad=0; clave "2.80s" opacidad=1 } }
+} }
+pista desde="0.70s" hasta="4.13s" { grupo { clave "0s" opacidad=1; clave "3.18s" opacidad=1; clave "3.41s" opacidad=0
+  grupo pivote="540,1180" rotacion=25.44 { texto "la" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=70; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=-650; clave "1.63s" opacidad=0; clave "1.88s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=13.76 { texto "pelota" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=70; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=-650; clave "1.90s" opacidad=0; clave "2.15s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=0.87 { texto "de" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=70; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=-650; clave "2.17s" opacidad=0; clave "2.42s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=-6.35 { texto "la" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=70; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=-650; clave "2.44s" opacidad=0; clave "2.69s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=-18.90 { texto "cuadra" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=70; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=-650; clave "2.71s" opacidad=0; clave "2.96s" opacidad=1 } }
+} }
+pista desde="4.68s" hasta="7.54s" { grupo { clave "0s" opacidad=1; clave "2.61s" opacidad=1; clave "2.84s" opacidad=0
+  texto "mi" x=306.4 y=266 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.00s" opacidad=0 y=266; clave "0.22s" opacidad=1 y=250 curva="suave" }
+  texto "abuela" x=403.4 y=266 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.44s" opacidad=0 y=266; clave "0.66s" opacidad=1 y=250 curva="suave" }
+  texto "dijo:" x=632.1 y=266 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.64s" opacidad=0 y=266; clave "0.86s" opacidad=1 y=250 curva="suave" }
+  texto "primero" x=239.4 y=354 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "1.48s" opacidad=0 y=354; clave "1.70s" opacidad=1 y=338 curva="suave" }
+  texto "desayunen" x=507.1 y=354 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "1.84s" opacidad=0 y=354; clave "2.06s" opacidad=1 y=338 curva="suave" }
+} }
+pista desde="7.54s" hasta="9.52s" { grupo { clave "0s" opacidad=1; clave "1.73s" opacidad=1; clave "1.96s" opacidad=0
+  texto "y" x=129.4 y=306 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.00s" opacidad=0 y=306; clave "0.22s" opacidad=1 y=290 curva="suave" }
+  texto "puso" x=185.2 y=306 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.26s" opacidad=0 y=306; clave "0.48s" opacidad=1 y=290 curva="suave" }
+  texto "la" x=361.2 y=306 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.51s" opacidad=0 y=306; clave "0.73s" opacidad=1 y=290 curva="suave" }
+  texto "primera" x=435.2 y=306 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.77s" opacidad=0 y=306; clave "0.99s" opacidad=1 y=290 curva="suave" }
+  texto "moneda" x=697.5 y=306 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "1.02s" opacidad=0 y=306; clave "1.24s" opacidad=1 y=290 curva="suave" }
+} }
+pista desde="9.97s" hasta="13.04s" { grupo { clave "0s" opacidad=1; clave "2.82s" opacidad=1; clave "3.05s" opacidad=0
+  texto "el" x=232.4 y=266 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.00s" opacidad=0 y=266; clave "0.22s" opacidad=1 y=250 curva="suave" }
+  texto "de" x=309.9 y=266 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.10s" opacidad=0 y=266; clave "0.32s" opacidad=1 y=250 curva="suave" }
+  texto "los" x=413.9 y=266 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.20s" opacidad=0 y=266; clave "0.42s" opacidad=1 y=250 curva="suave" }
+  texto "mandados" x=525.1 y=266 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.30s" opacidad=0 y=266; clave "0.52s" opacidad=1 y=250 curva="suave" }
+  texto "frenó" x=167.9 y=354 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.70s" opacidad=0 y=354; clave "0.92s" opacidad=1 y=338 curva="suave" }
+  texto "la" x=354.4 y=354 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "1.10s" opacidad=0 y=354; clave "1.32s" opacidad=1 y=338 curva="suave" }
+  texto "bici" x=428.4 y=354 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "1.24s" opacidad=0 y=354; clave "1.46s" opacidad=1 y=338 curva="suave" }
+  texto "y" x=565.5 y=354 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "1.54s" opacidad=0 y=354; clave "1.76s" opacidad=1 y=338 curva="suave" }
+  texto "puso" x=621.3 y=354 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "1.94s" opacidad=0 y=354; clave "2.16s" opacidad=1 y=338 curva="suave" }
+  texto "dos" x=797.3 y=354 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "2.20s" opacidad=0 y=354; clave "2.42s" opacidad=1 y=338 curva="suave" }
+} }
+pista desde="13.54s" hasta="16.73s" { grupo { clave "0s" opacidad=1; clave "2.94s" opacidad=1; clave "3.17s" opacidad=0
+  texto "el" x=145.4 y=266 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.00s" opacidad=0 y=266; clave "0.22s" opacidad=1 y=250 curva="suave" }
+  texto "de" x=222.9 y=266 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.20s" opacidad=0 y=266; clave "0.42s" opacidad=1 y=250 curva="suave" }
+  texto "las" x=326.9 y=266 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.28s" opacidad=0 y=266; clave "0.50s" opacidad=1 y=250 curva="suave" }
+  texto "pizzas" x=431.4 y=266 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.42s" opacidad=0 y=266; clave "0.64s" opacidad=1 y=250 curva="suave" }
+  texto "se" x=650.5 y=266 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.72s" opacidad=0 y=266; clave "0.94s" opacidad=1 y=250 curva="suave" }
+  texto "limpió" x=742.7 y=266 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.96s" opacidad=0 y=266; clave "1.18s" opacidad=1 y=250 curva="suave" }
+  texto "la" x=195.6 y=354 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "1.26s" opacidad=0 y=354; clave "1.48s" opacidad=1 y=338 curva="suave" }
+  texto "harina" x=269.5 y=354 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "1.38s" opacidad=0 y=354; clave "1.60s" opacidad=1 y=338 curva="suave" }
+  texto "y" x=481.6 y=354 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "1.68s" opacidad=0 y=354; clave "1.90s" opacidad=1 y=338 curva="suave" }
+  texto "puso" x=537.3 y=354 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "2.16s" opacidad=0 y=354; clave "2.38s" opacidad=1 y=338 curva="suave" }
+  texto "cinco" x=713.4 y=354 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "2.38s" opacidad=0 y=354; clave "2.60s" opacidad=1 y=338 curva="suave" }
+} }
+pista desde="17.28s" hasta="19.71s" { grupo { clave "0s" opacidad=1; clave "2.18s" opacidad=1; clave "2.41s" opacidad=0
+  texto "y" x=239.2 y=1576 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.00s" opacidad=0 y=1576; clave "0.22s" opacidad=1 y=1560 curva="suave" }
+  texto "así," x=292.0 y=1576 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.20s" opacidad=0 y=1576; clave "0.42s" opacidad=1 y=1560 curva="suave" }
+  texto "de" x=413.9 y=1576 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.66s" opacidad=0 y=1576; clave "0.88s" opacidad=1 y=1560 curva="suave" }
+  texto "una" x=512.4 y=1576 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.74s" opacidad=0 y=1576; clave "0.96s" opacidad=1 y=1560 curva="suave" }
+  texto "en" x=640.1 y=1576 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.96s" opacidad=0 y=1576; clave "1.18s" opacidad=1 y=1560 curva="suave" }
+  texto "una" x=734.8 y=1576 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "1.10s" opacidad=0 y=1576; clave "1.32s" opacidad=1 y=1560 curva="suave" }
+} }
+pista desde="23.15s" hasta="24.85s" { grupo { clave "0s" opacidad=1; clave "1.45s" opacidad=1; clave "1.68s" opacidad=0
+  texto "la" x=192.2 y=306 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.00s" opacidad=0 y=306; clave "0.22s" opacidad=1 y=290 curva="suave" }
+  texto "estrenó" x=266.1 y=306 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.16s" opacidad=0 y=306; clave "0.38s" opacidad=1 y=290 curva="suave" }
+  texto "mi" x=517.3 y=306 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.46s" opacidad=0 y=306; clave "0.68s" opacidad=1 y=290 curva="suave" }
+  texto "hermano" x=614.3 y=306 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.58s" opacidad=0 y=306; clave "0.80s" opacidad=1 y=290 curva="suave" }
+} }
+pista desde="24.85s" hasta="26.55s" { grupo { clave "0s" opacidad=1; clave "1.45s" opacidad=1; clave "1.68s" opacidad=0
+  texto "los" x=195.0 y=306 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.00s" opacidad=0 y=306; clave "0.22s" opacidad=1 y=290 curva="suave" }
+  texto "demás" x=306.2 y=306 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.08s" opacidad=0 y=306; clave "0.30s" opacidad=1 y=290 curva="suave" }
+  texto "hicimos" x=532.7 y=306 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.30s" opacidad=0 y=306; clave "0.52s" opacidad=1 y=290 curva="suave" }
+  texto "fila" x=794.7 y=306 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.62s" opacidad=0 y=306; clave "0.84s" opacidad=1 y=290 curva="suave" }
+} }
+pista desde="27.15s" hasta="30.39s" { grupo { clave "0s" opacidad=1; clave "2.99s" opacidad=1; clave "3.22s" opacidad=0
+  grupo pivote="540,1180" rotacion=-26.46 { texto "jugamos" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=560; clave "0.00s" opacidad=0; clave "0.25s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=-3.99 { texto "hasta" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=560; clave "0.49s" opacidad=0; clave "0.74s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=11.58 { texto "que" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=560; clave "0.98s" opacidad=0; clave "1.23s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=22.06 { texto "la" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=560; clave "1.46s" opacidad=0; clave "1.71s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=32.95 { texto "luna" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=560; clave "1.95s" opacidad=0; clave "2.20s" opacidad=1 } }
+} }
+pista desde="27.15s" hasta="30.39s" { grupo { clave "0s" opacidad=1; clave "2.99s" opacidad=1; clave "3.22s" opacidad=0
+  texto "parecía" x=271.2 y=1706 opacidad=0 { fuente "Jost Light" tamaño=70; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "1.26s" opacidad=0 y=1706; clave "1.48s" opacidad=1 y=1690 curva="suave" }
+  texto "otra" x=503.2 y=1706 opacidad=0 { fuente "Jost Light" tamaño=70; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "1.68s" opacidad=0 y=1706; clave "1.90s" opacidad=1 y=1690 curva="suave" }
+  texto "pelota" x=633.1 y=1706 opacidad=0 { fuente "Jost Light" tamaño=70; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "1.96s" opacidad=0 y=1706; clave "2.18s" opacidad=1 y=1690 curva="suave" }
+} }
+pista desde="30.99s" hasta="33.41s" { grupo { clave "0s" opacidad=1; clave "2.17s" opacidad=1; clave "2.40s" opacidad=0
+  texto "esa" x=211.2 y=346 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.00s" opacidad=0 y=346; clave "0.22s" opacidad=1 y=330 curva="suave" }
+  texto "noche" x=338.6 y=346 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.36s" opacidad=0 y=346; clave "0.58s" opacidad=1 y=330 curva="suave" }
+  texto "se" x=555.4 y=346 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.54s" opacidad=0 y=346; clave "0.76s" opacidad=1 y=330 curva="suave" }
+  texto "durmió" x=647.5 y=346 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.72s" opacidad=0 y=346; clave "0.94s" opacidad=1 y=330 curva="suave" }
+  texto "riéndose" x=403.6 y=434 opacidad=0 { fuente "Jost Light" tamaño=76; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "1.08s" opacidad=0 y=434; clave "1.30s" opacidad=1 y=418 curva="suave" }
+} }
+pista desde="33.91s" hasta="37.09s" { grupo { clave "0s" opacidad=1; clave "2.93s" opacidad=1; clave "3.16s" opacidad=0
+  grupo pivote="540,1180" rotacion=-35.87 { texto "y" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=672; clave "0.00s" opacidad=0; clave "0.25s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=-30.63 { texto "al" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=672; clave "0.04s" opacidad=0; clave "0.29s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=-21.73 { texto "otro" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=672; clave "0.12s" opacidad=0; clave "0.37s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=-10.14 { texto "día," x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=672; clave "0.28s" opacidad=0; clave "0.53s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=-2.13 { texto "a" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=672; clave "0.94s" opacidad=0; clave "1.19s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=4.44 { texto "las" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=672; clave "1.10s" opacidad=0; clave "1.35s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=14.90 { texto "diez" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=672; clave "1.24s" opacidad=0; clave "1.49s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=23.39 { texto "y" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=672; clave "1.42s" opacidad=0; clave "1.67s" opacidad=1 } }
+  grupo pivote="540,1180" rotacion=31.89 { texto "diez" x=540 y=1180 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; curva radio=672; clave "1.60s" opacidad=0; clave "1.85s" opacidad=1 } }
+} }
+pista desde="36.47s" hasta="40.10s" { grupo { clave "0s" opacidad=1; clave "3.38s" opacidad=1; clave "3.61s" opacidad=0
+  texto "ya" x=236.8 y=346 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.00s" opacidad=0 y=346; clave "0.22s" opacidad=1 y=330 curva="suave" }
+  texto "había" x=323.0 y=346 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.10s" opacidad=0 y=346; clave "0.32s" opacidad=1 y=330 curva="suave" }
+  texto "fila" x=504.5 y=346 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.28s" opacidad=0 y=346; clave "0.50s" opacidad=1 y=330 curva="suave" }
+  texto "otra" x=611.7 y=346 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.76s" opacidad=0 y=346; clave "0.98s" opacidad=1 y=330 curva="suave" }
+  texto "vez" x=745.2 y=346 opacidad=0 { fuente "Jost Light" tamaño=72; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; clave "0.94s" opacidad=0 y=346; clave "1.16s" opacidad=1 y=330 curva="suave" }
+} }
+pista desde="40.30s" hasta="43.0s" { texto "hecho con MagnoAiDesign" x=236 y=350 { fuente "Jost Light" tamaño=54; color "#ffffff"; sombra x=0 y=2 desenfoque=22 color="#000000d8"; entra "aparece" dura="0.5s" } }
+pista desde="42.40s" hasta="43.0s" { forma tipo="rect" ancho=1080 alto=1920 color="#000000" { clave "0s" opacidad=0; clave "0.55s" opacidad=1 } }
+audio "assets/sonido.ogg"
