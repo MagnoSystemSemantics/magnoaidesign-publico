@@ -210,5 +210,7 @@ Para escribirlo así, sin `./bin/`, copiá el programa a `/usr/local/bin`.
 
 ¡Hola! Esto lo hizo [Magno Systems Semantics](https://magnosemantics.com), una marca hondureña que hace sistemas para negocios.
 
+Contacto y redes: [labs@magnosemantics.com](mailto:labs@magnosemantics.com) (herramientas), [systems@magnosemantics.com](mailto:systems@magnosemantics.com) (sistemas), y TikTok [@magnosemantics.labs](https://www.tiktok.com/@magnosemantics.labs) y [@magnosemantics.systems](https://www.tiktok.com/@magnosemantics.systems).
+
 Lo que hagas con el programa es tuyo, también para vender: [licencia](LICENCIA.md) y [licencias de terceros](LICENCIAS-DE-TERCEROS.txt).
 Los negocios, nombres y precios de esta página son de ejemplo. El vitral es una foto de Karla Kaulfuss ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)) y el trompo, de Museums Victoria ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), los dos retocados. Las demás imágenes son de dominio público o CC0: [créditos de los estilos](ejemplos/estilos/CREDITOS.md) y [de la portada](ejemplos/portada/CREDITOS.md). Las fotos del reloj son de Zairon ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), retocadas. La música es de Axletree ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) en la pelota y de The Geneva Camerata ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)) en el reloj. Las tomas de video son de Pexels y Mixkit: [créditos de los videos](ejemplos/videos/CREDITOS.md).

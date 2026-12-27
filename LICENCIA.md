@@ -10,10 +10,10 @@
 
 **Lo que hagas con el programa es tuyo.** Magno no pide crédito ni parte.
 
-**Si te sirvió, así nos ayudas a llegar a más personas:** visita [nuestra página](https://magnosemantics.com) o comparte el programa.
+**Si te sirvió, así nos ayudas a llegar a más personas:** visita [nuestra página](https://magnosemantics.com), síguenos en TikTok ([@magnosemantics.labs](https://www.tiktok.com/@magnosemantics.labs) y [@magnosemantics.systems](https://www.tiktok.com/@magnosemantics.systems)) o comparte el programa.
 Es una invitación, y tú decides si la aceptas.
 
-**Tus ideas nos sirven.** Déjanos tu [sugerencia](https://magnosemantics.com/sugerencias?de=MagnoAiDesign).
+**Tus ideas nos sirven.** Déjanos tu [sugerencia](https://magnosemantics.com/sugerencias?de=MagnoAiDesign) o escríbenos a [labs@magnosemantics.com](mailto:labs@magnosemantics.com) (herramientas y MagnoAiDesign) o [systems@magnosemantics.com](mailto:systems@magnosemantics.com) (sistemas para negocios).
 
 **No puedes** vender el programa solo, ni repartirlo cambiado o con otro nombre como si fuera tuyo.
 
