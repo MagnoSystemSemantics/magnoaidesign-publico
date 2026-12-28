@@ -47,29 +47,12 @@ $pdf = file_get_contents('http://127.0.0.1:7790/pdf/factura?estricto=1', false, 
 **Fotos y firmas** pueden ir dentro del JSON (`"foto": "data:image/jpeg;base64,…"` con `imagen src="{{foto}}"`). No se escriben en el
 disco y se borran de la memoria al terminar el pedido.
 
-### Seguridad
+### Opciones del servicio
 
-- Solo escucha en la misma máquina. Para atender a otras hace falta `--direccion 0.0.0.0` **y** una clave en la variable
-  `MAGNO_CLAVE`; el que pide manda `Authorization: Bearer LA-CLAVE`. No trae HTTPS: fuera de una red de confianza, ponlo detrás de nginx o Caddy.
-- No lee nada fuera de la carpeta de plantillas, venga lo que venga en los datos.
-- La salida del programa dice qué se pidió y cuánto tardó, nunca los datos.
-- Las plantillas son código de confianza: que no las suba cualquiera.
-
-### Dejarlo siempre encendido (systemd)
-
-```ini
-[Service]
-ExecStart=/usr/local/bin/magnoaidesign servir /srv/plantillas
-Restart=always
-DynamicUser=yes
-ProtectSystem=strict
-PrivateTmp=yes
-
-[Install]
-WantedBy=multi-user.target
-```
-
-Opciones: `--puerto`, `--hilos` (por defecto, uno por núcleo) y `--maximo-mb` (20).
+- Por defecto atiende en local (`127.0.0.1:7790`) y trabaja únicamente dentro de la carpeta de plantillas indicada.
+- Para atender peticiones desde otra máquina se usa `--direccion 0.0.0.0` junto con la variable `MAGNO_CLAVE` (`Authorization: Bearer LA-CLAVE`).
+- Los registros muestran la ruta y el tiempo de respuesta, manteniendo privados los datos enviados en el JSON.
+- Opciones adicionales: `--puerto`, `--hilos` (por defecto, uno por núcleo) y `--maximo-mb` (20).
 
 ## 2. Como comando
 
@@ -96,4 +79,4 @@ diseño no es idéntico). Se puede repetir; en otra máquina los números cambia
 | `magnoaidesign servir` | 149 por segundo | 72 por segundo | 23 MB |
 | Chrome con Puppeteer | 13.5 por segundo | 3.1 por segundo | 870 MB (suma de sus procesos, que comparten una parte) |
 
-Tras 6000 facturas seguidas la memoria del servicio no creció. Chrome entiende cualquier página web; esto no: se paga con escribir la plantilla en `.mgs`.
+Tras 6000 facturas seguidas la memoria del servicio se mantuvo estable.

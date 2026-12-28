@@ -198,13 +198,20 @@ Para escribirlo así, sin `./bin/`, copiá el programa a `/usr/local/bin`.
 
 ## Guías
 
-- [Reglas para diseñar](guias/REGLAS.md): de dónde sacar material y qué revisar.
-- [El lenguaje](LENGUAJE.md): todo lo que se puede escribir en un `.mgs`.
-- [Documentos con datos](guias/DOCUMENTOS.md): facturas, reportes, constancias, tablas y QR.
+Elige la guía de herramientas según el tipo de pieza que vas a crear (cada una trae todo lo necesario para ese caso y enlaces opcionales a las demás):
+
+- [Herramientas para diseño gráfico](guias/DISENO.md): carteles, portadas, posts, imágenes (PNG/JPG/WebP) y SVG editable.
+- [Herramientas para PDF y documentos](guias/PDF.md): facturas, diplomas, constancias, reportes, tablas, QR y lotes con datos.
+- [Herramientas para video y animación](guias/VIDEO.md): MP4, WebM, GIF, movimiento, cámara, audio, subtítulos y 3D.
+
+Guías de apoyo opcionales:
+- [Reglas para diseñar](guias/REGLAS.md): de dónde sacar material, azar real, redacción y qué revisar.
+- [El lenguaje completo](LENGUAJE.md): referencia completa de `.mgs` en un solo archivo.
+- [Documentos con datos (ejemplos)](guias/DOCUMENTOS.md): ejemplos paso a paso de facturas, reportes y tablas.
 - [Conectarlo a un sistema](guias/INTEGRAR.md): desde Node, Python o PHP.
-- [Efectos](guias/EFECTOS.md): fotos que se arman, tinta, telas que ondean.
+- [Efectos](guias/EFECTOS.md): fotos que se arman, tinta, telas que ondean y luz.
 - [La abeja, paso a paso](guias/ABEJA.md): la portada, con su código.
-- [Animación](guias/ANIMACION.md): los 12 principios de Disney, con su receta.
+- [Animación](guias/ANIMACION.md): los 12 principios de movimiento, con su receta.
 
 ## Quién lo hizo
 

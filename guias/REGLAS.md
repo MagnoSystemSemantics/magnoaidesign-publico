@@ -2,11 +2,12 @@
 
 Para diseñar carteles, documentos, videos y piezas con `magnoaidesign`. Se leen antes de empezar y se repasan antes de entregar.
 
-Guías del programa que completan estas reglas:
-- [El lenguaje](../LENGUAJE.md): sintaxis completa de `.mgs`.
-- [Animación](ANIMACION.md): los 12 principios de movimiento.
-- [Documentos con datos](DOCUMENTOS.md): facturas, reportes, constancias, tablas y QR.
-- [Efectos](EFECTOS.md): fotos que se arman, tinta, telas que ondean y luz.
+Guías de herramientas según el tipo de pieza (elige solo la que corresponde a tu trabajo):
+- [Diseño gráfico (PNG, JPG, WebP y SVG)](DISENO.md): carteles, portadas, posts e imágenes fijas.
+- [PDF y documentos con datos](PDF.md): facturas, diplomas, constancias, reportes y lotes.
+- [Video, animación, audio y 3D](VIDEO.md): MP4, WebM, GIF, movimiento, subtítulos y 3D.
+
+Guías de apoyo opcionales: [El lenguaje completo](../LENGUAJE.md), [Animación](ANIMACION.md), [Documentos](DOCUMENTOS.md) y [Efectos](EFECTOS.md).
 
 ## 1. Busca afuera antes de dibujar
 

@@ -1,6 +1,18 @@
 # MagnoScript — Lenguaje de diseño
 
 > Cada proyecto de MagnoAiDesign **es un archivo de código** (`.mgs`). `magnoaidesign` lo lee, lo dibuja y lo exporta. Lo puedes escribir a mano o con tu IA, y luego revisarlo o retocarlo.
+>
+> **Guías enfocadas por tipo de pieza (elige solo la que necesitas):**
+> - [Diseño gráfico (PNG, JPG, WebP y SVG)](guias/DISENO.md)
+> - [PDF y documentos con datos](guias/PDF.md)
+> - [Video, animación, audio y 3D](guias/VIDEO.md)
+>
+> **Elige solo la guía de herramientas que corresponde a tu pieza** (cada una incluye todo lo necesario para su formato y te indica qué otras guías son opcionales):
+> - **Diseño gráfico (PNG, JPG, WebP, SVG):** [guias/DISENO.md](guias/DISENO.md)
+> - **PDF y documentos con datos:** [guias/PDF.md](guias/PDF.md)
+> - **Video, animación, audio y 3D (MP4, WebM, GIF):** [guias/VIDEO.md](guias/VIDEO.md)
+>
+> **Guías enfocadas por tipo de pieza** (lee solo la que corresponde a tu trabajo): [Diseño gráfico](guias/DISENO.md) · [PDF y documentos](guias/PDF.md) · [Video y animación](guias/VIDEO.md).
 
 ## 1. Ideas base
 
@@ -72,7 +84,7 @@ grupo "logo" x=900 y=1800 escala=0.5 {
 | `revelar "tipo" inicio= fin= suave=0 tamaño= desde-x= desde-y= curva= desarmar=#true` | La capa aparece por zonas. Tipos: `derecha`, `izquierda`, `abajo`, `arriba` (hacia donde avanza la línea), `circulo`, `reloj`, `persianas` (`tamaño` = ancho de cada una) y `mancha` (como tinta que se extiende; `tamaño` = de las manchas). `suave` (0–1) difumina el borde; `desde-x`/`desde-y` ponen el centro; `desarmar=#true` la esconde |
 | `onda altura=12 largo=300 velocidad=0.6 sombra=0.2 fija=#true` | La capa ondea como una tela, con luz y sombra en los pliegues. `fija=#true` deja quieto el lado izquierdo, como una bandera en su asta |
 | `iluminar mapa= x=0.5 y=0.3 luz=1 ambiente=0.45 brillo=1 color= relieve=1 alcance=1 encendido= corriente=` | Solo en `imagen`: una luz pasa por encima de la foto y sigue su volumen. Se mueve con `clave "2s" x= y= luz= encendido= curva=`. Sin `mapa=`, el volumen sale de lo claro y lo oscuro de la foto. Ver «La luz sobre una foto» en `guias/EFECTOS.md` |
-| `escena3d ancho= alto= giro-x= giro-y= giro-z= distancia= campo=` | **Base del 3D**: objetos simples con luz y perspectiva, dibujados en un rectángulo de `ancho`×`alto` (se mueve, escala y anima como cualquier capa). Hijos: `luz dir="x y z" ambiente=0.35`; `caja`/`esfera`/`cilindro`/`plano`/`torno` con `pos="x y z" tam="x y z" giro="x y z" color=`; `girar y desde=0 hasta=360 inicio= fin= curva=` (la escena gira como tornamesa). Unidades: 1 = un cubo de lado 1. Con cámara que camina, faroles, ventanas y niebla: «3D con cámara», más abajo. Falta todavía: sombras y texto con volumen |
+| `escena3d ancho= alto= giro-x= giro-y= giro-z= distancia= campo=` | **Base del 3D**: objetos simples con luz y perspectiva, dibujados en un rectángulo de `ancho`×`alto` (se mueve, escala y anima como cualquier capa). Hijos: `luz dir="x y z" ambiente=0.35`; `caja`/`esfera`/`cilindro`/`plano`/`torno` con `pos="x y z" tam="x y z" giro="x y z" color=`; `girar y desde=0 hasta=360 inicio= fin= curva=` (la escena gira como tornamesa). Unidades: 1 = un cubo de lado 1. Con cámara que camina, faroles, ventanas y niebla: «3D con cámara», más abajo |
 | `transparentar "claro"` o `"oscuro"` `desde= hasta= color=` | Deja ver lo de atrás donde la capa es clara (el papel de un grabado, de un escaneo) u oscura (una foto de estudio con fondo negro). A la orilla se le saca el fondo que traía mezclado. `desde`/`hasta` (0–1): qué tan lejos del blanco o del negro empieza a verse y cuándo se ve entera. `color=`: todo lo que queda va de esa tinta. Después de `semitono` deja solo los puntos. Lo oscuro de adentro (unos ojos negros) también se va: si hace falta, pon debajo la misma foto con `quitar-fondo` |
 | `camara { clave "0s" mira="x,y" aumento=8 … }` | En un `grupo`: la cámara que se acerca y se aleja. Explicada en «Cámara», más abajo |
 | `filtro "nombre"` | `bn`, `sepia`, `invertir`, `un-color` (con `color="#…"`: ese color se queda y lo demás pasa a gris; `parecido=` 0–1, cuánto se le puede parecer, 0.15 si no se dice), `duotono` (con `sombra="#…"` y `luz="#…"`: dos tintas, como un cartel serigrafiado) |
@@ -361,17 +373,15 @@ magnoaidesign pdf diploma.mgs --datos alumnos.json --dato taller="Cocina" -o dip
 
 **Los efectos también van.** Las sombras, los desenfoques, el semitono, la pintura, el 3D, el texto en curva y las máscaras con fotos se dibujan a
 300 puntos por pulgada y entran en su lugar como imagen; en carteles de más de 14 pulgadas, con un poco menos. Las letras que llevan sombra o contorno siguen siendo letras, y el texto que quedó
-dentro de un efecto se puede buscar y copiar igual. Lo que se repite en todas las hojas se guarda una sola vez. De una animación sale su
-primer instante; los `video` no van, y avisa.
+dentro de un efecto se puede buscar y copiar igual. Lo que se repite en todas las hojas se guarda una sola vez. Para piezas con movimiento o video, exporta con `render` a MP4, WebM o GIF.
 
 **SVG editable** (para retocar en Figma, Inkscape, Illustrator o Affinity): `magnoaidesign svg plantilla.mgs -o salida.svg`.
 Cada capa sale con su nombre como `id` (así aparece en el panel de capas), las formas como trazados, el texto como
 **texto real** (una línea por `<text>`, con su fuente, tamaño, peso, color y espaciado) y las imágenes incrustadas.
 Las fuentes tienen que estar instaladas en el programa que lo abre; con `--incrustar-fuentes` van dentro del archivo
 para que un navegador lo muestre igual (pesa más). Con `--datos`, un archivo por registro (`nombre-001.svg`…).
-Canva trata un SVG como una sola imagen: para Canva sirve para logos y fondos, no para textos editables.
-La sombra, el contorno, el desenfoque y el resplandor salen como efectos que se pueden cambiar en el editor, y la `mezcla` también; los demás
-efectos, el 3D y el texto en curva entran como imagen, al doble de tamaño. Los `video` no van, y avisa.
+En Canva, el SVG funciona ideal para logos y fondos.
+La sombra, el contorno, el desenfoque, el resplandor y la `mezcla` salen como efectos editables en el editor vectorial; los efectos de píxel, el 3D y el texto en curva se incrustan al doble de resolución para conservar el aspecto exacto.
 
 **Repetir con números y cuentas.** `repetir 60 { … }` hace 60 copias. Adentro, `{{= … }}` es una cuenta: `i` es el
 número de la copia (de 0 a 59) y `n`, cuántas son. Sirve en cualquier parte: capas, claves, efectos y objetos del 3D.
@@ -650,6 +660,6 @@ Formatos tras `|`: `moneda`, `miles`, `decimales`, `porcentaje`, `letras`, `fech
 
 - La sombra de un objeto 3D se dibuja en el suelo: una `forma tipo="elipse"` oscura con `desenfoque`, debajo de la `escena3d`.
 - Un letrero en 3D es una `caja` con el texto de `textura`: sacá el texto en PNG y ponelo ahí.
-- Lo que se mueve va en MP4, WebM o GIF. En PDF y SVG sale el primer instante.
+- Las piezas con movimiento se exportan a MP4, WebM o GIF; PDF y SVG generan la lámina fija lista para imprimir o editar.
 - Al traer un SVG, el texto se pasa antes a trazos, y las fotos se ponen con `imagen`.
 - El relieve de `puntos` sale de una foto de frente: luce más con giros cortos.

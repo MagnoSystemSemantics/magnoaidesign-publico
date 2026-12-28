@@ -23,8 +23,7 @@ Para pedirlos desde otro sistema, ver [INTEGRAR.md](INTEGRAR.md).
 `ejemplos/documentos/oficina.mgs` trae tres de estos en un solo archivo (cotización, estado de cuenta y constancia); `factura.mgs`, la factura de varias hojas.
 `ejemplos/documentos/informe/` es el más completo: seis hojas con fotos a sangre, un recorte sobre el título, gráficas que salen de los datos y la tabla de fuentes.
 
-**El ticket de la impresora térmica, no.** Un punto de venta le manda comandos directos (ESC/POS): sale más rápido, sin diálogo de impresión, y además corta el papel y
-abre la gaveta. Un PDF no hace nada de eso. El tamaño `ticket80` sirve para la **copia**: mandarla por mensaje o guardarla.
+**Copia digital de comprobantes (`ticket80`):** genera el ticket en formato de 80 mm listo para mandarlo por mensaje o guardarlo como respaldo.
 
 ## La hoja
 
